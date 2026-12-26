@@ -409,11 +409,15 @@ p{margin:0}
 .coast .film{justify-self:start}
 .col>.stage{position:relative}
 .stage .land{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover;object-position:50% 50%}
-.col .stage h2{position:absolute;left:0;right:0;top:40%;transform:translateY(-50%);margin:0;padding:0 20px;text-align:center;color:var(--ink);font-size:clamp(2.3rem,6.4vw,5.6rem);line-height:1;text-shadow:0 0 14px rgba(245,236,216,.9),0 0 40px rgba(245,236,216,.8),0 0 80px rgba(245,236,216,.6)}
+.stage .ov{position:absolute;left:calc((100% - var(--wrap))/2);right:18px;bottom:clamp(18px,2.6vw,34px);color:#f8f1e0}
+.col .stage h2{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1;color:#f8f1e0;text-shadow:0 1px 2px rgba(20,30,26,.8),0 0 12px rgba(20,30,26,.5)}
+.col .stage .verse{margin-top:14px;font-size:clamp(1.3rem,2.5vw,2.1rem);color:#f8f1e0;text-shadow:0 1px 2px rgba(20,30,26,.9),0 0 9px rgba(20,30,26,.6)}
+.col .stage .verse cite{color:#f8f1e0}
 .col>.stage~.wrap{padding-top:clamp(40px,5.4vw,76px)}
-.col>.stage~.wrap .verse{margin-top:0}
+.col>.stage~.wrap .tale{margin-top:0}
 @media (max-width:860px){.stage .land{aspect-ratio:16/9}}
-@media (max-width:560px){.stage .land{aspect-ratio:4/3}.garden .stage .land{object-position:22% 50%}.coast .stage .land{object-position:56% 50%}}
+@media (max-width:560px){.stage .land{aspect-ratio:4/5}.garden .stage .land{object-position:13% 50%}.coast .stage .land{object-position:61% 50%}}
+@media (max-width:360px){.col .stage h2{font-size:1.9rem}}
 .col .no{display:block;margin-bottom:12px;opacity:.85}
 .col h2{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1}
 .col .line{font:italic 400 clamp(1.3rem,2vw,1.6rem)/1.3 var(--display);color:var(--accent);margin-top:12px}
@@ -441,11 +445,13 @@ p{margin:0}
   <div class="roseband" aria-hidden="true"></div>
   <div class="stage">
     <img class="land" src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
-    <h2>The English Garden</h2>
+    <div class="ov">
+      <h2>The English Garden</h2>
+      <blockquote class="verse">Gather ye rosebuds while ye may,<br>Old Time is still a-flying.<cite>Robert Herrick, 1648</cite></blockquote>
+    </div>
   </div>
   <div class="wrap">
     <div class="text">
-      <blockquote class="verse">Gather ye rosebuds while ye may,<br>Old Time is still a-flying.<cite>Robert Herrick, 1648</cite></blockquote>
       <p class="tale">Somewhere behind an old brick wall it is always June. Roses lean over the path and bees work the borders. This collection brings that garden indoors, painted by hand.</p>
     </div>
     <video class="film" src="img/striped-chair.mp4" poster="img/striped-chair-poster.jpg" width="720" height="898" autoplay muted loop playsinline aria-label="Slow film of a rose-painted cushion on a striped chair by a garden window"></video>
@@ -462,11 +468,13 @@ p{margin:0}
   <div class="seaband" aria-hidden="true"></div>
   <div class="stage">
     <img class="land" src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
-    <h2>The English Coast</h2>
+    <div class="ov">
+      <h2>The English Coast</h2>
+      <blockquote class="verse">But doth suffer a sea-change<br>Into something rich and strange.<cite>Shakespeare, The Tempest</cite></blockquote>
+    </div>
   </div>
   <div class="wrap">
     <div class="text">
-      <blockquote class="verse">But doth suffer a sea-change<br>Into something rich and strange.<cite>Shakespeare, The Tempest</cite></blockquote>
       <p class="tale">Rock pools at low tide, a shell in a coat pocket, red coral in a collector’s cabinet. Painted by hand for rooms within sound of the sea, and for those that only dream of it.</p>
     </div>
     <video class="film" src="img/holiday-house.mp4" poster="img/holiday-house-poster.jpg" width="720" height="898" autoplay muted loop playsinline aria-label="Film of a coral-painted cushion on a sofa in a sunlit holiday house, as two children run through the room"></video>
