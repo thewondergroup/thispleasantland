@@ -71,6 +71,10 @@ p{margin:0}
 .top nav a{text-decoration:none}
 .top nav a:hover{color:var(--rose)}
 .top nav.right{justify-content:flex-end}
+.top nav.right{align-items:center}
+.top .bag{display:inline-flex;align-items:center;gap:7px}
+.top .bag svg{display:block;width:27px;height:27px;margin-top:-4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .mark{text-align:center;text-decoration:none;font:400 30px/1 var(--display);letter-spacing:.02em}
 .mark i{color:var(--rose);padding-inline:.08em}
 .mark img{width:clamp(210px,21vw,270px);margin-inline:auto}
@@ -313,7 +317,7 @@ p{margin:0}
   </nav>
   <a class="mark" href="#top-of-page" id="top-of-page"><img src="img/logo-vine-ink.webp" width="900" height="442" alt="This Pleasant Land"></a>
   <nav class="cap right" aria-label="Studio">
-    <a href="#our-england">About</a><a href="#contact">Contact</a><a class="bag" href="#shop" aria-live="polite">Bag (<span id="bag-count">0</span>)</a>
+    <a href="#our-england">About</a><a href="#contact">Contact</a><a class="bag" href="#shop"><svg viewBox="116 140 4784 4784" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2558 454l-328 36-212 67-144 77-156 54-124 109-99 65-136 124-188 220-70 100-156 312-70 300-38 100-15 106-236 72-120 61-96 85-61 116-9 88 23 136 47 83 40 43 161 98 218 624 197 508 150 244 24 72 34 50 97 74 123 46 152 35 488 50 708-1 356-27 252-38 100 0 176-64 68-55 44-63 62-151 178-312 111-284 58-108 49-144 122-236 73-196 119-59 80-62 54-67 38-88 13-108-8-80-56-108-49-60-92-60-112-48-285-76-34-284-55-132-13-80-42-88-30-108-109-230-124-174-58-104-99-112-167-146-176-100-144-53-144-30zM2694 594l-20 4 332 122 288 149 193 177 154 196-58-164-91-148-92-112-94-74-112-57-200-59zM2394 806l-204 19-196 72-244 148-86 73-87 112-151 156-50 116-89 132-74 196-44 264 573-82 468-12 120 11 120-11 520 33 92-9 268 8 180 17 196 46 32-3-34-178-117-348-105-144-60-112-160-196-172-137-280-121-124-28zM2898 2202l-752 26-336-11-540 68-144 50-11 227 15 18 112 36 524 87 132 21 348 19 680-16 136-22 208-9 420-69 133-49-21-240-44-26-104-31-212-35zM4134 2224l6 46 182 74 64 43 40 52-124-47-156-27 4 41 120 42 77 50-709 199-152 58-376 72-264 2-332 23-328-12-320-28-436-72-772-205 56-58 104-60-4-42-128 46-97 65 8-32 52-64 149-100 4-40-148 55-112 72-35 53-14 72 11 48 42 40 196 86 320 79 236 39-272 3-224-24-182-39 50 32 180 69 432 90 140 13 136 33 360 26 108 23 192 0 112 16 112-9 116 20 196-24 108 4 144-24 268-3 444-57 176-37 312-107 92-44 100-69 12-16-192 57-506 111 178-85 280-90 180-73 128-69 36-36 13-43-7-32-66-70-128-63zM4082 3068l-136 75-140 49-164 30-144 7-64 105-59 68 291-15 176-25 129-92 88-136zM954 3103l31 79 48 76 81 62 184 33 204-34 106 3-78-170-296 16-148-21zM2458 3174l-176 48-200 33-132-3-155-26 66 136 29 22 120 40 160-5 96-16 132-42 37-59 37-124zM3226 3177l-300 87-240 33-81 173 317-23 172-44 55-37 38-52 48-124 2-12zM966 3530l87 164 85 80 148 49 236 11-42-104-18-119-140 9-128-11-100-26zM3882 3597l-116 38-164 11-148 33-208 5 34 182 82 18 96-1 160-26 80-26 64-42 61-67 67-109zM1634 3619l12 35 88 124 84 60 152 30 289-18-39-96-18-104-168 24-140 2-140-21zM3018 3661l-144 42-184 22-136-7-158-32 85 164 29 33 80 20 200 4 260-42-22-111 8-88zM3582 4050l-148 57-112 27-140 13-172-7-36 90-70 100 310 8 100-10 87-26 64-32 61-61 70-147zM1286 4061l84 173 64 40 80 20 172-6 100-21 92-62 73-99-5-10-44 2-264 33-128 0-132-27zM2778 4126l-368 37-224-16-113 195 309 3 164-22 140-61 90-92 19-40z"/></svg><span class="vh">Basket, items: </span><span id="bag-count" aria-live="polite">0</span></a>
   </nav>
 </header>
 <div class="wrap briar" aria-hidden="true"></div>
@@ -827,7 +831,7 @@ p{margin:0}
       <p class="latin">Rosa × centifolia, with visitors</p>
       <p class="desc">Two old cabbage roses in full, careless bloom, painted petal by petal in madder pink against blue-green leaves. Look for the bees, the butterfly and one small caterpillar on the stem.</p>
       <dl><dt>Size</dt><dd>45 × 45 cm</dd><dt>Front</dt><dd>Hand-painted silk</dd><dt>Trim</dt><dd>Rose and cream cut fringe</dd><dt>Made</dt><dd>To order, sent within three weeks</dd></dl>
-      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-rose-cushion">Add to bag</button></div>
+      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-rose-cushion">Add to basket</button></div>
     </div>
   </section>
   <section class="wrap">
@@ -987,7 +991,7 @@ p{margin:0}
       <p class="latin">Red coral, with two shells</p>
       <p class="desc">A branch of red coral of the kind Georgian collectors kept under glass, with a scallop and a spiral shell from the tideline. Painted in warm reds on cream.</p>
       <dl><dt>Size</dt><dd>45 × 45 cm</dd><dt>Front</dt><dd>Hand-painted silk</dd><dt>Trim</dt><dd>Coral and cream cut fringe</dd><dt>Made</dt><dd>To order, sent within three weeks</dd></dl>
-      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-coral-cushion">Add to bag</button></div>
+      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-coral-cushion">Add to basket</button></div>
     </div>
   </section>
   <section class="wrap also">
@@ -1331,8 +1335,8 @@ p{margin:0}
   document.querySelectorAll('.add-to-bag').forEach(function(add){
     var timer;
     add.addEventListener('click',function(){
-      bag+=1;count.textContent=bag;add.textContent='Added to bag';
-      clearTimeout(timer);timer=setTimeout(function(){add.textContent='Add to bag'},1600);
+      bag+=1;count.textContent=bag;add.textContent='Added to basket';
+      clearTimeout(timer);timer=setTimeout(function(){add.textContent='Add to basket'},1600);
     });
   });
   [['enquiry','enquiry-note'],['contact-form','contact-note']].forEach(function(f){
