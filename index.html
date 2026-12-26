@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This Pleasant Land shop</title>
+<meta name="claude:search" content="Homepage design for a shop selling English-inspired things for the house, opening with hand-painted silk cushions, paintings and lampshades. Visitors browse three collections, read about slow room films and two featured designs, a rose and a red coral, as cushions and lampshades, see how a piece is made and send a commission enquiry. Antique botanical-plate look on a putty ground with deep teal ink, rose fringe trims and old English serif type. A luxury homeware ecommerce landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+Double+Pica:ital@0;1&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Plan: the page is a folio of botanical plates. Colours are lifted from the cushion itself:
+   photo backdrop (putty), its cloth (linen), its leaves (leaf, ink), its fringe (rose), its bees (ochre).
+   Layout: wide asymmetric plates on a 12-col grid, sections trimmed with a scalloped fringe. One theme by choice. */
+:root{color-scheme:light;--putty:#c6b9af;--linen:#f1e6d1;--paper:#f8f1e3;--ink:#1b343d;--leaf:#2c505b;--rose:#b5505b;--rose-soft:#e4a6a6;--ochre:#a8823a;
+  --display:"IM Fell Double Pica","Libre Caslon Text",Georgia,serif;--body:"Libre Caslon Text",Georgia,"Times New Roman",serif;--wrap:min(1240px,100% - 2*clamp(18px,4vw,56px))}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--putty);color:var(--ink);font:400 17px/1.7 var(--body);-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.cap{font-size:11px;letter-spacing:.2em;text-transform:uppercase;line-height:1.6}
+.btn{display:inline-block;font:400 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:18px 30px;border:1px solid var(--ink);background:var(--ink);color:var(--linen);cursor:pointer;transition:background .25s,border-color .25s}
+.btn:hover{background:var(--rose);border-color:var(--rose)}
+.link{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+.link:hover{color:var(--rose)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.fringe{height:11px;border-top:2px solid var(--rose);background:radial-gradient(circle at 7px 0,var(--rose) 6px,transparent 6.6px) 0 0/14px 9px repeat-x}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding-block:26px 22px;border-bottom:1px solid rgba(27,52,61,.22)}
+.top nav{display:flex;flex-wrap:wrap;gap:8px 28px}
+.top nav a{text-decoration:none}
+.top nav a:hover{color:var(--rose)}
+.top nav.right{justify-content:flex-end}
+.mark{text-align:center;text-decoration:none;font:400 30px/1 var(--display);letter-spacing:.02em}
+.mark i{color:var(--rose);padding-inline:.08em}
+.mark img{width:clamp(210px,21vw,270px);margin-inline:auto}
+.mark small{display:block;margin-top:11px;font:400 9.5px/1 var(--body);letter-spacing:.3em;text-transform:uppercase}
+.only-narrow{display:none}
+@media (max-width:860px){.top{grid-template-columns:1fr;justify-items:center;gap:14px;padding-block:20px 14px}.top nav:not(.right){display:none}.only-narrow{display:inline}.top nav.right{justify-content:center;flex-wrap:nowrap;white-space:nowrap;gap:clamp(14px,5vw,36px);width:100%;padding-top:14px;border-top:1px solid rgba(27,52,61,.22)}.mark{order:-1}.mark img{width:190px}}
+@media (max-width:420px){.top nav.right{font-size:10px;letter-spacing:.13em}}
+</style>
+<header class="wrap top">
+  <nav class="cap" aria-label="Shop">
+    <a href="#cushion">Cushions</a><a href="#collections">Paintings</a><a href="#collections">Lampshades</a>
+  </nav>
+  <a class="mark" href="#top-of-page" id="top-of-page"><img src="img/logo-ink.png" width="720" height="360" alt="This Pleasant Land"><small>Of England, made in England</small></a>
+  <nav class="cap right" aria-label="Studio">
+    <a class="only-narrow" href="#collections">Shop</a><a href="#making">The making</a><a href="#commissions">Commissions</a><a href="#cushion" aria-live="polite">Bag (<span id="bag-count">0</span>)</a>
+  </nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:6fr 6fr;align-items:center;gap:clamp(16px,3vw,48px);padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(3rem,6.4vw,5.9rem);line-height:.98}
+.hero h1 em{color:var(--rose)}
+.hero .lede{max-width:30em;margin-top:28px;font-size:18px}
+.hero .go{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:36px}
+.hero figure{margin:0}
+.shot{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 7%,#000 93%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
+.hero figure video{width:100%;box-shadow:0 34px 48px -34px rgba(40,26,14,.6);animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+.hero figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:14px}
+.hero .text>*{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero .text>:nth-child(2){animation-delay:.12s}.hero .text>:nth-child(3){animation-delay:.24s}
+@keyframes settle{from{opacity:0;transform:scale(.975)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:22px}.hero figure{order:-1}.hero figure video{aspect-ratio:5/4;object-fit:cover;object-position:50% 40%}}
+@media (max-width:560px){.hero figure video{aspect-ratio:4/5}}
+</style>
+<main>
+<section class="wrap hero">
+  <div class="text">
+    <h1>The English house, <em>one lovely thing</em> at a time.</h1>
+    <p class="lede">Things to live with, taken from English gardens, landscape and history. Each one is designed and made here in small numbers, beginning with a range of hand-painted silk.</p>
+    <div class="go"><a class="btn" href="#collections">See the collection</a><a class="link" href="#commissions">Commission a piece</a></div>
+  </div>
+  <figure>
+    <video src="img/armchair.mp4" poster="img/armchair-poster.jpg" width="900" height="1124" autoplay muted loop playsinline aria-label="Slow film of a cream cushion painted with pink roses on a green velvet armchair, beside a blue and white lamp, bookshelves and floral curtains"></video>
+    <figcaption class="cap"><span>Plate I</span><span>The Rose Cushion, at home.</span></figcaption>
+  </figure>
+</section>
+
+<style>
+.coll{background:var(--linen)}
+.coll .wrap{padding-block:clamp(56px,8vw,112px)}
+.coll .head{display:grid;grid-template-columns:5fr 7fr;gap:24px clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.coll h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.02}
+.coll .head p{max-width:34em}
+.plates{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px)}
+.plate{display:block;text-decoration:none}
+.plate .frame{position:relative;aspect-ratio:4/5;background:#cdc1b7;display:grid;place-items:center;overflow:hidden}
+.plate .frame::after{content:"";position:absolute;inset:10px;border:1px solid rgba(27,52,61,.3);pointer-events:none}
+.plate .frame>*{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.plate:hover .frame>*{transform:scale(1.035)}
+.plate .frame>img{width:108%;max-width:none}
+.plate .frame>.room{width:100%;height:100%;object-fit:cover}
+.plate .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px}
+.plate h3{font-size:1.75rem;line-height:1.1}
+.plate:hover h3{color:var(--rose)}
+.plate p{font-size:15px;margin-top:4px}
+.mock{font-style:italic;font-size:13px;opacity:.75}
+.painting{width:60%;border:9px solid #6a5039;background:#f6eedd;padding:6%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.3),0 22px 30px -18px rgba(40,26,14,.55)}
+.painting img{outline:1px solid rgba(27,52,61,.25)}
+@media (max-width:860px){.coll .head{grid-template-columns:1fr}.plates{grid-template-columns:1fr;max-width:460px}}
+</style>
+<div class="fringe" aria-hidden="true"></div>
+<section class="coll" id="collections">
+  <div class="wrap">
+    <div class="head">
+      <h2>The first range, painted by hand</h2>
+      <p>Each design begins as a drawing from the garden. Then comes silk, dye and a fine brush. Cushions, lampshades and paintings open the collection in two designs, the Rose and the Coral, with more ranges to follow.</p>
+    </div>
+    <div class="plates">
+      <a class="plate" href="#cushion">
+        <div class="frame"><video class="room" src="img/striped-chair.mp4" poster="img/striped-chair-poster.jpg" width="720" height="898" autoplay muted loop playsinline aria-label="Slow film of the rose cushion on a red and cream striped chair by a garden window"></video></div>
+        <div class="row"><h3>Cushions</h3><span class="cap">Plate II</span></div>
+        <p>Painted silk fronts with hand-cut fringe.</p>
+      </a>
+      <a class="plate" href="#coral">
+        <div class="frame"><img class="room" src="img/rose-lampshade.jpg" width="1122" height="1402" alt="Scalloped lampshade painted with pink roses, on a green ceramic lamp base in a panelled room"></div>
+        <div class="row"><h3>Lampshades</h3><span class="cap">Plate III</span></div>
+        <p>Painted shades with a scalloped edge.</p>
+      </a>
+      <a class="plate" href="#commissions">
+        <div class="frame"><div class="painting"><img src="img/artwork.jpg" width="800" height="880" alt="Botanical painting of roses in a wooden frame"></div></div>
+        <div class="row"><h3>Paintings</h3><span class="cap">Plate IV</span></div>
+        <p>Botanical studies, framed and ready to hang. <span class="mock">Mock-up until photographed.</span></p>
+      </a>
+    </div>
+  </div>
+</section>
+<div class="fringe" aria-hidden="true" style="transform:scaleY(-1)"></div>
+
+<style>
+.piece{padding-block:clamp(48px,7vw,104px)}
+.piece .main{display:grid;grid-template-columns:7fr 5fr;gap:clamp(16px,4vw,64px);align-items:center}
+.piece h2{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1}
+.piece .latin{font:italic 400 1.35rem/1.3 var(--display);color:var(--rose);margin-top:10px}
+.piece .desc{margin-top:24px;max-width:31em}
+.piece dl{display:grid;grid-template-columns:auto 1fr;gap:0 28px;margin:30px 0 0;border-top:1px solid rgba(27,52,61,.3)}
+.piece dt,.piece dd{margin:0;padding:11px 0;border-bottom:1px solid rgba(27,52,61,.3);font-size:15px}
+.piece dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding-top:14px}
+.piece .buy{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:32px}
+.piece .price{font:400 2rem/1 var(--display);font-variant-numeric:tabular-nums}
+.sample{font-style:italic;font-size:13px;margin-top:16px;opacity:.75}
+.close{display:grid;grid-template-columns:3fr 9fr;gap:24px clamp(24px,4vw,64px);align-items:center;margin-top:clamp(40px,6vw,80px);padding-top:clamp(32px,4vw,56px);border-top:1px solid rgba(27,52,61,.3)}
+.close h3{font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.05}
+.close ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.4vw,36px)}
+.close li{text-align:center}
+.close img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;padding:6px;border:1px solid rgba(27,52,61,.4);margin-bottom:14px}
+@media (max-width:860px){.piece .main,.close{grid-template-columns:1fr}.close ul{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="wrap piece" id="cushion">
+  <div class="main">
+    <img class="shot" src="img/rose-cushion.jpg" width="1254" height="1254" alt="The Rose Cushion, front view">
+    <div>
+      <p class="cap">Cushions</p>
+      <h2>The Rose Cushion</h2>
+      <p class="latin">Rosa × centifolia, with visitors</p>
+      <p class="desc">Two full-blown old roses, painted petal by petal in madder pink against blue-green leaves. Look for the bees, a butterfly and one small caterpillar on the stem.</p>
+      <dl>
+        <dt>Size</dt><dd>45 × 45 cm</dd>
+        <dt>Front</dt><dd>Hand-painted silk</dd>
+        <dt>Trim</dt><dd>Rose and cream cut fringe</dd>
+        <dt>Made</dt><dd>To order, sent within three weeks</dd>
+      </dl>
+      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-rose">Add to bag</button></div>
+      <p class="sample">Name, sizes and price are placeholders for now.</p>
+    </div>
+  </div>
+  <div class="close">
+    <h3>Look closely</h3>
+    <ul>
+      <li><img src="img/bee.jpg" width="150" height="150" alt="Painted bee in flight"><span class="cap">A bee, mid-flight</span></li>
+      <li><img src="img/butterfly.jpg" width="150" height="150" alt="Painted butterfly with striped wings"><span class="cap">A butterfly, resting</span></li>
+      <li><img src="img/caterpillar.jpg" width="170" height="170" alt="Painted caterpillar on a rose stem"><span class="cap">One caterpillar</span></li>
+      <li><img src="img/fringe.jpg" width="220" height="220" alt="Corner of the cushion showing the rose and cream fringe"><span class="cap">The cut fringe</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.coral{padding-top:0}
+.coral .main{grid-template-columns:5fr 7fr;border-top:1px solid rgba(27,52,61,.3);padding-top:clamp(40px,6vw,80px)}
+.coral .latin{color:#b04a3a}
+.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px);margin-top:clamp(40px,6vw,80px)}
+.pair figure{margin:0}
+.pair img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pair figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-top:14px}
+@media (max-width:860px){.coral .main{grid-template-columns:1fr}.coral .main .shot{order:-1}}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
+</style>
+<section class="wrap piece coral" id="coral">
+  <div class="main">
+    <div>
+      <p class="cap">Cushions</p>
+      <h2>The Coral Cushion</h2>
+      <p class="latin">Red coral, with two shells</p>
+      <p class="desc">A branch of red coral rising from its rock, painted in warm reds on cream, with a scallop and a spiral shell at its foot.</p>
+      <dl>
+        <dt>Size</dt><dd>45 × 45 cm</dd>
+        <dt>Front</dt><dd>Hand-painted silk</dd>
+        <dt>Trim</dt><dd>Coral and cream cut fringe</dd>
+        <dt>Made</dt><dd>To order, sent within three weeks</dd>
+      </dl>
+      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-coral">Add to bag</button></div>
+      <p class="sample">Name, sizes and price are placeholders for now.</p>
+    </div>
+    <img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with a coral and cream fringe">
+  </div>
+  <div class="pair">
+    <figure>
+      <img src="img/coral-chair.jpg" width="1122" height="1402" alt="The coral cushion on a cane armchair with a striped seat, beside a window looking out to sea">
+      <figcaption class="cap"><span>Plate V</span><span>By the sea.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="img/coral-sofa.jpg" width="1122" height="1402" alt="The coral cushion on a green velvet sofa in a sunlit room with open doors to a terrace, an olive tree and the sea">
+      <figcaption class="cap"><span>Plate VI</span><span>For the holiday house.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="img/coral-lampshade.jpg" width="1122" height="1402" alt="Scalloped lampshade painted with red coral and shells on a pale blue ceramic lamp base">
+      <figcaption class="cap"><span>Plate VII</span><span>The Coral Lampshade. Price to come.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.making{background:var(--leaf);color:var(--linen)}
+.making .wrap{display:grid;grid-template-columns:4fr 8fr;gap:clamp(28px,6vw,96px);align-items:center;padding-block:clamp(56px,8vw,112px)}
+.making .film{width:100%;max-width:400px;aspect-ratio:4/5;object-fit:cover;padding:8px;border:1px solid rgba(241,230,209,.55);justify-self:center}
+.making h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.02}
+.making ol{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(24px,4vw,56px);counter-reset:step}
+.making li{counter-increment:step;border-top:1px solid rgba(241,230,209,.35);padding-top:16px}
+.making li::before{content:counter(step);font:italic 400 2rem/1 var(--display);color:var(--rose-soft)}
+.making h3{font-size:1.6rem;margin:6px 0 6px}
+.making li p{font-size:15.5px;max-width:28em;opacity:.92}
+.making .sample{margin-top:28px}
+@media (max-width:860px){.making .wrap{grid-template-columns:1fr}.making .film{max-width:340px}.making ol{grid-template-columns:1fr}}
+</style>
+<section class="making" id="making">
+  <div class="wrap">
+    <video class="film" src="img/painting.mp4" poster="img/painting-poster.jpg" width="720" height="898" autoplay muted loop playsinline aria-label="A fine brush painting a rose petal on silk"></video>
+    <div>
+      <h2>How the painted pieces are made</h2>
+      <ol>
+        <li><h3>Drawn</h3><p>Each design starts as a pencil study of the plant, with its buds, leaves and whatever happens to be crawling on it.</p></li>
+        <li><h3>Outlined</h3><p>The drawing is traced on to stretched silk in a fine resist line, which keeps each colour in its place.</p></li>
+        <li><h3>Painted</h3><p>Dye is laid in by brush, pale washes first and the deep tones last, so the petals keep their light.</p></li>
+        <li><h3>Finished</h3><p>The silk is fixed, pressed and sewn, then trimmed with fringe chosen to suit the painting.</p></li>
+      </ol>
+      <p class="sample">Draft wording, to be replaced with her own account of the process.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.comm{background:var(--linen)}
+.comm .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(28px,6vw,96px);padding-block:clamp(56px,8vw,112px)}
+.comm h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.02}
+.comm .say{margin-top:22px;max-width:30em}
+.comm .say+.say{margin-top:14px}
+.comm form{display:grid;gap:22px;align-content:start}
+.comm label{display:grid;gap:6px}
+.comm input,.comm textarea{font:400 17px/1.5 var(--body);color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(27,52,61,.55);padding:8px 0;border-radius:0;width:100%}
+.comm textarea{min-height:110px;resize:vertical}
+.comm input:focus,.comm textarea:focus{outline:0;border-bottom-color:var(--rose);box-shadow:0 1px 0 var(--rose)}
+.comm .btn{justify-self:start}
+#enquiry-note{font-style:italic;font-size:15px;color:var(--rose);min-height:1.7em}
+@media (max-width:860px){.comm .wrap{grid-template-columns:1fr}}
+</style>
+<div class="fringe" aria-hidden="true"></div>
+<section class="comm" id="commissions">
+  <div class="wrap">
+    <div>
+      <h2>Something painted for one room</h2>
+      <p class="say">A favourite flower from your own garden. A pair of shades to sit with the curtains. A cushion in the colours of a painting you already own.</p>
+      <p class="say">Tell the studio what you have in mind and you will get a sketch and a price before anything is painted.</p>
+    </div>
+    <form id="enquiry" novalidate>
+      <label><span class="cap">Your name</span><input id="enq-name" name="name" type="text" autocomplete="name"></label>
+      <label><span class="cap">Email</span><input id="enq-email" name="email" type="email" autocomplete="email"></label>
+      <label><span class="cap">What would you like made?</span><textarea id="enq-idea" name="idea"></textarea></label>
+      <button class="btn" type="submit">Send enquiry</button>
+      <p id="enquiry-note" role="status"></p>
+    </form>
+  </div>
+</section>
+<div class="fringe" aria-hidden="true" style="transform:scaleY(-1)"></div>
+
+<style>
+.about{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(56px,8vw,112px)}
+.about img{width:clamp(150px,18vw,230px);aspect-ratio:1;object-fit:cover;border-radius:50%;padding:7px;border:1px solid rgba(27,52,61,.4)}
+.about blockquote{margin:0;font:italic 400 clamp(1.5rem,2.6vw,2.2rem)/1.32 var(--display);max-width:26em}
+.about .cap{display:block;margin-bottom:16px}
+.about .sample{margin-top:18px}
+@media (max-width:640px){.about{grid-template-columns:1fr}}
+</style>
+<section class="wrap about" id="about">
+  <img src="img/buds.jpg" width="220" height="220" alt="Painted rosebuds">
+  <div>
+    <span class="cap">About the maker</span>
+    <blockquote>Her story goes here, in her own words. How she came to paint on silk, where she works, and which flowers she never tires of painting.</blockquote>
+    <p class="sample">Placeholder until she has written a few lines. A portrait in the studio would sit well in place of the rosebuds.</p>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{background:var(--ink);color:var(--linen)}
+.foot .wrap{display:grid;grid-template-columns:5fr repeat(3,2fr);gap:32px clamp(20px,4vw,56px);padding-block:clamp(44px,6vw,72px) 28px}
+.foot .mark{text-align:left;display:block}
+.foot .mark img{width:min(340px,100%);margin:0}
+.foot .blurb{margin-top:18px;font-size:15px;max-width:24em;opacity:.85}
+.foot h3{font:400 11px/1.6 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--rose-soft);margin-bottom:12px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
+.foot ul a{text-decoration:none}
+.foot ul a:hover{color:var(--rose-soft)}
+.foot .legal{grid-column:1/-1;border-top:1px solid rgba(241,230,209,.25);padding-top:20px;opacity:.7}
+@media (max-width:860px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .wrap>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="mark" href="#top-of-page"><img src="img/logo-linen.png" width="720" height="360" alt="This Pleasant Land"></a>
+      <p class="blurb">Things for the house. Of England, made in England.</p>
+    </div>
+    <div><h3>Shop</h3><ul><li><a href="#cushion">Cushions</a></li><li><a href="#collections">Paintings</a></li><li><a href="#collections">Lampshades</a></li></ul></div>
+    <div><h3>Studio</h3><ul><li><a href="#about">About the maker</a></li><li><a href="#making">The making</a></li><li><a href="#commissions">Commissions</a></li></ul></div>
+    <div><h3>Help</h3><ul><li><a href="#commissions">Delivery</a></li><li><a href="#commissions">Returns</a></li><li><a href="#commissions">Caring for silk</a></li></ul></div>
+    <p class="cap legal">© 2026 This Pleasant Land</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video').forEach(function(v){v.removeAttribute('autoplay');v.pause()})}
+  var bag=0,count=document.getElementById('bag-count');
+  document.querySelectorAll('.add-to-bag').forEach(function(add){
+    var timer;
+    add.addEventListener('click',function(){
+      bag+=1;count.textContent=bag;add.textContent='Added to bag';
+      clearTimeout(timer);timer=setTimeout(function(){add.textContent='Add to bag'},1600);
+    });
+  });
+  document.getElementById('enquiry').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('enquiry-note').textContent='Design preview: this form is not connected yet, so nothing has been sent.';
+  });
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
