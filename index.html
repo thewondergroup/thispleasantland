@@ -600,7 +600,7 @@ p{margin:0}
 </style>
 <div data-view id="english-garden" hidden>
   <section class="col garden band">
-    <div class="fringe" aria-hidden="true"></div>
+    <div class="roseband" aria-hidden="true"></div>
     <div class="wrap">
       <div>
         <span class="cap no">Collection No. 1</span>
@@ -641,7 +641,7 @@ p{margin:0}
 
 <div data-view id="english-coast" hidden>
   <section class="col coast band">
-    <div class="tide" aria-hidden="true"></div>
+    <div class="seaband" aria-hidden="true"></div>
     <div class="wrap">
       <div>
         <span class="cap no">Collection No. 2</span>
@@ -1200,8 +1200,8 @@ p{margin:0}
   function toTop(){window.scrollTo({top:0,left:0,behavior:'instant'})}
   function route(first){
     var id=location.hash.slice(1),el=id?document.getElementById(id):null,view=(el&&el.closest('[data-view]'))||home;
-    document.body.classList.toggle('sea',/coast|coral/.test(view.id||''));
-    document.body.classList.toggle('rose',/garden|rose|leaf/.test(view.id||''));
+    document.body.classList.toggle('sea',/coral/.test(view.id||''));
+    document.body.classList.toggle('rose',/rose|leaf/.test(view.id||''));
     views.forEach(function(v){
       var on=v===view;v.hidden=!on;
       v.querySelectorAll('video').forEach(function(x){
