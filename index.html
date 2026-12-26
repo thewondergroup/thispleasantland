@@ -52,6 +52,72 @@ p{margin:0}
 @media (max-width:860px){.top{grid-template-columns:1fr;justify-items:center;gap:14px;padding-block:20px 14px}.top nav:not(.right),.only-wide{display:none}.only-narrow{display:inline}.top nav.right{justify-content:center;flex-wrap:nowrap;white-space:nowrap;gap:clamp(14px,5vw,36px);width:100%;padding-top:14px;border-top:1px solid rgba(27,52,61,.22)}.mark{order:-1}.mark img{width:190px}}
 @media (max-width:420px){.top nav.right{font-size:10px;letter-spacing:.13em}}
 </style>
+<style>
+.season{background:var(--ink);color:var(--linen)}
+.season p{margin:0;display:flex;align-items:center;justify-content:center;gap:10px 14px;padding-block:9px;min-height:48px}
+.season svg{flex:none;width:30px;height:30px;overflow:visible}
+.season .ring{fill:none;stroke:currentColor;stroke-opacity:.45;stroke-width:1}
+.season .tick{stroke:currentColor;stroke-opacity:.6;stroke-width:1}
+.season .gone{fill:none;stroke:var(--rose-soft);stroke-width:1.6;stroke-linecap:round}
+.season .sun circle{fill:var(--rose-soft)}
+.season .sun line{stroke:var(--rose-soft);stroke-width:1;stroke-linecap:round}
+.season .name{font:italic 400 1.2rem/1 var(--display)}
+.season .count{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding-left:14px;border-left:1px solid rgba(241,230,209,.35);line-height:1.5}
+@media (max-width:420px){.season .count{letter-spacing:.14em;font-size:10px}}
+</style>
+<div class="season" id="season" hidden>
+  <p class="wrap">
+    <svg viewBox="-16 -16 32 32" aria-hidden="true">
+      <circle class="ring" r="11"/>
+      <path class="tick" d="M0 -15.5V-12.5M0 12.5V15.5M-15.5 0H-12.5M12.5 0H15.5"/>
+      <path class="gone" id="season-arc" d=""/>
+      <g class="sun" id="season-sun"><path d="M0 -5V-3.4M0 3.4V5M-5 0H-3.4M3.4 0H5M-3.5 -3.5L-2.4 -2.4M2.4 2.4L3.5 3.5M-3.5 3.5L-2.4 2.4M2.4 -2.4L3.5 -3.5" stroke="#e4a6a6" stroke-width="1" stroke-linecap="round" fill="none"/><circle r="2.1"/></g>
+    </svg>
+    <span class="name" id="season-name"></span>
+    <span class="count" id="season-count"></span>
+  </p>
+</div>
+<script>
+(function(){
+  /* The turning year, for England. Solstices and equinoxes are worked out from the
+     date (Meeus, mean values: within about half an hour), so nothing needs updating. */
+  var K=[[2451623.80984,365242.37404,.05169,-.00411,-.00057],
+         [2451716.56767,365241.62603,.00325,.00888,-.0003],
+         [2451810.21715,365242.01767,-.11575,.00337,.00078],
+         [2451900.05952,365242.74049,-.06223,-.00823,.00032]];
+  function turn(year,i){var y=(year-2000)/1000,k=K[i];
+    return new Date(((k[0]+k[1]*y+k[2]*y*y+k[3]*y*y*y+k[4]*y*y*y*y)-2440587.5)*864e5)}
+  function day(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+  var S=[{name:['Early spring','High spring','Late spring'],next:'midsummer',day:'The spring equinox',note:'Day and night in balance'},
+         {name:['Midsummer','High summer','Late summer'],next:'autumn',day:'The summer solstice',note:'The longest day of the year'},
+         {name:['Early autumn','Deep autumn','Late autumn'],next:'midwinter',day:'The autumn equinox',note:'Day and night in balance'},
+         {name:['Midwinter','Deep winter','Winter\u2019s end'],next:'spring',day:'The winter solstice',note:'The longest night, and the light returns'}];
+  window.seasonNow=function(now){
+    var y=now.getFullYear(),all=[],i,j;
+    for(j=y-1;j<=y+1;j++)for(i=0;i<4;i++)all.push({i:i,at:turn(j,i)});
+    var today=day(now),k=0;
+    while(k<all.length-1&&day(all[k+1].at)<=today)k++;
+    var from=all[k],to=all[k+1],s=S[from.i];
+    var span=to.at-from.at,part=Math.min(Math.max((now-from.at)/span,0),.9999);
+    var left=Math.round((day(to.at)-today)/864e5);
+    var onDay=day(from.at).getTime()===today.getTime();
+    return {name:onDay?s.day:s.name[Math.floor(part*3)],
+            count:onDay?s.note:(left===1?'One day until '+s.next:left+' days until '+s.next),
+            start:from.i/4,pos:(from.i+part)/4};
+  };
+  function pt(t,r){var a=(t-.25)*2*Math.PI; /* midsummer at the top, midwinter at the foot, turning clockwise */
+    return [(r*Math.sin(a)).toFixed(2),(-r*Math.cos(a)).toFixed(2)]}
+  var box=document.getElementById('season');
+  try{
+    var n=seasonNow(new Date()),a=pt(n.start,11),b=pt(n.pos,11);
+    document.getElementById('season-name').textContent=n.name;
+    document.getElementById('season-count').textContent=n.count;
+    document.getElementById('season-arc').setAttribute('d','M'+a[0]+' '+a[1]+'A11 11 0 0 1 '+b[0]+' '+b[1]);
+    document.getElementById('season-sun').setAttribute('transform','translate('+b[0]+' '+b[1]+')');
+    box.hidden=false;
+  }catch(e){}
+})();
+</script>
 <header class="wrap top">
   <nav class="cap" aria-label="Collections">
     <a href="#english-garden">The English Garden</a><a href="#english-coast">The English Coast</a>
