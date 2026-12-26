@@ -126,7 +126,7 @@ p{margin:0}
 .types nav a{font:400 clamp(1.8rem,3vw,2.6rem)/1.1 var(--display);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px}
 .types nav a:hover{color:var(--rose)}
 @media (max-width:860px){.col .intro{grid-template-columns:1fr}.col .mood{justify-self:start;max-width:none;aspect-ratio:5/4}.goods{grid-template-columns:1fr 1fr}.goods.three{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:560px){.goods.three{grid-template-columns:1fr 1fr}.col .mood{aspect-ratio:4/5}}
+@media (max-width:560px){.goods.three{grid-template-columns:1fr 1fr}.goods.three li:nth-child(3){display:none}.goods{gap:22px 14px}.goods span{font-size:1.12rem;margin-top:9px}.col .mood{aspect-ratio:4/5}.col .btn,.comm .btn,.closing .btn{display:block;width:100%;text-align:center}.types{justify-content:center;text-align:center}.types h2{width:100%}.types nav{justify-content:center}}
 </style>
 <div id="collections">
 <section class="col garden" id="garden">
@@ -265,6 +265,7 @@ p{margin:0}
 <style>
 .closing{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;padding-block:clamp(48px,7vw,96px)}
 .closing .verse{font-size:clamp(1.5rem,2.8vw,2.3rem)}
+@media (max-width:560px){.closing{justify-content:center;text-align:center}.closing .verse{padding-left:0;border-left:0;font-size:1.35rem}}
 </style>
 <section class="wrap closing" id="about">
   <blockquote class="verse">This blessed plot, this earth, this realm, this England.<cite>Shakespeare, Richard II</cite></blockquote>
@@ -312,6 +313,7 @@ p{margin:0}
 @media (max-width:860px){.close{grid-template-columns:1fr}.close ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.bytype .cols{grid-template-columns:1fr}}
 @media (max-width:640px){.tiles.three{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.tiles,.tiles.three{row-gap:38px}}
 @media (max-width:420px){.tiles,.tiles.three{grid-template-columns:1fr}}
 </style>
 <div data-view id="english-garden" hidden>
