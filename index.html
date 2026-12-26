@@ -67,28 +67,81 @@ p{margin:0}
 </style>
 <style>
 .season{background:var(--ink);color:var(--linen)}
-.season p{margin:0;display:flex;align-items:center;justify-content:center;gap:10px 14px;padding-block:9px;min-height:48px}
-.season svg{flex:none;width:30px;height:30px;overflow:visible}
+.season-bar{display:flex;align-items:center;justify-content:center;gap:10px 14px;width:100%;min-height:50px;padding:8px 18px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:left}
+.season-bar:hover .name,.season-bar[aria-expanded="true"] .name{color:var(--rose-soft)}
+.season-bar svg.dial{flex:none;width:32px;height:32px;overflow:visible}
 .season .ring{fill:none;stroke:currentColor;stroke-opacity:.45;stroke-width:1}
-.season .tick{stroke:currentColor;stroke-opacity:.6;stroke-width:1}
+.season .tick{stroke:currentColor;stroke-opacity:.6;stroke-width:1;fill:none}
 .season .gone{fill:none;stroke:var(--rose-soft);stroke-width:1.6;stroke-linecap:round}
 .season .sun circle{fill:var(--rose-soft)}
-.season .sun line{stroke:var(--rose-soft);stroke-width:1;stroke-linecap:round}
-.season .name{font:italic 400 1.2rem/1 var(--display)}
-.season .count{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding-left:14px;border-left:1px solid rgba(241,230,209,.35);line-height:1.5}
-@media (max-width:420px){.season .count{letter-spacing:.14em;font-size:10px}}
+.season .sun path{stroke:var(--rose-soft);stroke-width:1;stroke-linecap:round;fill:none}
+.season .name{font:italic 400 1.25rem/1 var(--display);transition:color .2s}
+.season .bit{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding-left:14px;border-left:1px solid rgba(241,230,209,.35);line-height:1.5}
+.season .chev{flex:none;width:7px;height:7px;margin-left:4px;border-right:1px solid;border-bottom:1px solid;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
+.season-bar[aria-expanded="true"] .chev{transform:translateY(2px) rotate(-135deg)}
+.almanac{border-top:1px solid rgba(241,230,209,.2);animation:almanac .45s cubic-bezier(.2,.7,.2,1) both}
+.almanac[hidden]{display:none}
+@keyframes almanac{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.almanac .wrap{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:clamp(28px,6vw,88px);padding-block:clamp(30px,4vw,52px) clamp(34px,4.6vw,60px)}
+.almanac svg.wheel{width:clamp(250px,26vw,330px);height:auto;overflow:visible;justify-self:center}
+.wheel .ring{stroke-opacity:.5}
+.wheel .gone{stroke-width:3}
+.wheel text{fill:currentColor;font-family:var(--body)}
+.wheel .q{font-size:8.2px;letter-spacing:.2em;text-transform:uppercase}
+.wheel .d{font-size:8px;font-style:italic;opacity:.8}
+.wheel .big{font:400 46px/1 var(--display);fill:var(--linen)}
+.wheel .small{font-size:7.6px;letter-spacing:.2em;text-transform:uppercase}
+.almanac h2{font:italic 400 clamp(2.4rem,4.6vw,3.8rem)/1 var(--display);color:var(--linen)}
+.almanac .turn{margin:14px 0 0;font-size:17px;max-width:30em}
+.almanac .verse{margin-top:26px;font-size:clamp(1.25rem,2vw,1.6rem);color:var(--rose-soft)}
+.almanac .verse cite{color:var(--linen)}
+.almanac .light{margin:26px 0 0;padding-top:18px;border-top:1px solid rgba(241,230,209,.25);font-size:15.5px;max-width:34em}
+@media (max-width:760px){
+  .almanac .wrap{grid-template-columns:1fr;text-align:center;gap:22px}
+  .almanac .turn,.almanac .light{margin-inline:auto}
+  .season .bit.extra{display:none}
+}
+@media (max-width:420px){.season .bit{letter-spacing:.14em;font-size:10px}}
+@media (prefers-reduced-motion:reduce){.almanac{animation:none}}
 </style>
 <div class="season" id="season" hidden>
-  <p class="wrap">
-    <svg viewBox="-16 -16 32 32" aria-hidden="true">
+  <button class="season-bar" type="button" id="season-bar" aria-expanded="false" aria-controls="almanac">
+    <svg class="dial" viewBox="-16 -16 32 32" aria-hidden="true">
       <circle class="ring" r="11"/>
       <path class="tick" d="M0 -15.5V-12.5M0 12.5V15.5M-15.5 0H-12.5M12.5 0H15.5"/>
       <path class="gone" id="season-arc" d=""/>
-      <g class="sun" id="season-sun"><path d="M0 -5V-3.4M0 3.4V5M-5 0H-3.4M3.4 0H5M-3.5 -3.5L-2.4 -2.4M2.4 2.4L3.5 3.5M-3.5 3.5L-2.4 2.4M2.4 -2.4L3.5 -3.5" stroke="#e4a6a6" stroke-width="1" stroke-linecap="round" fill="none"/><circle r="2.1"/></g>
+      <g class="sun" id="season-sun"><path d="M0 -5V-3.4M0 3.4V5M-5 0H-3.4M3.4 0H5M-3.5 -3.5L-2.4 -2.4M2.4 2.4L3.5 3.5M-3.5 3.5L-2.4 2.4M2.4 -2.4L3.5 -3.5"/><circle r="2.1"/></g>
     </svg>
     <span class="name" id="season-name"></span>
-    <span class="count" id="season-count"></span>
-  </p>
+    <span class="bit" id="season-count"></span>
+    <span class="bit extra" id="season-mood"></span>
+    <span class="chev" aria-hidden="true"></span>
+    <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Open the almanac</span>
+  </button>
+  <div class="almanac" id="almanac" hidden>
+    <div class="wrap">
+      <svg class="wheel" viewBox="-110 -110 220 220" role="img" aria-labelledby="wheel-title">
+        <title id="wheel-title">The wheel of the year, with today marked</title>
+        <circle class="ring" r="66"/>
+        <path class="tick" d="M0 -76V-58M0 58V76M-76 0H-58M58 0H76"/>
+        <path class="tick" d="M-49.5 -49.5L-43.8 -43.8M49.5 -49.5L43.8 -43.8M-49.5 49.5L-43.8 43.8M49.5 49.5L43.8 43.8" style="stroke-opacity:.35"/>
+        <path class="gone" id="wheel-arc" d=""/>
+        <g class="sun" id="wheel-sun"><path d="M0 -9V-6.2M0 6.2V9M-9 0H-6.2M6.2 0H9M-6.4 -6.4L-4.4 -4.4M4.4 4.4L6.4 6.4M-6.4 6.4L-4.4 4.4M4.4 -4.4L6.4 -6.4" style="stroke-width:1.3"/><circle r="3.8"/></g>
+        <text class="q" text-anchor="middle" x="0" y="-93">Midsummer</text><text class="d" text-anchor="middle" x="0" y="-82" id="wd-1"></text>
+        <text class="q" text-anchor="middle" x="0" y="91">Midwinter</text><text class="d" text-anchor="middle" x="0" y="102" id="wd-3"></text>
+        <text class="q" text-anchor="end" x="-80" y="-1">Spring</text><text class="d" text-anchor="end" x="-80" y="10" id="wd-0"></text>
+        <text class="q" text-anchor="start" x="80" y="-1">Autumn</text><text class="d" text-anchor="start" x="80" y="10" id="wd-2"></text>
+        <text class="big" text-anchor="middle" x="0" y="10" id="wheel-days"></text>
+        <text class="small" text-anchor="middle" x="0" y="27" id="wheel-until"></text>
+      </svg>
+      <div>
+        <h2 id="alm-name"></h2>
+        <p class="turn" id="alm-turn"></p>
+        <blockquote class="verse" id="alm-verse"></blockquote>
+        <p class="light" id="alm-light"></p>
+      </div>
+    </div>
+  </div>
 </div>
 <script>
 (function(){
@@ -101,10 +154,14 @@ p{margin:0}
   function turn(year,i){var y=(year-2000)/1000,k=K[i];
     return new Date(((k[0]+k[1]*y+k[2]*y*y+k[3]*y*y*y+k[4]*y*y*y*y)-2440587.5)*864e5)}
   function day(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
-  var S=[{name:['Early spring','High spring','Late spring'],next:'midsummer',day:'The spring equinox',note:'Day and night in balance'},
-         {name:['Midsummer','High summer','Late summer'],next:'autumn',day:'The summer solstice',note:'The longest day of the year'},
-         {name:['Early autumn','Deep autumn','Late autumn'],next:'midwinter',day:'The autumn equinox',note:'Day and night in balance'},
-         {name:['Midwinter','Deep winter','Winter\u2019s end'],next:'spring',day:'The winter solstice',note:'The longest night, and the light returns'}];
+  var S=[{name:['Early spring','High spring','Late spring'],next:'midsummer',day:'The spring equinox',note:'Day and night in balance',full:'the summer solstice',mood:'The days are lengthening',
+          verse:['Oh, to be in England','Now that April\u2019s there'],by:'Robert Browning'},
+         {name:['Midsummer','High summer','Late summer'],next:'autumn',day:'The summer solstice',note:'The longest day of the year',full:'the autumn equinox',mood:'The evenings are long and light',
+          verse:['Rough winds do shake the darling buds of May,','And summer\u2019s lease hath all too short a date'],by:'Shakespeare, Sonnet 18'},
+         {name:['Early autumn','Deep autumn','Late autumn'],next:'midwinter',day:'The autumn equinox',note:'Day and night in balance',full:'the winter solstice',mood:'The nights are drawing in',
+          verse:['Season of mists and mellow fruitfulness,','Close bosom-friend of the maturing sun'],by:'John Keats, To Autumn'},
+         {name:['Midwinter','Deep winter','Winter\u2019s end'],next:'spring',day:'The winter solstice',note:'The longest night, and the light returns',full:'the spring equinox',mood:'The light is returning',
+          verse:['In the bleak mid-winter','Frosty wind made moan'],by:'Christina Rossetti'}];
   window.seasonNow=function(now){
     var y=now.getFullYear(),all=[],i,j;
     for(j=y-1;j<=y+1;j++)for(i=0;i<4;i++)all.push({i:i,at:turn(j,i)});
@@ -116,19 +173,52 @@ p{margin:0}
     var onDay=day(from.at).getTime()===today.getTime();
     return {name:onDay?s.day:s.name[Math.floor(part*3)],
             count:onDay?s.note:(left===1?'One day until '+s.next:left+' days until '+s.next),
-            start:from.i/4,pos:(from.i+part)/4};
+            start:from.i/4,pos:(from.i+part)/4,
+            s:s,left:left,onDay:onDay,to:to,marks:all.slice(k,k+4)};
+  };
+  /* Hours of daylight at the middle of England (52.4 degrees north), sunrise to sunset. */
+  window.daylight=function(d){
+    var n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,1))/864e5);
+    var g=2*Math.PI/365*(n+.5);
+    var dec=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g);
+    var phi=52.4*Math.PI/180,c=Math.cos(90.833*Math.PI/180)/(Math.cos(phi)*Math.cos(dec))-Math.tan(phi)*Math.tan(dec);
+    return 2*Math.acos(Math.max(-1,Math.min(1,c)))*12/Math.PI;
   };
   function pt(t,r){var a=(t-.25)*2*Math.PI; /* midsummer at the top, midwinter at the foot, turning clockwise */
     return [(r*Math.sin(a)).toFixed(2),(-r*Math.cos(a)).toFixed(2)]}
-  var box=document.getElementById('season');
-  try{
-    var n=seasonNow(new Date()),a=pt(n.start,11),b=pt(n.pos,11);
-    document.getElementById('season-name').textContent=n.name;
-    document.getElementById('season-count').textContent=n.count;
-    document.getElementById('season-arc').setAttribute('d','M'+a[0]+' '+a[1]+'A11 11 0 0 1 '+b[0]+' '+b[1]);
-    document.getElementById('season-sun').setAttribute('transform','translate('+b[0]+' '+b[1]+')');
-    box.hidden=false;
-  }catch(e){}
+  function arc(a,b,r){return 'M'+a[0]+' '+a[1]+'A'+r+' '+r+' 0 0 1 '+b[0]+' '+b[1]}
+  function put(id,text){document.getElementById(id).textContent=text}
+  var MONTH=['January','February','March','April','May','June','July','August','September','October','November','December'],
+      WEEK=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  window.seasonPaint=function(now){
+    var n=seasonNow(now),s=n.s;
+    put('season-name',n.name);put('season-count',n.count);put('season-mood',s.mood);
+    document.getElementById('season-arc').setAttribute('d',arc(pt(n.start,11),pt(n.pos,11),11));
+    document.getElementById('season-sun').setAttribute('transform','translate('+pt(n.pos,11).join(' ')+')');
+    document.getElementById('wheel-arc').setAttribute('d',arc(pt(n.start,66),pt(n.pos,66),66));
+    document.getElementById('wheel-sun').setAttribute('transform','translate('+pt(n.pos,66).join(' ')+')');
+    n.marks.forEach(function(m){put('wd-'+m.i,m.at.getDate()+' '+MONTH[m.at.getMonth()].slice(0,3))});
+    put('wheel-days',n.onDay?'':String(n.left));
+    put('wheel-until',n.onDay?'Today':(n.left===1?'day':'days')+' until '+s.next);
+    put('alm-name',n.name);
+    var when=WEEK[n.to.at.getDay()]+' '+n.to.at.getDate()+' '+MONTH[n.to.at.getMonth()];
+    put('alm-turn',n.onDay?s.note+'. '+s.full.charAt(0).toUpperCase()+s.full.slice(1)+' follows on '+when+'.'
+                          :(n.left===1?'One day':n.left+' days')+' until '+s.full+', on '+when+'.');
+    var v=document.getElementById('alm-verse');v.textContent='';
+    s.verse.forEach(function(line,i){if(i)v.appendChild(document.createElement('br'));v.appendChild(document.createTextNode(line))});
+    var c=document.createElement('cite');c.textContent=s.by;v.appendChild(c);
+    var h=daylight(now),was=daylight(new Date(now.getFullYear(),now.getMonth(),now.getDate()-1)),m=Math.round(h*60),diff=(h-was)*60;
+    put('alm-light','About '+Math.floor(m/60)+' hours'+(m%60?' '+(m%60)+' minutes':'')+' of daylight today in the heart of England, '+
+        (diff>.15?'and the days are lengthening.':diff<-.15?'and the days are shortening.':'with the year at its turn.'));
+  };
+  var box=document.getElementById('season'),bar=document.getElementById('season-bar'),alm=document.getElementById('almanac');
+  function shut(){alm.hidden=true;bar.setAttribute('aria-expanded','false')}
+  bar.addEventListener('click',function(){
+    if(alm.hidden){alm.hidden=false;bar.setAttribute('aria-expanded','true')}else{shut()}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!alm.hidden){shut();bar.focus()}});
+  window.addEventListener('hashchange',shut);
+  try{seasonPaint(new Date());box.hidden=false}catch(e){}
 })();
 </script>
 <style>
