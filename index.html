@@ -233,7 +233,8 @@ p{margin:0}
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!alm.hidden){shut();bar.focus()}});
   window.addEventListener('hashchange',shut);
-  try{seasonPaint(new Date());box.hidden=false}catch(e){}
+  /* Season strip switched off for now. To bring it back, restore box.hidden=false after seasonPaint. */
+  try{seasonPaint(new Date())}catch(e){}
 })();
 </script>
 <style>
@@ -530,7 +531,7 @@ p{margin:0}
 .band>.wrap{display:grid;grid-template-columns:7fr 5fr;grid-template-areas:none;gap:clamp(28px,6vw,96px);align-items:center;padding-block:clamp(48px,7vw,96px)}
 .band h2{font-size:clamp(3rem,6.2vw,5.4rem)}
 .band .tale{max-width:36em}
-.arrive{display:block;width:100%;height:calc(100svh - 274px);min-height:380px;max-height:56.25vw;object-fit:cover;object-position:50% 46%;background:var(--linen)}
+.arrive{display:block;width:100%;height:calc(100svh - 224px);min-height:380px;max-height:56.25vw;object-fit:cover;object-position:50% 46%;background:var(--linen)}
 .arrive+.band>.wrap{padding-block:clamp(34px,4.4vw,60px) clamp(44px,5.6vw,76px)}
 .arrive+.band .tale{margin-top:0;justify-self:end}
 @media (min-width:861px){.arrive+.band>.wrap{grid-template-columns:8fr 4fr}}
