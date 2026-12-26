@@ -532,11 +532,15 @@ p{margin:0}
 .band h2{font-size:clamp(3rem,6.2vw,5.4rem)}
 .band .tale{max-width:36em}
 .arrive{display:block;width:100%;height:calc(100svh - 224px);min-height:380px;max-height:56.25vw;object-fit:cover;object-position:50% 46%;background:var(--linen)}
+.closing{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 56%;background:var(--linen)}
+.closing+.back{padding-top:clamp(28px,4vw,48px)}
+@media (max-width:860px){.closing{aspect-ratio:16/9}}
+@media (max-width:560px){.closing{aspect-ratio:4/5}#english-garden .closing{object-position:70% 50%}#english-coast .closing{object-position:92% 50%}}
 .arrive+.band>.wrap{padding-block:clamp(34px,4.4vw,60px) clamp(44px,5.6vw,76px)}
 .arrive+.band .tale{margin-top:0;justify-self:end}
 @media (min-width:861px){.arrive+.band>.wrap{grid-template-columns:8fr 4fr}}
 @media (max-width:860px){.arrive{height:auto;min-height:0;max-height:none;aspect-ratio:16/9}.arrive+.band .tale{justify-self:start}}
-@media (max-width:560px){.arrive{aspect-ratio:4/5}#english-garden .arrive{object-position:70% 50%}#english-coast .arrive{object-position:76% 50%}}
+@media (max-width:560px){.arrive{aspect-ratio:4/5}#english-garden .arrive{object-position:11% 50%}#english-coast .arrive{object-position:76% 50%}}
 @media (min-width:861px){#english-coast .arrive{object-position:50% 72%}}
 .band .mood{width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;justify-self:end}
 .plain{padding-top:clamp(40px,6vw,80px)}
@@ -607,7 +611,7 @@ p{margin:0}
 @media (max-width:560px){.gallery.pair{grid-template-columns:1fr}.info .btn{flex:1 1 100%;text-align:center}.making ol{grid-template-columns:1fr}.tile h3{font-size:1.2rem}}
 </style>
 <div data-view id="english-garden" hidden>
-  <img class="arrive" src="img/garden-room.jpg" width="1672" height="941" alt="A window seat beneath a wall painted with the English Garden landscape, with the Rose Cushion and a rose lampshade on a side table">
+  <img class="arrive" src="img/garden-study.jpg" width="1672" height="941" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window">
   <section class="col garden band">
     <div class="roseband" aria-hidden="true"></div>
     <div class="wrap">
@@ -642,12 +646,13 @@ p{margin:0}
       <p class="cost soon">Price to come</p>
     </a>
     <a class="tile wide" href="#garden-wallpaper">
-      <div class="pic"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills"></div>
+      <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
       <h3>The English Garden Wallpaper</h3>
       <p class="cost soon">Price to come</p>
     </a>
   </div>
   </section>
+  <img class="closing" src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall painted with the English Garden landscape, with the Rose Cushion and a rose lampshade on a side table">
   <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
 </div>
 
@@ -688,6 +693,7 @@ p{margin:0}
     </a>
   </div>
   </section>
+  <img class="closing" src="img/coast-orangery.jpg" width="1672" height="941" loading="lazy" alt="A sunlit orangery papered with the English Coast landscape, with the Coral Lampshade on a side table and the Coral Cushion on a wicker sofa">
   <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
 </div>
 
@@ -777,7 +783,7 @@ p{margin:0}
       <p class="cost soon">Price to come</p>
     </a>
     <a class="tile wide" href="#garden-wallpaper">
-      <div class="pic"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills"></div>
+      <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
       <h3>The English Garden Wallpaper</h3><span class="of">The English Garden</span>
       <p class="cost soon">Price to come</p>
     </a>
@@ -1041,7 +1047,7 @@ p{margin:0}
   <section class="wrap pieces">
   <div class="tiles">
     <a class="tile wide" href="#garden-wallpaper">
-      <div class="pic"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills"></div>
+      <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
       <h3>The English Garden Wallpaper</h3><span class="of">The English Garden</span>
       <p class="cost soon">Price to come</p>
     </a>
@@ -1058,7 +1064,8 @@ p{margin:0}
   <p class="wrap crumb cap"><a href="#english-garden">The English Garden</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
   <section class="wrap pdp">
     <div class="gallery">
-      <img class="main" src="img/garden-room.jpg" width="1672" height="941" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills">
+      <img class="main" src="img/garden-study.jpg" width="1672" height="941" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window">
+      <img class="main" src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills">
       <img class="main" src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="The English Garden painting in full: a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
     </div>
     <div class="info">
@@ -1095,6 +1102,7 @@ p{margin:0}
   <section class="wrap pdp">
     <div class="gallery">
       <img class="main" src="img/coast-room.jpg" width="1672" height="941" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats">
+      <img class="main" src="img/coast-orangery.jpg" width="1672" height="941" loading="lazy" alt="A sunlit orangery papered with the English Coast landscape, with the Coral Lampshade on a side table and the Coral Cushion on a wicker sofa">
       <img class="main" src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="The English Coast painting in full: white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
     </div>
     <div class="info">
