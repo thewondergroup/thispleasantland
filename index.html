@@ -133,7 +133,7 @@ p{margin:0}
   </nav>
   <a class="mark" href="#top-of-page" id="top-of-page"><img src="img/logo-ink.png" width="720" height="360" alt="This Pleasant Land"></a>
   <nav class="cap right" aria-label="Studio">
-    <a class="only-narrow" href="#shop">Shop</a><a class="only-wide" href="#cushions">Cushions</a><a class="only-wide" href="#lighting">Lighting</a><a class="only-narrow" href="#our-england">About</a><a href="#commissions">Commissions</a><a href="#shop" aria-live="polite">Bag (<span id="bag-count">0</span>)</a>
+    <a href="#shop">Shop</a><a href="#our-england">About</a><a href="#commissions">Commissions</a><a href="#shop" aria-live="polite">Bag (<span id="bag-count">0</span>)</a>
   </nav>
 </header>
 <div class="wrap briar" aria-hidden="true"></div>
@@ -195,6 +195,8 @@ p{margin:0}
 .goods a{display:block;text-decoration:none}
 .goods img,.goods video{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .goods .lamp{object-position:50% 22%}
+.goods .napkin{object-position:50% 62%}
+.coast .goods{grid-template-columns:repeat(3,1fr);max-width:none}
 .goods span{display:block;margin-top:12px;font:400 1.3rem/1.2 var(--display)}
 .goods a:hover span{color:var(--accent)}
 @media (max-width:860px){.col>.wrap,.coast>.wrap{grid-template-columns:1fr;grid-template-areas:"text" "film" "goods" "more";row-gap:30px}.col .film,.coast .film{justify-self:stretch;max-width:none;aspect-ratio:5/4}.goods{max-width:none}}
@@ -231,6 +233,7 @@ p{margin:0}
     <ul class="goods">
       <li><a href="#coral-cushion"><img src="img/coral-cushion.jpg" width="1254" height="1254" alt="Cream cushion painted with red coral and two shells, edged with coral and cream fringe"><span>The Coral Cushion</span></a></li>
       <li><a href="#coral-lampshade"><img class="lamp" src="img/coral-lampshade.jpg" width="1122" height="1402" alt="Scalloped lampshade painted with red coral and shells"><span>The Coral Lampshade</span></a></li>
+      <li><a href="#coral-napkin"><img class="napkin" src="img/coral-napkin.jpg" width="1122" height="1402" alt="Ivory napkin with red coral and shells, folded on a cream plate"><span>The Coral Napkin</span></a></li>
     </ul>
     <div class="more"><a class="btn" href="#english-coast">View the full collection</a></div>
   </div>
@@ -282,6 +285,7 @@ p{margin:0}
 .plain{padding-top:clamp(40px,6vw,80px)}
 .plain h2{font-size:clamp(2.8rem,5.6vw,4.8rem);line-height:1;margin-top:10px}
 .plain p{margin-top:14px;max-width:34em}
+.plain .types{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:26px;max-width:none}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(28px,3.5vw,44px) clamp(14px,2vw,28px)}
 .tiles.three{grid-template-columns:repeat(3,1fr)}
@@ -409,6 +413,11 @@ p{margin:0}
       <h3>The Coral Lampshade</h3>
       <p class="cost soon">Price to come</p>
     </a>
+    <a class="tile" href="#coral-napkin">
+      <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
+      <h3>The Coral Napkin</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
   </div>
   <p class="sample">Names, sizes and prices are placeholders for now.</p>
   </section>
@@ -478,9 +487,10 @@ p{margin:0}
     <span class="cap">Homeware, painted by hand</span>
     <h2>All pieces</h2>
     <p>Everything we make so far, from both collections.</p>
+    <p class="types"><a class="link" href="#cushions">Cushions</a><a class="link" href="#lighting">Lighting</a><a class="link" href="#table-linen">Table linen</a></p>
   </section>
   <section class="wrap pieces">
-  <div class="tiles three">
+  <div class="tiles">
     <a class="tile" href="#rose-cushion">
       <div class="pic"><img class="shot" src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with two pink roses, blue-green leaves, bees and a butterfly, edged with rose fringe"></div>
       <h3>The Rose Cushion</h3><span class="of">The English Garden</span>
@@ -509,6 +519,11 @@ p{margin:0}
     <a class="tile" href="#coral-lampshade">
       <div class="pic"><img src="img/coral-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with red coral and shells on a pale blue ceramic lamp base"></div>
       <h3>The Coral Lampshade</h3><span class="of">The English Coast</span>
+      <p class="cost soon">Price to come</p>
+    </a>
+    <a class="tile" href="#coral-napkin">
+      <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
+      <h3>The Coral Napkin</h3><span class="of">The English Coast</span>
       <p class="cost soon">Price to come</p>
     </a>
   </div>
@@ -708,6 +723,11 @@ p{margin:0}
       <h3>The Coral Lampshade</h3>
       <p class="cost soon">Price to come</p>
     </a>
+    <a class="tile" href="#coral-napkin">
+      <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
+      <h3>The Coral Napkin</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
   </div>
   </section>
 </div>
@@ -734,6 +754,62 @@ p{margin:0}
       <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
       <h3>The Coral Cushion</h3>
       <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#coral-napkin">
+      <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
+      <h3>The Coral Napkin</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
+  </div>
+  </section>
+</div>
+
+<div data-view id="table-linen" hidden>
+  <section class="wrap plain">
+    <span class="cap">Shop by type</span>
+    <h2>Table linen</h2>
+    <p>Napkins for the table, in the same designs as the cushions and shades.</p>
+  </section>
+  <section class="wrap pieces">
+  <div class="tiles three">
+    <a class="tile" href="#coral-napkin">
+      <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
+      <h3>The Coral Napkin</h3><span class="of">The English Coast</span>
+      <p class="cost soon">Price to come</p>
+    </a>
+  </div>
+  <p class="sample">Names, sizes and prices are placeholders for now.</p>
+  </section>
+  <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
+</div>
+
+<div data-view id="coral-napkin" hidden>
+  <p class="wrap crumb cap"><a href="#english-coast">The English Coast</a><span aria-hidden="true">/</span><a href="#table-linen">Table linen</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate">
+    </div>
+    <div class="info">
+      <h2>The Coral Napkin</h2>
+      <p class="latin">Red coral, with two shells</p>
+      <p class="desc">The coral and shells of the cushion, brought to the table. Ivory cloth with a hemstitched border and a scalloped edge finished in coral.</p>
+      <dl><dt>Design</dt><dd>Red coral, a spiral shell and a scallop</dd><dt>Edge</dt><dd>Hemstitched, with a coral scallop</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="soon">Price to come</span><a class="btn" href="#commissions">Ask about this piece</a></div>
+      <p class="sample">Names, sizes and prices are placeholders for now.</p>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Coast</h3>
+    <div class="tiles">
+    <a class="tile" href="#coral-cushion">
+      <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
+      <h3>The Coral Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#coral-lampshade">
+      <div class="pic"><img src="img/coral-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with red coral and shells on a pale blue ceramic lamp base"></div>
+      <h3>The Coral Lampshade</h3>
+      <p class="cost soon">Price to come</p>
     </a>
   </div>
   </section>
@@ -838,7 +914,7 @@ p{margin:0}
       <blockquote class="verse">In England’s green &amp; pleasant Land.<cite>William Blake</cite></blockquote>
     </div>
     <div><h3>Collections</h3><ul><li><a href="#english-garden">The English Garden</a></li><li><a href="#english-coast">The English Coast</a></li></ul></div>
-    <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li></ul></div>
+    <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#table-linen">Table linen</a></li></ul></div>
     <div><h3>Studio</h3><ul><li><a href="#our-england">Our England</a></li><li><a href="#commissions">Commissions</a></li></ul></div>
     <p class="cap legal">© 2026 This Pleasant Land</p>
   </div>
