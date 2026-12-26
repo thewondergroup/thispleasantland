@@ -244,7 +244,7 @@ p{margin:0}
 .mega[hidden]{display:none}
 .mega .wrap{display:grid;gap:clamp(14px,2.4vw,32px);padding-block:clamp(20px,2.6vw,32px) clamp(24px,3vw,38px)}
 .mega a{text-decoration:none}
-#mega-shop .wrap{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(190px,1fr)}
+#mega-shop .wrap{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(170px,.9fr)}
 .mega .pick{display:block}
 .mega .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .mega .pick span{display:block;margin-top:10px;font:400 1.4rem/1.2 var(--display)}
@@ -261,7 +261,7 @@ p{margin:0}
 .mega .card:hover h3{color:var(--accent)}
 @media (max-width:860px){
   .mega{max-height:calc(100vh - 230px)}
-  #mega-shop .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  #mega-shop .wrap{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
   .mega .pick span{font-size:1.1rem;margin-top:8px}
   .mega .side{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;padding:14px 0 0;border-left:0;border-top:1px solid rgba(27,52,61,.22)}
   .mega .side .cap{flex-basis:100%;margin:0}
@@ -321,6 +321,7 @@ p{margin:0}
     <a class="pick" href="#cushions"><img src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt=""><span>Cushions</span></a>
     <a class="pick" href="#lighting"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 24%"><span>Lighting</span></a>
     <a class="pick" href="#table-linen"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 62%"><span>Table linen</span></a>
+    <a class="pick" href="#wallpaper"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:38% 40%"><span>Wallpaper</span></a>
     <div class="side">
       <span class="cap">By collection</span>
       <a href="#english-garden">The English Garden</a>
@@ -345,7 +346,7 @@ p{margin:0}
   <nav class="wrap drawer-nav" aria-label="Menu">
     <div class="row">
       <a class="big" href="#shop">Shop</a>
-      <p class="sub"><a href="#cushions">Cushions</a><a href="#lighting">Lighting</a><a href="#table-linen">Table linen</a><a href="#shop">All pieces</a></p>
+      <p class="sub"><a href="#cushions">Cushions</a><a href="#lighting">Lighting</a><a href="#table-linen">Table linen</a><a href="#wallpaper">Wallpaper</a><a href="#shop">All pieces</a></p>
     </div>
     <div class="row">
       <a class="big" href="#collections">Collections</a>
@@ -542,8 +543,10 @@ p{margin:0}
 .plain p{margin-top:14px;max-width:34em}
 .plain .types{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:26px;max-width:none}
 .pieces{padding-block:clamp(40px,6vw,80px)}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(28px,3.5vw,44px) clamp(14px,2vw,28px)}
-.tiles.three{grid-template-columns:repeat(3,1fr)}
+.tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
+.tiles.three{--n:3}
+.tile.wide{grid-column:span 2}
+.tile.wide .pic{aspect-ratio:auto;height:calc((100cqw - (var(--n) - 1)*var(--tg))/var(--n)*1.25)}
 .tile{display:block;text-decoration:none}
 .tile .pic{aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden}
 .tile .pic>img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -596,10 +599,10 @@ p{margin:0}
 .making h3{font-size:1.6rem;margin:6px 0}
 .making li p{font-size:15.5px;opacity:.92}
 .making .sample{margin-top:28px}
-@media (max-width:980px){.also .tile:nth-child(3){display:none}.tiles{grid-template-columns:1fr 1fr}.tiles.three{grid-template-columns:repeat(3,1fr)}.making ol{grid-template-columns:1fr 1fr}}
+@media (max-width:980px){.also .tile:nth-child(3){display:none}.tiles{--n:2}.tiles.three{--n:3}.making ol{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){.band>.wrap,.pdp,.close{grid-template-columns:1fr}.band .mood{justify-self:start;max-width:none;aspect-ratio:5/4}.info{position:static}.close ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.pillars{grid-template-columns:1fr}}
-@media (max-width:640px){.tiles.three{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.tiles.three{--n:2}}
 @media (max-width:560px){.gallery.pair{grid-template-columns:1fr}.info .btn{flex:1 1 100%;text-align:center}.making ol{grid-template-columns:1fr}.tile h3{font-size:1.2rem}}
 </style>
 <div data-view id="english-garden" hidden>
@@ -637,6 +640,11 @@ p{margin:0}
       <h3>The Leaf Lampshade</h3>
       <p class="cost soon">Price to come</p>
     </a>
+    <a class="tile wide" href="#garden-wallpaper">
+      <div class="pic"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills"></div>
+      <h3>The English Garden Wallpaper</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
   </div>
   </section>
   <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
@@ -656,7 +664,7 @@ p{margin:0}
     </div>
   </section>
   <section class="wrap pieces">
-  <div class="tiles three">
+  <div class="tiles">
     <a class="tile" href="#coral-cushion">
       <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
       <h3>The Coral Cushion</h3>
@@ -670,6 +678,11 @@ p{margin:0}
     <a class="tile" href="#coral-napkin">
       <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
       <h3>The Coral Napkin</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
+    <a class="tile wide" href="#coast-wallpaper">
+      <div class="pic"><img src="img/coast-room.jpg" width="1672" height="941" loading="lazy" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats"></div>
+      <h3>The English Coast Wallpaper</h3>
       <p class="cost soon">Price to come</p>
     </a>
   </div>
@@ -738,7 +751,7 @@ p{margin:0}
     <span class="cap">Homeware, painted by hand</span>
     <h2>All pieces</h2>
     <p>Everything we make so far, from both collections.</p>
-    <p class="types"><a class="link" href="#cushions">Cushions</a><a class="link" href="#lighting">Lighting</a><a class="link" href="#table-linen">Table linen</a></p>
+    <p class="types"><a class="link" href="#cushions">Cushions</a><a class="link" href="#lighting">Lighting</a><a class="link" href="#table-linen">Table linen</a><a class="link" href="#wallpaper">Wallpaper</a></p>
   </section>
   <section class="wrap pieces">
   <div class="tiles">
@@ -762,6 +775,11 @@ p{margin:0}
       <h3>The Leaf Lampshade</h3><span class="of">The English Garden</span>
       <p class="cost soon">Price to come</p>
     </a>
+    <a class="tile wide" href="#garden-wallpaper">
+      <div class="pic"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills"></div>
+      <h3>The English Garden Wallpaper</h3><span class="of">The English Garden</span>
+      <p class="cost soon">Price to come</p>
+    </a>
     <a class="tile" href="#coral-cushion">
       <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
       <h3>The Coral Cushion</h3><span class="of">The English Coast</span>
@@ -775,6 +793,11 @@ p{margin:0}
     <a class="tile" href="#coral-napkin">
       <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
       <h3>The Coral Napkin</h3><span class="of">The English Coast</span>
+      <p class="cost soon">Price to come</p>
+    </a>
+    <a class="tile wide" href="#coast-wallpaper">
+      <div class="pic"><img src="img/coast-room.jpg" width="1672" height="941" loading="lazy" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats"></div>
+      <h3>The English Coast Wallpaper</h3><span class="of">The English Coast</span>
       <p class="cost soon">Price to come</p>
     </a>
   </div>
@@ -1008,6 +1031,100 @@ p{margin:0}
   </section>
 </div>
 
+<div data-view id="wallpaper" hidden>
+  <section class="wrap plain">
+    <span class="cap">Shop by type</span>
+    <h2>Wallpaper</h2>
+    <p>Our two landscapes, made to cover a wall.</p>
+  </section>
+  <section class="wrap pieces">
+  <div class="tiles">
+    <a class="tile wide" href="#garden-wallpaper">
+      <div class="pic"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills"></div>
+      <h3>The English Garden Wallpaper</h3><span class="of">The English Garden</span>
+      <p class="cost soon">Price to come</p>
+    </a>
+    <a class="tile wide" href="#coast-wallpaper">
+      <div class="pic"><img src="img/coast-room.jpg" width="1672" height="941" loading="lazy" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats"></div>
+      <h3>The English Coast Wallpaper</h3><span class="of">The English Coast</span>
+      <p class="cost soon">Price to come</p>
+    </a>
+  </div>
+  </section>
+  <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
+</div>
+<div data-view id="garden-wallpaper" hidden>
+  <p class="wrap crumb cap"><a href="#english-garden">The English Garden</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/garden-room.jpg" width="1672" height="941" alt="A window seat beneath a wall papered with the English Garden landscape: a white house and walled garden among rolling hills">
+      <img class="main" src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="The English Garden painting in full: a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
+    </div>
+    <div class="info">
+      <h2>The English Garden Wallpaper</h2>
+      <p class="latin">The house, the walled garden and the hills beyond</p>
+      <p class="desc">The painting behind the collection, made to cover a wall. A white house and its walled garden, a pond on the hill, sheep in the field, a church among the trees and a hare on the run.</p>
+      <dl><dt>Design</dt><dd>From our painting of The English Garden</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="soon">Price to come</span><a class="btn" href="#commissions">Ask about this piece</a></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Garden</h3>
+    <div class="tiles">
+<a class="tile" href="#rose-cushion">
+      <div class="pic"><img class="shot" src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with two pink roses, blue-green leaves, bees and a butterfly, edged with rose fringe"></div>
+      <h3>The Rose Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+<a class="tile" href="#rose-lampshade">
+      <div class="pic"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with pink roses, on a green ceramic lamp base in a panelled room"></div>
+      <h3>The Rose Lampshade</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
+<a class="tile" href="#great-rose-lampshade">
+      <div class="pic"><img src="img/great-rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Lampshade painted with one very large pink rose and blue-green leaves, trimmed in rose, on a dark teal lamp base beside a bed"></div>
+      <h3>The Great Rose Lampshade</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
+  </div>
+  </section>
+</div>
+<div data-view id="coast-wallpaper" hidden>
+  <p class="wrap crumb cap"><a href="#english-coast">The English Coast</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/coast-room.jpg" width="1672" height="941" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats">
+      <img class="main" src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="The English Coast painting in full: white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
+    </div>
+    <div class="info">
+      <h2>The English Coast Wallpaper</h2>
+      <p class="latin">Chalk cliffs, a quiet bay and boats at sea</p>
+      <p class="desc">The painting behind the collection, made to cover a wall. Chalk cliffs above a quiet bay, white houses by the shore, a red-sailed boat and a lighthouse on the point.</p>
+      <dl><dt>Design</dt><dd>From our painting of The English Coast</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="soon">Price to come</span><a class="btn" href="#commissions">Ask about this piece</a></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Coast</h3>
+    <div class="tiles">
+<a class="tile" href="#coral-cushion">
+      <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
+      <h3>The Coral Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+<a class="tile" href="#coral-lampshade">
+      <div class="pic"><img src="img/coral-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with red coral and shells on a pale blue ceramic lamp base"></div>
+      <h3>The Coral Lampshade</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
+<a class="tile" href="#coral-napkin">
+      <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
+      <h3>The Coral Napkin</h3>
+      <p class="cost soon">Price to come</p>
+    </a>
+  </div>
+  </section>
+</div>
 <div data-view id="table-linen" hidden>
   <section class="wrap plain">
     <span class="cap">Shop by type</span>
@@ -1175,7 +1292,7 @@ p{margin:0}
       <blockquote class="verse">In England’s green &amp; pleasant Land.</blockquote>
     </div>
     <div><h3>Collections</h3><ul><li><a href="#english-garden">The English Garden</a></li><li><a href="#english-coast">The English Coast</a></li></ul></div>
-    <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#table-linen">Table linen</a></li></ul></div>
+    <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#table-linen">Table linen</a></li><li><a href="#wallpaper">Wallpaper</a></li></ul></div>
     <div><h3>Studio</h3><ul><li><a href="#our-england">Our England</a></li><li><a href="#commissions">Commissions</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <p class="cap legal">© 2026 This Pleasant Land</p>
   </div>
@@ -1189,8 +1306,8 @@ p{margin:0}
   function toTop(){window.scrollTo({top:0,left:0,behavior:'instant'})}
   function route(first){
     var id=location.hash.slice(1),el=id?document.getElementById(id):null,view=(el&&el.closest('[data-view]'))||home;
-    document.body.classList.toggle('sea',/coral/.test(view.id||''));
-    document.body.classList.toggle('rose',/rose|leaf/.test(view.id||''));
+    document.body.classList.toggle('sea',/coral|coast-wallpaper/.test(view.id||''));
+    document.body.classList.toggle('rose',/rose|leaf|garden-wallpaper/.test(view.id||''));
     views.forEach(function(v){
       var on=v===view;v.hidden=!on;
       v.querySelectorAll('video').forEach(function(x){
