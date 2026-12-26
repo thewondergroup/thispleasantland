@@ -128,9 +128,45 @@ p{margin:0}
   }catch(e){}
 })();
 </script>
+<style>
+.masthead{position:relative;z-index:30}
+.has-mega::after{content:"";display:inline-block;width:5px;height:5px;margin-left:8px;border-right:1px solid;border-bottom:1px solid;transform:translateY(-3px) rotate(45deg)}
+.has-mega[aria-expanded="true"]{color:var(--rose)}
+.mega{position:absolute;left:0;right:0;top:100%;background:var(--linen);border-bottom:1px solid rgba(27,52,61,.22);box-shadow:0 34px 44px -32px rgba(27,52,61,.5);max-height:calc(100vh - 150px);overflow:auto}
+.mega[hidden]{display:none}
+.mega .wrap{display:grid;gap:clamp(14px,2.4vw,32px);padding-block:clamp(20px,2.6vw,32px) clamp(24px,3vw,38px)}
+.mega a{text-decoration:none}
+#mega-shop .wrap{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(190px,1fr)}
+.mega .pick{display:block}
+.mega .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.mega .pick span{display:block;margin-top:10px;font:400 1.4rem/1.2 var(--display)}
+.mega .pick:hover span,.mega .side a:hover{color:var(--rose)}
+.mega .side{display:grid;align-content:start;gap:8px;padding-left:clamp(14px,2.4vw,32px);border-left:1px solid rgba(27,52,61,.22)}
+.mega .side .cap{margin-bottom:4px;opacity:.8}
+.mega .side a{font:400 1.3rem/1.3 var(--display)}
+.mega .side .link{font:400 12px/1.6 var(--body);margin-top:14px;justify-self:start;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+#mega-collections .wrap{grid-template-columns:1fr 1fr}
+.mega .card{display:grid;grid-template-columns:minmax(110px,36%) 1fr;align-items:center;gap:clamp(14px,2.2vw,30px);background:var(--bg);color:var(--fg);padding-right:clamp(14px,2vw,26px)}
+.mega .card img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.mega .card h3{font-size:clamp(1.5rem,2.5vw,2.3rem);line-height:1.05}
+.mega .card p{margin:8px 0 0;font:italic 400 1.1rem/1.35 var(--display);color:var(--accent)}
+.mega .card:hover h3{color:var(--accent)}
+@media (max-width:860px){
+  .mega{max-height:calc(100vh - 230px)}
+  #mega-shop .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .mega .pick span{font-size:1.1rem;margin-top:8px}
+  .mega .side{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;padding:14px 0 0;border-left:0;border-top:1px solid rgba(27,52,61,.22)}
+  .mega .side .cap{flex-basis:100%;margin:0}
+  .mega .side a{font-size:1.15rem}
+  .mega .side .link{margin-top:0}
+  #mega-collections .wrap{grid-template-columns:1fr;gap:12px}
+  .mega .card{grid-template-columns:104px 1fr}
+}
+</style>
+<div class="masthead">
 <header class="wrap top">
   <nav class="cap" aria-label="Shop">
-    <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#commissions">Commission</a>
+    <a class="has-mega" href="#shop" aria-haspopup="true" aria-expanded="false" aria-controls="mega-shop">Shop</a><a class="has-mega" href="#collections" aria-haspopup="true" aria-expanded="false" aria-controls="mega-collections">Collections</a><a href="#commissions">Commission</a>
   </nav>
   <a class="mark" href="#top-of-page" id="top-of-page"><img src="img/logo-ink.png" width="720" height="360" alt="This Pleasant Land"></a>
   <nav class="cap right" aria-label="Studio">
@@ -138,6 +174,26 @@ p{margin:0}
   </nav>
 </header>
 <div class="wrap briar" aria-hidden="true"></div>
+<div class="mega" id="mega-shop" hidden>
+  <div class="wrap">
+    <a class="pick" href="#cushions"><img src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt=""><span>Cushions</span></a>
+    <a class="pick" href="#lighting"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 24%"><span>Lighting</span></a>
+    <a class="pick" href="#table-linen"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 62%"><span>Table linen</span></a>
+    <div class="side">
+      <span class="cap">By collection</span>
+      <a href="#english-garden">The English Garden</a>
+      <a href="#english-coast">The English Coast</a>
+      <a class="link" href="#shop">All pieces</a>
+    </div>
+  </div>
+</div>
+<div class="mega" id="mega-collections" hidden>
+  <div class="wrap">
+    <a class="card garden" href="#english-garden"><img src="img/striped-chair-poster.jpg" width="720" height="898" loading="lazy" alt=""><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
+    <a class="card coast" href="#english-coast"><img src="img/coral-chair.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 58%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
+  </div>
+</div>
+</div>
 
 <style>
 .hero{display:grid;grid-template-columns:5fr 7fr;align-items:center;gap:clamp(16px,3vw,48px);padding-block:clamp(20px,2.6vw,36px) clamp(36px,5vw,64px)}
@@ -976,6 +1032,34 @@ p{margin:0}
       document.getElementById(f[1]).textContent='Design preview: this form is not connected yet, so nothing has been sent.';
     });
   });
+})();
+</script>
+<script>
+(function(){
+  var mast=document.querySelector('.masthead'),open=null,timer;
+  var canHover=!!(window.matchMedia&&matchMedia('(hover: hover) and (pointer: fine)').matches);
+  function panel(t){return document.getElementById(t.getAttribute('aria-controls'))}
+  function hide(){clearTimeout(timer);if(!open)return;panel(open).hidden=true;open.setAttribute('aria-expanded','false');open=null}
+  function show(t){clearTimeout(timer);if(open===t)return;hide();open=t;panel(t).hidden=false;t.setAttribute('aria-expanded','true')}
+  [].slice.call(document.querySelectorAll('.has-mega')).forEach(function(t){
+    t.addEventListener('mouseenter',function(){if(canHover)show(t)});
+    t.addEventListener('click',function(e){
+      if(canHover){hide();return}          /* with a mouse the word itself is a link */
+      e.preventDefault();if(open===t){hide()}else{show(t)}   /* on touch it opens and closes the menu */
+    });
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'){e.preventDefault();show(t);var f=panel(t).querySelector('a');if(f)f.focus()}
+    });
+  });
+  [].slice.call(mast.querySelectorAll('.top a:not(.has-mega)')).forEach(function(a){
+    a.addEventListener('mouseenter',function(){if(canHover)hide()});
+  });
+  mast.addEventListener('mouseleave',function(){if(canHover)timer=setTimeout(hide,180)});
+  mast.addEventListener('mouseenter',function(){clearTimeout(timer)});
+  mast.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.mega a'))hide()});
+  document.addEventListener('click',function(e){if(open&&!mast.contains(e.target))hide()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&open){var t=open;hide();t.focus()}});
+  window.addEventListener('hashchange',hide);
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
