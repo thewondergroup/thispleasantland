@@ -316,8 +316,8 @@ p{margin:0}
 </div>
 <div class="mega" id="mega-collections" hidden>
   <div class="wrap">
-    <a class="card garden" href="#english-garden"><img src="img/striped-chair-poster.jpg" width="720" height="898" loading="lazy" alt=""><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
-    <a class="card coast" href="#english-coast"><img src="img/coral-chair.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 58%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
+    <a class="card garden" href="#english-garden"><img src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:4% 50%"><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
+    <a class="card coast" href="#english-coast"><img src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:62% 50%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
   </div>
 </div>
 </div>
@@ -335,8 +335,8 @@ p{margin:0}
     <div class="row">
       <a class="big" href="#collections">Collections</a>
       <div class="cards">
-        <a class="card garden" href="#english-garden"><img src="img/striped-chair-poster.jpg" width="720" height="898" loading="lazy" alt=""><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
-        <a class="card coast" href="#english-coast"><img src="img/coral-chair.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 58%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
+        <a class="card garden" href="#english-garden"><img src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:4% 50%"><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
+        <a class="card coast" href="#english-coast"><img src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:62% 50%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
       </div>
     </div>
     <div class="row"><a class="big" href="#commissions">Commission</a></div>
@@ -392,6 +392,9 @@ p{margin:0}
 .col .more{grid-area:more;justify-self:start}
 .col .film{grid-area:film;align-self:center;justify-self:end;width:100%;max-width:480px;height:auto;aspect-ratio:4/5;object-fit:cover}
 .coast .film{justify-self:start}
+.col>.land{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:50% 62%}
+@media (max-width:860px){.col>.land{aspect-ratio:21/9}}
+@media (max-width:560px){.col>.land{aspect-ratio:16/9}}
 .col .no{display:block;margin-bottom:12px;opacity:.85}
 .col h2{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1}
 .col .line{font:italic 400 clamp(1.3rem,2vw,1.6rem)/1.3 var(--display);color:var(--accent);margin-top:12px}
@@ -417,6 +420,7 @@ p{margin:0}
 <div id="collections">
 <section class="col garden" id="garden">
   <div class="roseband" aria-hidden="true"></div>
+  <img class="land" src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
   <div class="wrap">
     <div class="text">
       <h2>The English Garden</h2>
@@ -435,6 +439,7 @@ p{margin:0}
 </section>
 <section class="col coast" id="coast">
   <div class="seaband" aria-hidden="true"></div>
+  <img class="land" src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
   <div class="wrap">
     <div class="text">
       <h2>The English Coast</h2>
@@ -493,6 +498,9 @@ p{margin:0}
 .band>.wrap{display:grid;grid-template-columns:7fr 5fr;grid-template-areas:none;gap:clamp(28px,6vw,96px);align-items:center;padding-block:clamp(48px,7vw,96px)}
 .band h2{font-size:clamp(3rem,6.2vw,5.4rem)}
 .band .tale{max-width:36em}
+.band:has(.scene)>.wrap{grid-template-columns:5fr 7fr}
+.band .scene{display:block;width:100%;height:auto}
+@media (max-width:860px){.band:has(.scene)>.wrap{grid-template-columns:1fr}}
 .band .mood{width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;justify-self:end}
 .plain{padding-top:clamp(40px,6vw,80px)}
 .plain h2{font-size:clamp(2.8rem,5.6vw,4.8rem);line-height:1;margin-top:10px}
@@ -569,7 +577,7 @@ p{margin:0}
         <p class="line">Roses, leaves and everything that visits them</p>
         <p class="tale">A walled garden in June, brought indoors and painted by hand. More pieces will follow.</p>
       </div>
-      <video class="mood" src="img/striped-chair.mp4" poster="img/striped-chair-poster.jpg" width="720" height="898" muted loop playsinline preload="none" aria-label="Slow film of the rose cushion on a striped chair by a garden window"></video>
+      <img class="scene" src="img/garden-land.jpg" width="1672" height="941" alt="Painting of a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
     </div>
   </section>
   <section class="wrap pieces">
@@ -610,7 +618,7 @@ p{margin:0}
         <p class="line">Coral, shells and the light off the water</p>
         <p class="tale">Rock pools, tidelines and the collector's cabinet, painted by hand. More pieces will follow.</p>
       </div>
-      <video class="mood" src="img/holiday-house.mp4" poster="img/holiday-house-poster.jpg" width="720" height="898" muted loop playsinline preload="none" aria-label="Film of the coral cushion on a sofa in a sunlit holiday house, as two children run through the room"></video>
+      <img class="scene" src="img/coast-land.jpg" width="1672" height="941" alt="Painting of white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
     </div>
   </section>
   <section class="wrap pieces">
