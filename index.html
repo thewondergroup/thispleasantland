@@ -75,7 +75,10 @@ p{margin:0}
 .hero .text>:nth-child(2){animation-delay:.12s}.hero .text>:nth-child(3){animation-delay:.24s}.hero .text>:nth-child(4){animation-delay:.36s}
 @keyframes settle{from{opacity:0;transform:scale(.975)}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
-@media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:22px}.hero figure{order:-1}.hero figure video{aspect-ratio:5/4;object-fit:cover;object-position:50% 40%}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding-block:22px 44px;gap:26px}.hero figure{order:-1}.hero figure video{aspect-ratio:5/4;object-fit:cover;object-position:50% 40%}
+  .hero .text{text-align:center}.hero h1{font-size:clamp(2.5rem,11vw,4rem)}.hero .lede{margin:16px auto 0;font-size:17px;max-width:22em}
+  .hero .go{justify-content:center;margin-top:24px}.hero .go .link{display:none}.hero .go .btn{width:100%;max-width:340px;text-align:center}
+  .hero .verse{margin-top:26px;padding-left:0;border-left:0;font-size:1.1rem}}
 @media (max-width:560px){.hero figure video{aspect-ratio:4/5}}
 </style>
 <main>
@@ -83,7 +86,7 @@ p{margin:0}
 <section class="wrap hero">
   <div class="text">
     <h1>Of England, <em>made by hand</em>.</h1>
-    <p class="lede">Hand-painted things for the house, drawn from the gardens, coastline and old stories of England, and made in our studio in the heart of the English countryside.</p>
+    <p class="lede">Hand-painted things for the house, made in our studio in the heart of the English countryside.</p>
     <div class="go"><a class="btn" href="#collections">Explore the collections</a><a class="link" href="#story">Our story</a></div>
     <blockquote class="verse">In England’s green &amp; pleasant Land.<cite>William Blake</cite></blockquote>
   </div>
