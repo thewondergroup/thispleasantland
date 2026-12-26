@@ -324,6 +324,12 @@ p{margin:0}
 .drawer-nav .big{display:block;font:400 clamp(2rem,9.4vw,2.7rem)/1.1 var(--display)}
 .drawer-nav .sub{display:flex;flex-wrap:wrap;gap:4px 22px;margin:12px 0 0;font-size:13.5px;letter-spacing:.15em;text-transform:uppercase}
 .drawer-nav .sub a{padding-block:6px}
+.drawer-nav .kinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin-top:14px}
+.drawer-nav .kinds a{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:12px}
+.drawer-nav .kinds img{display:block;width:60px;height:60px;object-fit:cover}
+.drawer-nav .kinds span{font:400 1.22rem/1.15 var(--display)}
+.drawer-nav .kinds+.sub{margin-top:14px}
+@media (max-width:360px){.drawer-nav .kinds{gap:10px}.drawer-nav .kinds a{grid-template-columns:46px 1fr;gap:9px}.drawer-nav .kinds img{width:46px;height:46px}.drawer-nav .kinds span{font-size:1rem}}
 .drawer-nav .cards{display:grid;gap:10px;margin-top:14px}
 .drawer .card{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:16px;background:var(--bg);color:var(--fg);padding-right:14px}
 .drawer .card img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
@@ -382,15 +388,21 @@ p{margin:0}
   </div>
   <nav class="wrap drawer-nav" aria-label="Menu">
     <div class="row">
-      <a class="big" href="#shop">Shop</a>
-      <p class="sub"><a href="#cushions">Cushions</a><a href="#lighting">Lighting</a><a href="#table-linen">Table linen</a><a href="#wallpaper">Wallpaper</a><a href="#shop">All pieces</a></p>
-    </div>
-    <div class="row">
       <a class="big" href="#collections">Collections</a>
       <div class="cards">
         <a class="card garden" href="#english-garden"><img src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:4% 50%"><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
         <a class="card coast" href="#english-coast"><img src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:62% 50%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
       </div>
+    </div>
+    <div class="row">
+      <a class="big" href="#shop">Shop</a>
+      <div class="kinds">
+        <a href="#cushions"><img src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt=""><span>Cushions</span></a>
+        <a href="#lighting"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 24%"><span>Lighting</span></a>
+        <a href="#table-linen"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 62%"><span>Table linen</span></a>
+        <a href="#wallpaper"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:38% 40%"><span>Wallpaper</span></a>
+      </div>
+      <p class="sub"><a href="#shop">All pieces</a></p>
     </div>
     <div class="row"><a class="big" href="#commissions">Commission</a></div>
     <div class="row"><a class="big" href="#our-england">About</a></div>
