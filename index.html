@@ -392,12 +392,13 @@ p{margin:0}
 .col .more{grid-area:more;justify-self:start}
 .col .film{grid-area:film;align-self:center;justify-self:end;width:100%;max-width:480px;height:auto;aspect-ratio:4/5;object-fit:cover}
 .coast .film{justify-self:start}
-.col>.land{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(#000 38%,transparent 94%);mask-image:linear-gradient(#000 38%,transparent 94%)}
-.col>.land~.wrap{padding-top:0}
-.col>.land~.wrap .text{position:relative;margin-top:clamp(-190px,-13vw,-116px)}
-.col>.land~.wrap .film{margin-top:40px}
-@media (max-width:860px){.col>.land{aspect-ratio:16/9}.col>.land~.wrap .text{margin-top:-13vw}.col>.land~.wrap .film{margin-top:0}}
-@media (max-width:560px){.col>.land{aspect-ratio:4/3;-webkit-mask-image:linear-gradient(#000 46%,transparent 96%);mask-image:linear-gradient(#000 46%,transparent 96%)}.garden>.land{object-position:22% 50%}.coast>.land{object-position:56% 50%}.col>.land~.wrap .text{margin-top:-76px}}
+.col>.stage{position:relative}
+.stage .land{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover;object-position:50% 50%}
+.col .stage h2{position:absolute;left:0;right:0;top:40%;transform:translateY(-50%);margin:0;padding:0 20px;text-align:center;color:var(--ink);font-size:clamp(2.3rem,6.4vw,5.6rem);line-height:1;text-shadow:0 0 14px rgba(245,236,216,.9),0 0 40px rgba(245,236,216,.8),0 0 80px rgba(245,236,216,.6)}
+.col>.stage~.wrap{padding-top:clamp(40px,5.4vw,76px)}
+.col>.stage~.wrap .verse{margin-top:0}
+@media (max-width:860px){.stage .land{aspect-ratio:16/9}}
+@media (max-width:560px){.stage .land{aspect-ratio:4/3}.garden .stage .land{object-position:22% 50%}.coast .stage .land{object-position:56% 50%}}
 .col .no{display:block;margin-bottom:12px;opacity:.85}
 .col h2{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1}
 .col .line{font:italic 400 clamp(1.3rem,2vw,1.6rem)/1.3 var(--display);color:var(--accent);margin-top:12px}
@@ -423,10 +424,12 @@ p{margin:0}
 <div id="collections">
 <section class="col garden" id="garden">
   <div class="roseband" aria-hidden="true"></div>
-  <img class="land" src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
+  <div class="stage">
+    <img class="land" src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a white house and its walled garden among rolling hills, with sheep, a church and a running hare">
+    <h2>The English Garden</h2>
+  </div>
   <div class="wrap">
     <div class="text">
-      <h2>The English Garden</h2>
       <blockquote class="verse">Gather ye rosebuds while ye may,<br>Old Time is still a-flying.<cite>Robert Herrick, 1648</cite></blockquote>
       <p class="tale">Somewhere behind an old brick wall it is always June. Roses lean over the path and bees work the borders. This collection brings that garden indoors, painted by hand.</p>
     </div>
@@ -442,10 +445,12 @@ p{margin:0}
 </section>
 <section class="col coast" id="coast">
   <div class="seaband" aria-hidden="true"></div>
-  <img class="land" src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
+  <div class="stage">
+    <img class="land" src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of white houses by a bay beneath chalk cliffs, with sailing boats and a lighthouse">
+    <h2>The English Coast</h2>
+  </div>
   <div class="wrap">
     <div class="text">
-      <h2>The English Coast</h2>
       <blockquote class="verse">But doth suffer a sea-change<br>Into something rich and strange.<cite>Shakespeare, The Tempest</cite></blockquote>
       <p class="tale">Rock pools at low tide, a shell in a coat pocket, red coral in a collector’s cabinet. Painted by hand for rooms within sound of the sea, and for those that only dream of it.</p>
     </div>
