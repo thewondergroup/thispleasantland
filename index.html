@@ -1246,9 +1246,10 @@ p{margin:0}
 .month-head .lead{font:italic 400 clamp(1.5rem,2.6vw,2.2rem)/1.25 var(--display);color:var(--rose-soft);margin:clamp(22px,3.4vw,46px) 0 0}
 .month-head .intro{margin:0;max-width:30em;font-size:1.06rem}
 .month-facts{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0}
-.month-facts li{display:grid;grid-template-columns:8.5em 1fr;gap:14px;padding-block:11px;border-top:1px solid rgba(241,230,209,.24);font-size:15px;line-height:1.5}
+.month-facts li{display:grid;grid-template-columns:40px 8.5em 1fr;gap:16px;align-items:center;padding-block:10px;border-top:1px solid rgba(241,230,209,.24);font-size:15px;line-height:1.5}
 .month-facts li:last-child{border-bottom:1px solid rgba(241,230,209,.24)}
-.month-facts .cap{color:var(--rose-soft);padding-top:3px}
+.month-facts .cap{color:var(--rose-soft)}
+.month-facts img{width:40px;height:40px;display:block}
 .month-sec>.wrap{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,6vw,96px);padding-block:clamp(52px,7.5vw,104px)}
 .month-sec.tint{background:var(--linen)}
 .month-sec .side{align-self:start;position:sticky;top:28px}
@@ -1256,6 +1257,7 @@ p{margin:0}
 .month-sec .side .cap{display:block;margin-top:14px;opacity:.85}
 .month-sec h3{font-size:clamp(2.1rem,3.8vw,3.2rem);line-height:1.02;margin-top:8px}
 .month-sec .where{font:italic 400 1.2rem/1.35 var(--display);color:var(--leaf);margin:12px 0 0}
+.month-sec .cut{display:block;width:min(100%,300px);height:auto;margin:clamp(22px,3vw,38px) 0 0 -10px}
 .month-sec .body{max-width:40em}
 .month-sec .body p{margin:0 0 1.05em}
 .month-sec .body p.first{font:400 clamp(1.3rem,2vw,1.6rem)/1.42 var(--display)}
@@ -1276,7 +1278,7 @@ p{margin:0}
 .recipe ol li::before{content:counter(step);font:italic 400 1.5rem/1.15 var(--display);color:var(--rose)}
 .month-poem{background:#25382b;color:var(--linen);text-align:center}
 .month-poem>.wrap{padding-block:clamp(56px,8vw,112px)}
-.month-poem img{width:92px;height:auto;margin:0 auto 22px;display:block;opacity:.9}
+.month-poem img{width:clamp(150px,17vw,210px);height:auto;margin:0 auto 18px;display:block}
 .month-poem .cap{display:block;color:#e9aaa9}
 .month-poem h3{font-size:clamp(2.1rem,3.8vw,3.2rem);margin:10px 0 0}
 .month-poem .by{font:italic 400 1.15rem/1.4 var(--display);color:#e9aaa9;margin:10px 0 0}
@@ -1286,16 +1288,23 @@ p{margin:0}
 .poem .i{padding-left:1.5em}
 .month-end{text-align:center;padding-block:clamp(40px,6vw,72px) clamp(52px,7vw,88px)}
 .month-end p{font:italic 400 1.25rem/1.4 var(--display);margin:0 0 20px}
+@media (max-width:1100px){
+  .month-facts li{grid-template-columns:40px 1fr;gap:1px 14px;align-items:start}
+  .month-facts img{grid-row:1/3;align-self:center}
+}
 @media (max-width:860px){
   .month-head>.wrap,.month-sec>.wrap{grid-template-columns:1fr}
   .month-head>.wrap{gap:26px;align-items:start}
   .month-sec>.wrap{gap:22px}
   .month-sec .side{position:static}
+  .month-sec .cut{width:min(64%,250px);margin-left:-8px}
   .recipe{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .month-head .oak{height:48px;background-size:251px 34px}
-  .month-facts li,.going li{grid-template-columns:1fr;gap:2px}
+  .going li{grid-template-columns:1fr;gap:2px}
+  .month-facts img{width:36px;height:36px}
+  .month-facts li{grid-template-columns:36px 1fr}
   .poem .i{padding-left:1.1em}
 }
 </style>
@@ -1311,9 +1320,10 @@ p{margin:0}
       <div>
         <p class="intro">The fields are bare and the orchards are asleep, but the light is already coming back. By the last day of the month the day is more than an hour longer than it was on the first. January is for fires, for stored apples, and for going out at dusk to see what the cold has brought.</p>
         <ul class="month-facts">
-          <li><span class="cap">Daylight</span><span>About eight hours on the 1st, just over nine by the 31st</span></li>
-          <li><span class="cap">In season</span><span>Stored apples, forced rhubarb, leeks, kale and parsnips, with Seville oranges in the shops for marmalade</span></li>
-          <li><span class="cap">A night to keep</span><span>Old Twelfth Night, 17 January</span></li>
+          <li><img src="img/daylight-linen.svg" alt="" width="40" height="40"><span class="cap">Daylight</span><span>About eight hours on the 1st, just over nine by the 31st</span></li>
+          <li><img src="img/apple-linen.svg" alt="" width="40" height="40"><span class="cap">In season</span><span>Stored apples, forced rhubarb, leeks, kale and parsnips, with Seville oranges in the shops for marmalade</span></li>
+          <li><img src="img/snowdrops-linen.svg" alt="" width="40" height="40"><span class="cap">In flower</span><span>The first snowdrops, in churchyards and along the hedge banks</span></li>
+          <li><img src="img/candle-linen.svg" alt="" width="40" height="40"><span class="cap">A night to keep</span><span>Old Twelfth Night, 17 January</span></li>
         </ul>
       </div>
     </div>
@@ -1325,6 +1335,7 @@ p{margin:0}
         <span class="num">i.</span>
         <span class="cap">The folklore</span>
         <h3>The Apple Tree Man</h3>
+        <img class="cut" src="img/apple-tree-man.svg" alt="An old apple tree in fruit, with a bearded face in its trunk" width="618" height="618" loading="lazy">
       </div>
       <div class="body">
         <p class="first">In Somerset they say the oldest tree in an orchard is more than a tree. He is the Apple Tree Man, and the luck of every other tree lives in him.</p>
@@ -1345,6 +1356,7 @@ p{margin:0}
         <span class="cap">The place</span>
         <h3>The Isle of Apples</h3>
         <p class="where">Glastonbury Tor and the Avalon Marshes, Somerset</p>
+        <img class="cut" src="img/glastonbury-tor.svg" alt="The tower on Glastonbury Tor above the flooded marsh, with birds overhead" width="610" height="610" loading="lazy">
       </div>
       <div class="body">
         <p class="first">Glastonbury was once very nearly an island. The flat country around it was marsh and winter flood, and the Tor stood up out of the water.</p>
@@ -1366,6 +1378,7 @@ p{margin:0}
         <span class="cap">The recipe</span>
         <h3>Lambswool</h3>
         <p class="where">The wassail cup, for six</p>
+        <img class="cut" src="img/wassail-cup.svg" alt="A steaming wassail bowl with apples and cinnamon sticks" width="616" height="616" loading="lazy">
       </div>
       <div class="body">
         <p class="first">The old drink for a wassail is lambswool: hot spiced cider with roasted apples beaten into it until the top froths white, like fleece.</p>
@@ -1401,7 +1414,7 @@ p{margin:0}
 
   <section class="month-poem">
     <div class="wrap">
-      <img src="img/acorns-linen.svg" alt="" loading="lazy">
+      <img src="img/thrush-linen.svg" alt="A thrush singing on a bare thorn branch" width="600" height="600" loading="lazy">
       <span class="cap">iv. &nbsp;The poem</span>
       <h3>The Darkling Thrush</h3>
       <p class="by">Thomas Hardy, dated 31 December 1900</p>
