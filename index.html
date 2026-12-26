@@ -40,14 +40,15 @@ p{margin:0}
 
 <style>
 .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding-block:26px 20px}
-.briar{height:28px;background:url(img/briar-ink.svg) repeat-x calc(50% - 108px) 50%/284px 28px}
-.briar.light{background-image:url(img/briar-linen.svg)}
-.band>.fringe,.band>.tide,#our-england .story>.fringe{display:none}
-.sea .briar:not(.light){height:32px;background-image:url(img/sea-ink.svg);background-size:310px 32px;background-position:calc(50% - 116px) 50%}
+.briar{height:1px;background:rgba(27,52,61,.22)}
+.rose .briar{height:28px;background:url(img/briar-ink.svg) repeat-x calc(50% - 108px) 50%/284px 28px}
+.roseband{height:44px;background:url(img/briar-rose.svg) repeat-x calc(50% - 108px) 100%/284px 28px}
+.band>.fringe,.band>.tide{display:none}
+.sea .briar{height:32px;background:url(img/sea-ink.svg) repeat-x calc(50% - 116px) 50%/310px 32px}
 .seaband{height:48px;background:url(img/sea-coral.svg) repeat-x calc(50% - 123px) 100%/329px 34px}
-@media (max-width:560px){.sea .briar:not(.light){height:25px;background-size:242px 25px;background-position:calc(50% - 90px) 50%}.seaband{height:38px;background-size:252px 26px;background-position:calc(50% - 94px) 100%}}
+@media (max-width:560px){.sea .briar{height:25px;background-size:242px 25px;background-position:calc(50% - 90px) 50%}.seaband{height:38px;background-size:252px 26px;background-position:calc(50% - 94px) 100%}}
 @media (max-width:380px){.col .text .verse.lines{font-size:1.1rem}}
-@media (max-width:560px){.briar{height:22px;background-size:223px 22px;background-position-x:calc(50% - 85px)}}
+@media (max-width:560px){.rose .briar{height:22px;background-size:223px 22px;background-position:calc(50% - 85px) 50%}.roseband{height:36px;background-size:223px 22px;background-position:calc(50% - 85px) 100%}}
 .top nav{display:flex;flex-wrap:wrap;gap:8px 28px}
 .top nav a{text-decoration:none}
 .top nav a:hover{color:var(--rose)}
@@ -202,7 +203,7 @@ p{margin:0}
 </style>
 <div id="collections">
 <section class="col garden" id="garden">
-  <div class="fringe" aria-hidden="true"></div>
+  <div class="roseband" aria-hidden="true"></div>
   <div class="wrap">
     <div class="text">
       <h2>The English Garden</h2>
@@ -811,8 +812,8 @@ p{margin:0}
 </main>
 
 <style>
-.foot{background:var(--ink);color:var(--linen);padding-top:18px}
-.foot .wrap{display:grid;grid-template-columns:5fr repeat(3,2fr);gap:32px clamp(20px,4vw,56px);padding-block:clamp(30px,4.4vw,52px) 28px}
+.foot{background:var(--ink);color:var(--linen)}
+.foot .wrap{display:grid;grid-template-columns:5fr repeat(3,2fr);gap:32px clamp(20px,4vw,56px);padding-block:clamp(44px,6vw,72px) 28px}
 .foot .mark{text-align:left;display:block}
 .foot .mark img{width:min(340px,100%);margin:0}
 .foot .verse{margin-top:20px;font-size:1.15rem}
@@ -824,7 +825,6 @@ p{margin:0}
 @media (max-width:860px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .wrap>div:first-child{grid-column:1/-1}}
 </style>
 <footer class="foot">
-  <div class="briar light" aria-hidden="true"></div>
   <div class="wrap">
     <div>
       <a class="mark" href="#top-of-page"><img src="img/logo-linen.png" width="720" height="360" alt="This Pleasant Land"></a>
@@ -846,6 +846,7 @@ p{margin:0}
   function route(first){
     var id=location.hash.slice(1),el=id?document.getElementById(id):null,view=(el&&el.closest('[data-view]'))||home;
     document.body.classList.toggle('sea',/coast|coral/.test(view.id||''));
+    document.body.classList.toggle('rose',/garden|rose|leaf/.test(view.id||''));
     views.forEach(function(v){
       var on=v===view;v.hidden=!on;
       v.querySelectorAll('video').forEach(function(x){
