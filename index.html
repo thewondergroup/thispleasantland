@@ -58,8 +58,9 @@ p{margin:0}
 .mark img{width:clamp(210px,21vw,270px);margin-inline:auto}
 .mark small{display:block;margin-top:11px;font:400 9.5px/1 var(--body);letter-spacing:.3em;text-transform:uppercase}
 .only-narrow{display:none}
-@media (max-width:860px){.top{grid-template-columns:1fr;justify-items:center;gap:14px;padding-block:20px 14px}.top nav:not(.right),.only-wide{display:none}.only-narrow{display:inline}.top nav.right{justify-content:center;flex-wrap:nowrap;white-space:nowrap;gap:clamp(14px,5vw,36px);width:100%;padding-top:14px;border-top:1px solid rgba(27,52,61,.22)}.mark{order:-1}.mark img{width:190px}}
-@media (max-width:420px){.top nav.right{font-size:10px;letter-spacing:.13em}}
+@media (max-width:860px){.top{grid-template-columns:1fr;justify-items:center;gap:14px;padding-block:20px 14px}.only-wide{display:none}.only-narrow{display:inline}.top{gap:10px}.top nav,.top nav.right{justify-content:center;flex-wrap:nowrap;white-space:nowrap;gap:clamp(18px,6vw,40px);width:100%}.top nav:not(.right){padding-top:14px;margin-top:4px;border-top:1px solid rgba(27,52,61,.22)}.mark{order:-1}.mark img{width:190px}}
+@media (max-width:420px){.top nav{font-size:10.5px;letter-spacing:.16em}}
+@media (min-width:861px) and (max-width:1040px){.top{gap:16px}.top nav{gap:8px 16px;font-size:10px;letter-spacing:.16em}.mark img{width:200px}}
 </style>
 <style>
 .season{background:var(--ink);color:var(--linen)}
@@ -128,12 +129,12 @@ p{margin:0}
 })();
 </script>
 <header class="wrap top">
-  <nav class="cap" aria-label="Collections">
-    <a href="#english-garden">The English Garden</a><a href="#english-coast">The English Coast</a>
+  <nav class="cap" aria-label="Shop">
+    <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#commissions">Commission</a>
   </nav>
   <a class="mark" href="#top-of-page" id="top-of-page"><img src="img/logo-ink.png" width="720" height="360" alt="This Pleasant Land"></a>
   <nav class="cap right" aria-label="Studio">
-    <a href="#shop">Shop</a><a href="#our-england">About</a><a href="#commissions">Commissions</a><a href="#shop" aria-live="polite">Bag (<span id="bag-count">0</span>)</a>
+    <a href="#our-england">About</a><a href="#contact">Contact</a><a href="#shop" aria-live="polite">Bag (<span id="bag-count">0</span>)</a>
   </nav>
 </header>
 <div class="wrap briar" aria-hidden="true"></div>
@@ -861,7 +862,7 @@ p{margin:0}
 .comm textarea{min-height:110px;resize:vertical}
 .comm input:focus,.comm textarea:focus{outline:0;border-bottom-color:var(--rose);box-shadow:0 1px 0 var(--rose)}
 .comm .btn{justify-self:start}
-#enquiry-note{font-style:italic;font-size:15px;color:var(--rose);min-height:1.7em}
+#enquiry-note,.form-note{font-style:italic;font-size:15px;color:var(--rose);min-height:1.7em}
 @media (max-width:860px){.comm .wrap{grid-template-columns:1fr}}
 @media (max-width:560px){.comm .btn{display:block;width:100%;text-align:center}}
 </style>
@@ -884,6 +885,27 @@ p{margin:0}
 </section>
   <p class="wrap back" style="padding-top:clamp(32px,5vw,56px)"><a class="link" href="#collections">Back to the collections</a></p>
 </div>
+<div data-view id="contact" hidden>
+<section class="comm">
+  <div class="wrap">
+    <div>
+      <h2>Write to us</h2>
+      <p class="say">A question about a piece, an order, or anything else. Leave a note here and we will write back.</p>
+      <p class="say">For something made specially for you, see <a href="#commissions">Commission a piece</a>.</p>
+      <p class="sample" style="margin-top:22px">Studio email, telephone and address to be added.</p>
+    </div>
+    <form id="contact-form" novalidate>
+      <label><span class="cap">Your name</span><input id="con-name" name="name" type="text" autocomplete="name"></label>
+      <label><span class="cap">Email</span><input id="con-email" name="email" type="email" autocomplete="email"></label>
+      <label><span class="cap">Your message</span><textarea id="con-message" name="message"></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="form-note" id="contact-note" role="status"></p>
+    </form>
+  </div>
+</section>
+  <p class="wrap back" style="padding-top:clamp(32px,5vw,56px)"><a class="link" href="#collections">Back to the collections</a></p>
+</div>
+
 </main>
 
 <style>
@@ -915,7 +937,7 @@ p{margin:0}
     </div>
     <div><h3>Collections</h3><ul><li><a href="#english-garden">The English Garden</a></li><li><a href="#english-coast">The English Coast</a></li></ul></div>
     <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#table-linen">Table linen</a></li></ul></div>
-    <div><h3>Studio</h3><ul><li><a href="#our-england">Our England</a></li><li><a href="#commissions">Commissions</a></li></ul></div>
+    <div><h3>Studio</h3><ul><li><a href="#our-england">Our England</a></li><li><a href="#commissions">Commissions</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <p class="cap legal">© 2026 This Pleasant Land</p>
   </div>
 </footer>
@@ -948,9 +970,11 @@ p{margin:0}
       clearTimeout(timer);timer=setTimeout(function(){add.textContent='Add to bag'},1600);
     });
   });
-  document.getElementById('enquiry').addEventListener('submit',function(e){
-    e.preventDefault();
-    document.getElementById('enquiry-note').textContent='Design preview: this form is not connected yet, so nothing has been sent.';
+  [['enquiry','enquiry-note'],['contact-form','contact-note']].forEach(function(f){
+    document.getElementById(f[0]).addEventListener('submit',function(e){
+      e.preventDefault();
+      document.getElementById(f[1]).textContent='Design preview: this form is not connected yet, so nothing has been sent.';
+    });
   });
 })();
 </script>
