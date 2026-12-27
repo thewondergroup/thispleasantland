@@ -501,7 +501,9 @@ p{margin:0}
 .goods .lamp{object-position:50% 22%}
 .goods .napkin{object-position:50% 62%}
 .coast .goods,.woods .goods{grid-template-columns:repeat(3,1fr);max-width:none}
-.woods .film{object-position:86% 50%}
+.col.woods .film{aspect-ratio:3/2;max-width:none;object-position:50% 50%}
+@media (min-width:861px){.woods>.wrap{grid-template-columns:1fr 1fr}}
+@media (min-width:1101px){.woods>.wrap{grid-template-columns:5fr 7fr}}
 @media (max-width:560px){.woods .stage .land{object-position:44% 50%}}
 .goods span{display:block;margin-top:12px;font:400 1.3rem/1.2 var(--display)}
 .goods a:hover span{color:var(--accent)}
