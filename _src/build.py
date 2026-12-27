@@ -67,8 +67,10 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'garden-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
     'coast-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
     'woods-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
+    'oak-wallpaper': ('a pattern of oak and acorns', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'oak-wallpaper': 'Branches of English oak in green, gold and blue-grey, with acorns, ladybirds and small brown butterflies. A repeating wallpaper pattern, made to order.',
     'coral-cushion': 'A branch of red coral with a scallop and a spiral shell from the tideline, painted in warm reds on cream. A hand-painted silk cushion, 45 × 45 cm.',
     'garden-wallpaper': 'A white house and its walled garden, a pond on the hill, sheep in the field and a church among the trees. Painted landscape wallpaper, made to order.',
 }
