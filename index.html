@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Things to make a home, painted, crafted and built by hand in our family studio in the heart of the English countryside.">
 <meta name="twitter:image" content="https://thewondergroup.github.io/thispleasantland/img/share.jpg">
 <meta name="theme-color" content="#1b343d">
-<meta name="claude:search" content="Website design for This Pleasant Land, a shop selling handmade homeware, painted, crafted and built in England. A pared-back homepage leads to two collections in their own colours, The English Garden and The English Coast, to cushions and lighting pages, to a page for each of six pieces with photographs, details and price, and to about and commission pages. Old English serif type, room films, scalloped fringe trims and lines of English verse. A luxury homeware ecommerce site.">
+<meta name="claude:search" content="Website design for This Pleasant Land, a shop selling handmade homeware, painted, crafted and built in England. A pared-back homepage leads to three collections in their own colours, The English Garden, The English Coast and The English Woods, to cushions and lighting pages, to a page for each of six pieces with photographs, details and price, and to about and commission pages. Old English serif type, room films, scalloped fringe trims and lines of English verse. A luxury homeware ecommerce site.">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -65,6 +65,9 @@ p{margin:0}
 .sea .briar{height:32px;background:url(img/sea-ink.svg) repeat-x calc(50% - 116px) 50%/310px 32px}
 .oakband{height:62px;background:url(img/oak-ink.svg) repeat-x 50% 100%/325px 44px}
 .seaband{height:48px;background:url(img/sea-coral.svg) repeat-x calc(50% - 123px) 100%/329px 34px}
+.wood .briar{height:32px;background:url(img/oak-ink.svg) repeat-x 50% 50%/236px 32px}
+.woodband{height:62px;background:url(img/oak-gold.svg) repeat-x 50% 100%/325px 44px}
+@media (max-width:560px){.wood .briar{height:25px;background-size:185px 25px}.woodband{height:48px;background-size:251px 34px}}
 @media (max-width:560px){.sea .briar{height:25px;background-size:242px 25px;background-position:calc(50% - 90px) 50%}.oakband{height:48px;background-size:251px 34px}.seaband{height:38px;background-size:252px 26px;background-position:calc(50% - 94px) 100%}}
 @media (max-width:560px){.rose .briar{height:22px;background-size:223px 22px;background-position:calc(50% - 85px) 50%}.roseband{height:36px;background-size:223px 22px;background-position:calc(50% - 85px) 100%}}
 .top nav{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:13px;letter-spacing:.17em}
@@ -278,12 +281,16 @@ p{margin:0}
 .mega .side .cap{margin-bottom:4px;opacity:.8}
 .mega .side a{font:400 1.3rem/1.3 var(--display)}
 .mega .side .link{font:400 12px/1.6 var(--body);margin-top:14px;justify-self:start;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
-#mega-collections .wrap{grid-template-columns:1fr 1fr}
+#mega-collections .wrap{grid-template-columns:repeat(3,1fr)}
 .mega .card{display:grid;grid-template-columns:minmax(110px,36%) 1fr;align-items:center;gap:clamp(14px,2.2vw,30px);background:var(--bg);color:var(--fg);padding-right:clamp(14px,2vw,26px)}
 .mega .card img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
 .mega .card h3{font-size:clamp(1.5rem,2.5vw,2.3rem);line-height:1.05}
 .mega .card p{margin:8px 0 0;font:italic 400 1.1rem/1.35 var(--display);color:var(--accent)}
 .mega .card:hover h3{color:var(--accent)}
+#mega-collections .card{grid-template-columns:minmax(96px,31%) 1fr;gap:clamp(12px,1.6vw,22px)}
+#mega-collections .card div{padding-block:14px}
+#mega-collections .card h3{font-size:clamp(1.4rem,2vw,1.85rem)}
+#mega-collections .card p{font-size:1.02rem;margin-top:6px}
 @media (max-width:860px){
   .mega{max-height:calc(100vh - 230px)}
   #mega-shop .wrap{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -373,6 +380,7 @@ p{margin:0}
       <span class="cap">By collection</span>
       <a href="#english-garden">The English Garden</a>
       <a href="#english-coast">The English Coast</a>
+      <a href="#english-woods">The English Woods</a>
       <a class="link" href="#shop">All pieces</a>
     </div>
   </div>
@@ -381,6 +389,7 @@ p{margin:0}
   <div class="wrap">
     <a class="card garden" href="#english-garden"><img src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:4% 50%"><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
     <a class="card coast" href="#english-coast"><img src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:62% 50%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
+    <a class="card woods" href="#english-woods"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:57% 50%"><div><h3>The English Woods</h3><p>Oak leaves, acorns and the quiet under the trees</p></div></a>
   </div>
 </div>
 </div>
@@ -396,6 +405,7 @@ p{margin:0}
       <div class="cards">
         <a class="card garden" href="#english-garden"><img src="img/garden-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:4% 50%"><div><h3>The English Garden</h3><p>Roses, leaves and everything that visits them</p></div></a>
         <a class="card coast" href="#english-coast"><img src="img/coast-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:62% 50%"><div><h3>The English Coast</h3><p>Coral, shells and the light off the water</p></div></a>
+        <a class="card woods" href="#english-woods"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:57% 50%"><div><h3>The English Woods</h3><p>Oak leaves, acorns and the quiet under the trees</p></div></a>
       </div>
     </div>
     <div class="row">
@@ -456,6 +466,7 @@ p{margin:0}
 .col{background:var(--bg);color:var(--fg)}
 .garden{--bg:#25382b;--fg:#f1e6d1;--accent:#e9aaa9;--btnfg:#25382b}
 .coast{--bg:#dbe5e2;--fg:#17324a;--accent:#bd4a39;--btnfg:#fbf3ea}
+.woods{--bg:#33261b;--fg:#f1e6d1;--accent:#d9b266;--btnfg:#33261b}
 .col>.wrap{display:grid;grid-template-columns:7fr 5fr;grid-template-areas:"text film" "goods film" "more film";column-gap:clamp(28px,6vw,96px);row-gap:clamp(28px,3.5vw,44px);padding-block:clamp(56px,8vw,112px)}
 .coast>.wrap{grid-template-columns:5fr 7fr;grid-template-areas:"film text" "film goods" "film more"}
 .col .text{grid-area:text}
@@ -489,7 +500,9 @@ p{margin:0}
 .goods img,.goods video{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .goods .lamp{object-position:50% 22%}
 .goods .napkin{object-position:50% 62%}
-.coast .goods{grid-template-columns:repeat(3,1fr);max-width:none}
+.coast .goods,.woods .goods{grid-template-columns:repeat(3,1fr);max-width:none}
+.woods .film{object-position:86% 50%}
+@media (max-width:560px){.woods .stage .land{object-position:44% 50%}}
 .goods span{display:block;margin-top:12px;font:400 1.3rem/1.2 var(--display)}
 .goods a:hover span{color:var(--accent)}
 @media (max-width:860px){.col>.wrap,.coast>.wrap{grid-template-columns:1fr;grid-template-areas:"text" "film" "goods" "more";row-gap:30px}.col .film,.coast .film{justify-self:stretch;max-width:none;aspect-ratio:5/4}.goods{max-width:none}}
@@ -539,6 +552,28 @@ p{margin:0}
       <li><a href="#coral-napkin"><img class="napkin" src="img/coral-napkin.jpg" width="1122" height="1402" alt="Ivory napkin with red coral and shells, folded on a cream plate"><span>The Coral Napkin</span></a></li>
     </ul>
     <div class="more"><a class="btn" href="#english-coast">View the full collection</a></div>
+  </div>
+</section>
+<section class="col woods" id="woods">
+  <div class="woodband" aria-hidden="true"></div>
+  <div class="stage">
+    <img class="land" src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare">
+    <div class="ov">
+      <h2>The English Woods</h2>
+      <blockquote class="verse">Greater are none beneath the Sun,<br>Than Oak, and Ash, and Thorn.<cite>Rudyard Kipling, A Tree Song</cite></blockquote>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="text">
+      <p class="tale">An old oak wood in October. Acorns drop into the leaves, the bracken turns to gold and a deer stands watching from the ride. This collection brings the wood indoors, each piece made by hand.</p>
+    </div>
+    <img class="film" src="img/oak-fire.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a faded red sofa beside a stone fireplace with the fire lit">
+    <ul class="goods">
+      <li><a href="#oak-cushion"><img src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Cream cushion painted with oak leaves and acorns, edged with moss and cream fringe"><span>The Oak Cushion</span></a></li>
+      <li><a href="#oak-lampshade"><img class="lamp" src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns"><span>The Oak Lampshade</span></a></li>
+      <li><a href="#oak-napkin"><img class="napkin" src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with an oak leaf and two acorns, folded on a cream plate"><span>The Oak Napkin</span></a></li>
+    </ul>
+    <div class="more"><a class="btn" href="#english-woods">View the full collection</a></div>
   </div>
 </section>
 </div>
@@ -594,7 +629,10 @@ p{margin:0}
 @media (min-width:861px){.arrive+.band>.wrap{grid-template-columns:8fr 4fr}}
 @media (max-width:860px){.arrive{height:auto;min-height:0;max-height:none;aspect-ratio:16/9}.arrive+.band .tale{justify-self:start}}
 @media (max-width:560px){.arrive{aspect-ratio:4/5}#english-garden .arrive{object-position:11% 50%}#english-coast .arrive{object-position:76% 50%}}
-@media (min-width:861px){#english-coast .arrive{object-position:50% 72%}}
+@media (min-width:861px){#english-coast .arrive{object-position:50% 72%}#english-woods .arrive{object-position:50% 62%}}
+#english-woods .closing{aspect-ratio:2/1;object-position:50% 36%}
+@media (max-width:860px){#english-woods .closing{aspect-ratio:16/9}}
+@media (max-width:560px){#english-woods .arrive{object-position:62% 50%}#english-woods .closing{aspect-ratio:4/5;object-position:21% 50%}}
 .band .mood{width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;justify-self:end}
 .plain{padding-top:clamp(40px,6vw,80px)}
 .plain h2{font-size:clamp(2.8rem,5.6vw,4.8rem);line-height:1;margin-top:10px}
@@ -750,6 +788,47 @@ p{margin:0}
   <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
 </div>
 
+<div data-view id="english-woods" hidden>
+  <img class="arrive" src="img/woods-land.jpg" width="1672" height="941" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare">
+  <section class="col woods band">
+    <div class="woodband" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <span class="cap no">Collection No. 3</span>
+        <h2>The English Woods</h2>
+        <p class="line">Oak leaves, acorns and the quiet under the trees</p>
+      </div>
+      <p class="tale">An oak wood in October, brought indoors and made by hand. More pieces will follow.</p>
+    </div>
+  </section>
+  <section class="wrap pieces">
+  <div class="tiles">
+    <a class="tile" href="#oak-cushion">
+      <div class="pic"><img class="shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe"></div>
+      <h3>The Oak Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#oak-lampshade">
+      <div class="pic"><img src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room"></div>
+      <h3>The Oak Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+    <a class="tile" href="#oak-napkin">
+      <div class="pic"><img src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate"></div>
+      <h3>The Oak Napkin</h3>
+      <p class="cost">£38</p>
+    </a>
+    <a class="tile wide" href="#woods-wallpaper">
+      <div class="pic"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare"></div>
+      <h3>The English Woods Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
+    </a>
+  </div>
+  </section>
+  <img class="closing" src="img/oak-window.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a striped window seat looking out to an orchard">
+  <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
+</div>
+
 <div data-view id="cushions" hidden>
   <section class="wrap plain">
     <span class="cap">Shop by type</span>
@@ -766,6 +845,11 @@ p{margin:0}
     <a class="tile" href="#coral-cushion">
       <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
       <h3>The Coral Cushion</h3><span class="of">The English Coast</span>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#oak-cushion">
+      <div class="pic"><img class="shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe"></div>
+      <h3>The Oak Cushion</h3><span class="of">The English Woods</span>
       <p class="cost">£185</p>
     </a>
   </div>
@@ -801,6 +885,11 @@ p{margin:0}
       <h3>The Coral Lampshade</h3><span class="of">The English Coast</span>
       <p class="cost">£245</p>
     </a>
+    <a class="tile" href="#oak-lampshade">
+      <div class="pic"><img src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room"></div>
+      <h3>The Oak Lampshade</h3><span class="of">The English Woods</span>
+      <p class="cost">£245</p>
+    </a>
   </div>
   </section>
   <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
@@ -810,7 +899,7 @@ p{margin:0}
   <section class="wrap plain">
     <span class="cap">Homeware, made by hand</span>
     <h2>All pieces</h2>
-    <p>Everything we make so far, from both collections.</p>
+    <p>Everything we make so far, from all three collections.</p>
     <p class="types"><a class="link" href="#cushions">Cushions</a><a class="link" href="#lighting">Lighting</a><a class="link" href="#table-linen">Table linen</a><a class="link" href="#wallpaper">Wallpaper</a></p>
   </section>
   <section class="wrap pieces">
@@ -858,6 +947,26 @@ p{margin:0}
     <a class="tile wide" href="#coast-wallpaper">
       <div class="pic"><img src="img/coast-room.jpg" width="1672" height="941" loading="lazy" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats"></div>
       <h3>The English Coast Wallpaper</h3><span class="of">The English Coast</span>
+      <p class="cost">£95 per m²</p>
+    </a>
+    <a class="tile" href="#oak-cushion">
+      <div class="pic"><img class="shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe"></div>
+      <h3>The Oak Cushion</h3><span class="of">The English Woods</span>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#oak-lampshade">
+      <div class="pic"><img src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room"></div>
+      <h3>The Oak Lampshade</h3><span class="of">The English Woods</span>
+      <p class="cost">£245</p>
+    </a>
+    <a class="tile" href="#oak-napkin">
+      <div class="pic"><img src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate"></div>
+      <h3>The Oak Napkin</h3><span class="of">The English Woods</span>
+      <p class="cost">£38</p>
+    </a>
+    <a class="tile wide" href="#woods-wallpaper">
+      <div class="pic"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare"></div>
+      <h3>The English Woods Wallpaper</h3><span class="of">The English Woods</span>
       <p class="cost">£95 per m²</p>
     </a>
   </div>
@@ -1091,11 +1200,160 @@ p{margin:0}
   </section>
 </div>
 
+<div data-view id="oak-cushion" hidden>
+  <p class="wrap crumb cap"><a href="#english-woods">The English Woods</a><span aria-hidden="true">/</span><a href="#cushions">Cushions</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe">
+      <img class="main" src="img/oak-fire.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a faded red sofa beside a stone fireplace with the fire lit">
+      <div class="extra">
+        <img src="img/oak-bed.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion against white linen pillows on a four-poster bed" style="object-position:22% 50%">
+        <img src="img/oak-window.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a striped window seat looking out to an orchard" style="object-position:24% 50%">
+      </div>
+    </div>
+    <div class="info">
+      <h2>The Oak Cushion</h2>
+      <p class="latin">Quercus robur, with visitors</p>
+      <p class="desc">A branch of English oak at the turn of the year, its leaves going from green to gold and its acorns ripening in pairs. Look for the ladybird on a leaf and the small brown butterfly in the corner.</p>
+      <dl><dt>Size</dt><dd>45 × 45 cm</dd><dt>Front</dt><dd>Hand-painted silk</dd><dt>Trim</dt><dd>Moss and cream cut fringe</dd><dt>Made</dt><dd>To order, sent within three weeks</dd></dl>
+      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-oak-cushion">Add to basket</button></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Woods</h3>
+    <div class="tiles">
+    <a class="tile" href="#oak-lampshade">
+      <div class="pic"><img src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room"></div>
+      <h3>The Oak Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+    <a class="tile" href="#oak-napkin">
+      <div class="pic"><img src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate"></div>
+      <h3>The Oak Napkin</h3>
+      <p class="cost">£38</p>
+    </a>
+    <a class="tile wide" href="#woods-wallpaper">
+      <div class="pic"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare"></div>
+      <h3>The English Woods Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
+    </a>
+  </div>
+  </section>
+</div>
+
+<div data-view id="oak-lampshade" hidden>
+  <p class="wrap crumb cap"><a href="#english-woods">The English Woods</a><span aria-hidden="true">/</span><a href="#lighting">Lighting</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room">
+    </div>
+    <div class="info">
+      <h2>The Oak Lampshade</h2>
+      <p class="latin">Oak leaves and acorns, lit from within</p>
+      <p class="desc">A branch of oak carried round a scalloped shade, with acorns, a ladybird and a butterfly, and a fine moss-green line at the rim.</p>
+      <dl><dt>Shade</dt><dd>Hand-painted</dd><dt>Edge</dt><dd>Scalloped, with a moss-green line</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="price">£245</span><button class="btn add-to-bag" type="button" id="add-oak-lampshade">Add to basket</button></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Woods</h3>
+    <div class="tiles">
+    <a class="tile" href="#oak-cushion">
+      <div class="pic"><img class="shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe"></div>
+      <h3>The Oak Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#oak-napkin">
+      <div class="pic"><img src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate"></div>
+      <h3>The Oak Napkin</h3>
+      <p class="cost">£38</p>
+    </a>
+    <a class="tile wide" href="#woods-wallpaper">
+      <div class="pic"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare"></div>
+      <h3>The English Woods Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
+    </a>
+  </div>
+  </section>
+</div>
+
+<div data-view id="oak-napkin" hidden>
+  <p class="wrap crumb cap"><a href="#english-woods">The English Woods</a><span aria-hidden="true">/</span><a href="#table-linen">Table linen</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate">
+    </div>
+    <div class="info">
+      <h2>The Oak Napkin</h2>
+      <p class="latin">One oak leaf, with two acorns</p>
+      <p class="desc">A single oak leaf and a pair of acorns, brought to the table. Ivory cloth with a hemstitched border and a scalloped edge finished in moss green.</p>
+      <dl><dt>Design</dt><dd>An oak leaf and two acorns</dd><dt>Edge</dt><dd>Hemstitched, with a moss-green scallop</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="price">£38</span><button class="btn add-to-bag" type="button" id="add-oak-napkin">Add to basket</button></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Woods</h3>
+    <div class="tiles">
+    <a class="tile" href="#oak-cushion">
+      <div class="pic"><img class="shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe"></div>
+      <h3>The Oak Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#oak-lampshade">
+      <div class="pic"><img src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room"></div>
+      <h3>The Oak Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+    <a class="tile wide" href="#woods-wallpaper">
+      <div class="pic"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare"></div>
+      <h3>The English Woods Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
+    </a>
+  </div>
+  </section>
+</div>
+
+<div data-view id="woods-wallpaper" hidden>
+  <p class="wrap crumb cap"><a href="#english-woods">The English Woods</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/woods-land.jpg" width="1672" height="941" alt="The English Woods painting in full: a small stone chapel at the edge of an autumn wood, with two deer in the meadow, three birds overhead and a running hare">
+    </div>
+    <div class="info">
+      <h2>The English Woods Wallpaper</h2>
+      <p class="latin">The chapel, the wood and the fields below</p>
+      <p class="desc">The painting behind the collection, made to cover a wall. A small stone chapel at the edge of an autumn wood, two deer in the meadow, three birds overhead and a hare on the run.</p>
+      <dl><dt>Design</dt><dd>From our painting of The English Woods</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="price">£95 per m²</span><a class="btn" href="#enquiry" data-kind="wallpaper" data-ask="The English Woods Wallpaper. ">Ask about this piece</a></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Woods</h3>
+    <div class="tiles">
+    <a class="tile" href="#oak-cushion">
+      <div class="pic"><img class="shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe"></div>
+      <h3>The Oak Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#oak-lampshade">
+      <div class="pic"><img src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room"></div>
+      <h3>The Oak Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+    <a class="tile" href="#oak-napkin">
+      <div class="pic"><img src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate"></div>
+      <h3>The Oak Napkin</h3>
+      <p class="cost">£38</p>
+    </a>
+  </div>
+  </section>
+</div>
+
 <div data-view id="wallpaper" hidden>
   <section class="wrap plain">
     <span class="cap">Shop by type</span>
     <h2>Wallpaper</h2>
-    <p>Our two landscapes, made to cover a wall.</p>
+    <p>Our three landscapes, made to cover a wall.</p>
   </section>
   <section class="wrap pieces">
   <div class="tiles">
@@ -1107,6 +1365,11 @@ p{margin:0}
     <a class="tile wide" href="#coast-wallpaper">
       <div class="pic"><img src="img/coast-room.jpg" width="1672" height="941" loading="lazy" alt="A bedroom by the sea with a wall papered with the English Coast landscape: chalk cliffs, a quiet bay and sailing boats"></div>
       <h3>The English Coast Wallpaper</h3><span class="of">The English Coast</span>
+      <p class="cost">£95 per m²</p>
+    </a>
+    <a class="tile wide" href="#woods-wallpaper">
+      <div class="pic"><img src="img/woods-land.jpg" width="1672" height="941" loading="lazy" alt="Painting of a small stone chapel at the edge of an autumn wood among rolling fields, with two deer, three birds and a running hare"></div>
+      <h3>The English Woods Wallpaper</h3><span class="of">The English Woods</span>
       <p class="cost">£95 per m²</p>
     </a>
   </div>
@@ -1198,6 +1461,11 @@ p{margin:0}
     <a class="tile" href="#coral-napkin">
       <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
       <h3>The Coral Napkin</h3><span class="of">The English Coast</span>
+      <p class="cost">£38</p>
+    </a>
+    <a class="tile" href="#oak-napkin">
+      <div class="pic"><img src="img/oak-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with one oak leaf and two acorns, a hemstitched border and a moss-green scalloped edge, folded on a cream plate"></div>
+      <h3>The Oak Napkin</h3><span class="of">The English Woods</span>
       <p class="cost">£38</p>
     </a>
   </div>
@@ -1741,7 +2009,7 @@ p{margin:0}
   <ul class="pillars">
     <li><h3>A flower of your own</h3><p>The rose by your door, the tree you planted, the flowers you were married with. Send us a photograph and we will paint it on silk.</p></li>
     <li><h3>A pair for one room</h3><p>Cushions and shades painted to sit with the curtains, the walls or a picture you already own.</p></li>
-    <li><h3>A wall of your own</h3><p>Our two landscapes are made to order, to the size of your wall. Send us its width and its height.</p></li>
+    <li><h3>A wall of your own</h3><p>Our landscapes are made to order, to the size of your wall. Send us its width and its height.</p></li>
   </ul>
   <p class="more">And if it is something we have not made before, we would like to hear about it.</p>
 </section>
@@ -1827,7 +2095,7 @@ p{margin:0}
       <a class="mark" href="#top-of-page"><img src="img/wordmark-linen.svg" width="1500" height="285" alt="This Pleasant Land"></a>
       <blockquote class="verse">In England’s green &amp; pleasant Land.</blockquote>
     </div>
-    <div><h3>Collections</h3><ul><li><a href="#english-garden">The English Garden</a></li><li><a href="#english-coast">The English Coast</a></li></ul></div>
+    <div><h3>Collections</h3><ul><li><a href="#english-garden">The English Garden</a></li><li><a href="#english-coast">The English Coast</a></li><li><a href="#english-woods">The English Woods</a></li></ul></div>
     <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#table-linen">Table linen</a></li><li><a href="#wallpaper">Wallpaper</a></li></ul></div>
     <div><h3>Studio</h3><ul><li><a href="#book-of-days">The Book of Days</a></li><li><a href="#our-england">Our England</a></li><li><a href="#commissions">Commissions</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <p class="cap legal">© 2026 This Pleasant Land</p>
@@ -1844,6 +2112,7 @@ p{margin:0}
     var id=location.hash.slice(1),el=id?document.getElementById(id):null,view=(el&&el.closest('[data-view]'))||home;
     document.body.classList.toggle('sea',/coral|coast-wallpaper/.test(view.id||''));
     document.body.classList.toggle('rose',/rose|leaf|garden-wallpaper/.test(view.id||''));
+    document.body.classList.toggle('wood',/oak|woods-wallpaper/.test(view.id||''));
     views.forEach(function(v){
       var on=v===view;v.hidden=!on;
       v.querySelectorAll('video').forEach(function(x){
