@@ -81,7 +81,7 @@ page('january', 'book-of-days/january', 'January in England: folklore, wassail a
      'January in the English year: the Apple Tree Man of Somerset, Glastonbury Tor and the Avalon Marshes, a recipe for Lambswool, the wassail cup, and The Darkling Thrush.',
      'img/january-share.jpg', 'Article')
 page('our-england', 'our-england', 'Our England | About ' + NAME,
-     'A family studio in East Sussex, England: a mother, her daughter and her son making things to make a home, painted, crafted and built by hand.',
+     'A family studio in East Sussex, England: Melanie, her daughter Ellie and her son Charlie, making things to make a home by hand. How it began.',
      kind='AboutPage')
 page('commissions', 'commissions', 'Commissions | Something made for one room | ' + NAME,
      'Commission a hand-painted cushion, lampshade, wallpaper or table linen made for your house and no other. We send a sketch and a price before anything is made.',
@@ -161,7 +161,8 @@ ORG = {'@type': 'Organization', '@id': SITE + '/#studio', 'name': NAME, 'url': S
        'logo': SITE + '/img/logo-vine-ink.webp', 'image': SITE + '/img/share.jpg', 'slogan': 'Of England, made by hand.',
        'address': {'@type': 'PostalAddress', 'addressRegion': 'East Sussex', 'addressCountry': 'GB'},
        'numberOfEmployees': {'@type': 'QuantitativeValue', 'value': 3},
-       'description': 'A family studio of three people in East Sussex, England (a mother, her daughter and her son), making hand-painted silk cushions, lampshades, table linen and wallpaper. '
+       'founder': [{'@type': 'Person', 'name': n} for n in ('Melanie', 'Ellie', 'Charlie')],
+       'description': 'A family studio of three people in East Sussex, England (Melanie, her daughter Ellie and her son Charlie), making hand-painted silk cushions, lampshades, table linen and wallpaper. '
                       'Every design begins with something English: its gardens, its coast and its woods.'}
 ORG_REF = {'@id': SITE + '/#studio'}
 
@@ -356,10 +357,12 @@ write('robots.txt', '# Everyone is welcome, search engines and AI assistants ali
 def line(pid, label=None, note=None):
     return '- [%s](%s): %s' % (label or P[pid].get('name') or P[pid]['title'].split(' | ')[0], url(pid), note or P[pid]['desc'])
 L = ['# ' + NAME, '',
-     '> This Pleasant Land is a family studio of three people in East Sussex, England: a mother, her daughter and her son. We make things to make a home, painted, crafted and built by hand: '
+     '> This Pleasant Land is a family studio of three people in East Sussex, England: Melanie, her daughter Ellie and her son Charlie. We make things to make a home, painted, crafted and built by hand: '
      'hand-painted silk cushions, lampshades, table linen and wallpaper. Every design begins with something English: its gardens, its coast and its woods.', '',
      'Our line is "Of England, made by hand." The first pieces are being made now. Nothing can be ordered on the site yet; visitors can join the list '
      'to be told when the pieces are ready. We also write The Book of Days, a guide to the English year, one month at a time.', '',
+     'How it began: Melanie has made things all her life (paintings, drawings, stories, games, costumes) that only her family ever saw. '
+     'Her son Charlie and daughter Ellie started This Pleasant Land with her so that more people could see her work.', '',
      '## Collections', '']
 L += [line(x) for x in ('english-garden', 'english-coast', 'english-woods')]
 L += ['', '## Pieces', '']

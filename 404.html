@@ -651,6 +651,15 @@ p{margin:0}
 .close img{width:100%;max-width:180px;margin-inline:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;padding:6px;border:1px solid rgba(27,52,61,.4);margin-bottom:14px}
 .also{padding-bottom:clamp(48px,7vw,88px)}
 .also>h3{font-size:clamp(1.8rem,3vw,2.4rem);padding-top:clamp(32px,4vw,48px);margin-bottom:clamp(20px,3vw,32px);border-top:1px solid rgba(27,52,61,.3)}
+.began{background:var(--ink);color:var(--linen)}
+.began .wrap{display:grid;gap:clamp(24px,6vw,96px);padding-block:clamp(56px,8vw,112px)}
+.began .cap{display:block;color:var(--rose-soft);margin-bottom:14px}
+.began :is(h1,h2){font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.04}
+.began .letter p{font-size:1.12rem;line-height:1.75;max-width:33em;margin:0 0 1em}
+.began .letter .sign{margin:30px 0 0;display:grid;gap:6px}
+.began .sign .name{font:italic 400 2.1rem/1.1 var(--display)}
+.began .sign .cap{margin:0;color:var(--linen);opacity:.75}
+@media (min-width:861px){.began .wrap{grid-template-columns:5fr 7fr}}
 .pillars{list-style:none;margin:0;padding:clamp(48px,7vw,88px) 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,56px)}
 .pillars li{border-top:1px solid rgba(27,52,61,.3);padding-top:18px}
 .pillars h3{font-size:1.7rem;margin-bottom:8px}

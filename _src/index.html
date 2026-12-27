@@ -769,6 +769,15 @@ p{margin:0}
 .close img{width:100%;max-width:180px;margin-inline:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;padding:6px;border:1px solid rgba(27,52,61,.4);margin-bottom:14px}
 .also{padding-bottom:clamp(48px,7vw,88px)}
 .also>h3{font-size:clamp(1.8rem,3vw,2.4rem);padding-top:clamp(32px,4vw,48px);margin-bottom:clamp(20px,3vw,32px);border-top:1px solid rgba(27,52,61,.3)}
+.began{background:var(--ink);color:var(--linen)}
+.began .wrap{display:grid;gap:clamp(24px,6vw,96px);padding-block:clamp(56px,8vw,112px)}
+.began .cap{display:block;color:var(--rose-soft);margin-bottom:14px}
+.began h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.04}
+.began .letter p{font-size:1.12rem;line-height:1.75;max-width:33em;margin:0 0 1em}
+.began .letter .sign{margin:30px 0 0;display:grid;gap:6px}
+.began .sign .name{font:italic 400 2.1rem/1.1 var(--display)}
+.began .sign .cap{margin:0;color:var(--linen);opacity:.75}
+@media (min-width:861px){.began .wrap{grid-template-columns:5fr 7fr}}
 .pillars{list-style:none;margin:0;padding:clamp(48px,7vw,88px) 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,56px)}
 .pillars li{border-top:1px solid rgba(27,52,61,.3);padding-top:18px}
 .pillars h3{font-size:1.7rem;margin-bottom:8px}
@@ -2142,11 +2151,26 @@ p{margin:0}
       <video src="img/painting.mp4" poster="img/painting-poster.jpg" width="720" height="898" muted loop playsinline preload="none" aria-label="A fine brush painting a rose petal on silk"></video>
     </div>
   </section>
+  <section class="began">
+    <div class="wrap">
+      <div>
+        <span class="cap">How it began</span>
+        <h2>It began with our mother</h2>
+      </div>
+      <div class="letter">
+        <p>All our lives our mother, Melanie, has made things: paintings, drawings, stories, games, costumes. And no one ever saw them but us.</p>
+        <p>I have one of her hand-painted cushions in my house, and everyone who visits asks about it. I started to think more people than just us should see her work.</p>
+        <p>So we got the family together, and talked, and sketched, and came up with This Pleasant Land.</p>
+        <p>We live in the middle of the wild English countryside, and it is in everything we make. That is where This Pleasant Land was born.</p>
+        <p class="sign"><span class="name">Charlie</span><span class="cap">Melanie&rsquo;s son and Ellie&rsquo;s brother</span></p>
+      </div>
+    </div>
+  </section>
   <section class="wrap">
     <ul class="pillars">
       <li><h3>Of England</h3><p>Every design begins with something English: a rose on a June wall, coral from a Georgian cabinet of curiosities, a leaf from the hedgerow.</p></li>
       <li><h3>By hand</h3><p>Each piece is painted, crafted or built by hand in our studio. Nothing is hurried, and no two are quite the same.</p></li>
-      <li><h3>A family studio</h3><p>We are a mother, her daughter and her son, working from our studio in East Sussex, in the heart of the English countryside. Everything is made from the finest materials we can find.</p></li>
+      <li><h3>A family studio</h3><p>We are Melanie, her daughter Ellie and her son Charlie, working from our studio in East Sussex, in the heart of the English countryside. Everything is made from the finest materials we can find.</p></li>
     </ul>
   </section>
   <section class="making">
