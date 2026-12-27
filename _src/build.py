@@ -48,7 +48,7 @@ page('fabric', 'fabric', 'Fabric by the metre | ' + NAME,
      'Linen by the metre from our family studio in Sussex: The Rambling Rose, for curtains, blinds and cushions of your own. Made to order.',
      'img/rose-linen-folds.jpg', 'CollectionPage')
 page('table-linen', 'table-linen', 'Table linen and napkins | ' + NAME,
-     'Napkins for the table in the same designs as our cushions and lampshades: red coral and English oak, with hemstitched borders and scalloped edges.',
+     'Napkins for the table in the same designs as our cushions and lampshades: old roses, red coral and English oak, with hemstitched borders and scalloped edges.',
      'img/oak-napkin.jpg', 'CollectionPage')
 page('wallpaper', 'wallpaper', 'Wallpaper from our English landscapes | ' + NAME,
      'Three painted English landscapes made to cover a wall: The English Garden, The English Coast and The English Woods. Each is made to order.',
@@ -66,6 +66,7 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'oak-cushion': ('hand-painted silk', 'A hand-painted silk cushion, 45 × 45 cm.', 'Silk'),
     'oak-lampshade': ('hand-painted', 'A hand-painted lampshade.', None),
     'oak-napkin': ('oak leaf and acorns', '', None),
+    'rose-napkin': ('a rose, a bud and a bee', '', None),
     'coral-napkin': ('red coral and shells', '', None),
     'garden-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
     'coast-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
