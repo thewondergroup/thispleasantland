@@ -363,6 +363,8 @@ L = ['# ' + NAME, '',
      'to be told when the pieces are ready. We also write The Book of Days, a guide to the English year, one month at a time.', '',
      'How it began: Melanie has made things all her life (paintings, drawings, stories, games, costumes) that only her family ever saw. '
      'Her son Charlie and daughter Ellie started This Pleasant Land with her so that more people could see her work.', '',
+     'The studio sits in a valley in East Sussex, with old chalk carvings on the hills, woods of ancient yew and oak, and a river that runs down to the sea and the white cliffs. '
+     'That landscape is the source of the three collections: The English Garden, The English Coast and The English Woods.', '',
      '## Collections', '']
 L += [line(x) for x in ('english-garden', 'english-coast', 'english-woods')]
 L += ['', '## Pieces', '']
