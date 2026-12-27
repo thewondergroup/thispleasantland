@@ -1703,6 +1703,37 @@ p{margin:0}
 .month-head .cap a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 .month-end .more{font:inherit;margin:26px 0 0}
 .alm-head h2{font-size:clamp(3.6rem,9.2vw,7.8rem);line-height:.9}
+.alm-head>.wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"a d" "b d";align-items:center;row-gap:clamp(20px,2.6vw,34px);padding-top:clamp(30px,3.8vw,52px)}
+.alm-head .t1{grid-area:a;align-self:end}
+.alm-head .t2{grid-area:b;align-self:start}
+.alm-head .t2 .intro{max-width:33em}
+.seasons{grid-area:d;justify-self:end;align-self:start;width:100%;max-width:440px}
+.sdisc{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden}
+.sdisc .rim{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sdisc .rim text{font:400 47px/1 var(--display);fill:#1b343d;text-anchor:middle;letter-spacing:.04em}
+.sdisc .pic{position:absolute;inset:8.4%;border-radius:50%;overflow:hidden;background:var(--linen)}
+.sdisc .w{position:absolute;inset:0;clip-path:polygon(50% 50%,0 0,100% 0)}
+.sdisc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sdisc .rim,.sdisc .w,.sdisc .w img,.sdisc .x{animation:sturn 96s linear infinite}
+.sdisc .w img{animation-name:sback}
+.sdisc .w:nth-child(2),.sdisc .w:nth-child(2) img{animation-delay:-24s}
+.sdisc .w:nth-child(3),.sdisc .w:nth-child(3) img{animation-delay:-48s}
+.sdisc .w:nth-child(4),.sdisc .w:nth-child(4) img{animation-delay:-72s}
+.sdisc .x{position:absolute;inset:0;transition:opacity .6s}
+.sdisc .x::before,.sdisc .x::after{content:"";position:absolute;left:calc(50% - 1px);top:0;bottom:0;width:2px;background:rgba(241,230,209,.9);transform:rotate(45deg)}
+.sdisc .x::after{transform:rotate(-45deg)}
+.sdisc .all img{opacity:0;transition:opacity 1s}
+.sdisc[data-on] .x{opacity:0}
+.sdisc[data-on="winter"] .all [data-s="winter"],.sdisc[data-on="spring"] .all [data-s="spring"],.sdisc[data-on="summer"] .all [data-s="summer"],.sdisc[data-on="autumn"] .all [data-s="autumn"]{opacity:1}
+.sdisc[data-on] .rim,.sdisc[data-on] .w,.sdisc[data-on] .w img,.sdisc[data-on] .x,.sdisc.rest .rim,.sdisc.rest .w,.sdisc.rest .w img,.sdisc.rest .x{animation-play-state:paused}
+@keyframes sturn{to{transform:rotate(360deg)}}
+@keyframes sback{to{transform:rotate(-360deg)}}
+.spick{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 22px;margin-top:18px}
+.spick button{font:400 11px/1.6 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--linen);background:none;border:0;border-bottom:1px solid transparent;padding:6px 1px;cursor:pointer}
+.spick button:hover{color:var(--rose-soft)}
+.spick button[aria-pressed="true"]{color:var(--rose-soft);border-bottom-color:var(--rose-soft)}
+.snote{margin:8px 0 0;text-align:center;font-style:italic;font-size:14px;opacity:.85}
+@media (max-width:860px){.alm-head>.wrap{grid-template-columns:1fr;grid-template-areas:"a" "d" "b"}.seasons{justify-self:center;max-width:440px}}
 .alm-head .intro+.intro{margin-top:1em}
 .alm-go{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:30px}
 .alm-head .btn,.alm-join .btn{background:var(--linen);border-color:var(--linen);color:var(--ink)}
@@ -1835,15 +1866,41 @@ p{margin:0}
   <section class="month-head alm-head">
     <div class="oak" aria-hidden="true"></div>
     <div class="wrap">
-      <div>
+      <div class="t1">
         <span class="cap">A guide to the English year</span>
         <h2>The Book of Days</h2>
         <p class="lead">The English year, one month at a time.</p>
       </div>
-      <div>
+      <div class="t2">
         <p class="intro">England keeps a calendar of its own. There is a night for singing to the apple trees and a morning for climbing the hill to see the sun come up, and most of us have forgotten when they fall.</p>
         <p class="intro">The Book of Days is our way of keeping them. Each month we write a short guide to the season: a story, a place to go, something to cook and a poem. All of it is English, and all of it belongs to that month.</p>
         <div class="alm-go"><a class="btn" href="#book-of-days-sign-up">Sign up to receive it</a><a class="link" href="#january">Read January</a></div>
+      </div>
+      <div class="seasons">
+        <div class="sdisc" id="sdisc" role="img" aria-label="A painting of an English valley running down to the sea, shown in four quarters: winter, spring, summer and autumn. The quarters turn slowly, so that every part of the valley passes through each season.">
+          <svg class="rim" viewBox="0 0 1000 1000" aria-hidden="true">
+            <circle cx="500" cy="500" r="499" fill="#f1e6d1"/>
+            <circle cx="500" cy="500" r="493" fill="none" stroke="#1b343d" stroke-width="2"/>
+            <path id="srim" d="M178.3 821.7A455 455 0 0 1 821.7 178.3A455 455 0 0 1 178.3 821.7" fill="none"/>
+            <text><textPath href="#srim" startOffset="37.5%">Winter</textPath></text>
+            <text><textPath href="#srim" startOffset="62.5%">Spring</textPath></text>
+            <text><textPath href="#srim" startOffset="87.5%">Summer</textPath></text>
+            <text><textPath href="#srim" startOffset="12.5%">Autumn</textPath></text>
+            <g fill="#b5505b"><path d="M500 22l11 11-11 11-11-11z" transform="rotate(45 500 500)"/><path d="M500 22l11 11-11 11-11-11z" transform="rotate(135 500 500)"/><path d="M500 22l11 11-11 11-11-11z" transform="rotate(225 500 500)"/><path d="M500 22l11 11-11 11-11-11z" transform="rotate(315 500 500)"/></g>
+          </svg>
+          <div class="pic">
+            <div class="w"><img src="img/season-winter.jpg" alt="" width="880" height="880"></div>
+            <div class="w"><img src="img/season-spring.jpg" alt="" width="880" height="880"></div>
+            <div class="w"><img src="img/season-summer.jpg" alt="" width="880" height="880"></div>
+            <div class="w"><img src="img/season-autumn.jpg" alt="" width="880" height="880"></div>
+            <i class="x"></i>
+            <div class="all"><img data-s="winter" src="img/season-winter.jpg" alt="" width="880" height="880"><img data-s="spring" src="img/season-spring.jpg" alt="" width="880" height="880"><img data-s="summer" src="img/season-summer.jpg" alt="" width="880" height="880"><img data-s="autumn" src="img/season-autumn.jpg" alt="" width="880" height="880"></div>
+          </div>
+        </div>
+        <div class="spick" role="group" aria-label="See the valley in one season">
+          <button type="button" data-s="spring" aria-pressed="false">Spring</button><button type="button" data-s="summer" aria-pressed="false">Summer</button><button type="button" data-s="autumn" aria-pressed="false">Autumn</button><button type="button" data-s="winter" aria-pressed="false">Winter</button>
+        </div>
+        <p class="snote">One valley, turning through the year. Choose a season to see it whole.</p>
       </div>
     </div>
   </section>
@@ -2370,6 +2427,18 @@ p{margin:0}
       var bad=!n.value.trim()?[n,'Please tell us your name.']:needMail(m)||(!t.value.trim()?[t,'Please write your message.']:null);
       submit(form,document.getElementById('contact-note'),bad,{form:'contact',name:val('con-name'),email:val('con-email'),message:val('con-message')},'Thank you. We will write back soon.');
     });
+  })();
+  (function(){
+    var disc=document.getElementById('sdisc');if(!disc)return;
+    var picks=[].slice.call(document.querySelectorAll('.spick button'));
+    picks.forEach(function(b){
+      b.addEventListener('click',function(){
+        var on=b.getAttribute('aria-pressed')==='true';
+        picks.forEach(function(o){o.setAttribute('aria-pressed',String(o===b&&!on))});
+        if(on)disc.removeAttribute('data-on');else disc.setAttribute('data-on',b.getAttribute('data-s'));
+      });
+    });
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){disc.classList.toggle('rest',!es[es.length-1].isIntersecting)}).observe(disc);
   })();
   (function(){
     var pop=document.getElementById('pop'),box=pop.querySelector('.pop-box'),form=document.getElementById('pop-join'),mail=document.getElementById('pop-email'),shown=false,last=null;
