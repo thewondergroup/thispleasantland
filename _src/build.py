@@ -28,7 +28,7 @@ def page(pid, path, title, desc, image='img/share.jpg', kind='WebPage', **kw):
     P[pid] = dict(path=path, title=title, desc=desc, image=image, kind=kind, **kw)
 
 page('home', '', NAME + ' | Hand-painted homeware, made in England',
-     'Hand-painted silk cushions, lampshades, table linen and wallpaper, made by hand in our family studio in East Sussex, England.')
+     'Hand-painted silk cushions, lampshades, table linen and wallpaper, made by hand in our family studio in Sussex, England.')
 page('english-garden', 'english-garden', 'The English Garden collection | ' + NAME,
      'Roses, leaves and everything that visits them. Hand-painted silk cushions, lampshades and wallpaper from a walled garden in June, made by hand in England.',
      'img/garden-study.jpg', 'CollectionPage')
@@ -39,7 +39,7 @@ page('english-woods', 'english-woods', 'The English Woods collection | ' + NAME,
      'Oak leaves, acorns and the quiet under the trees. Hand-painted cushions, lampshades, napkins and wallpaper from an oak wood in October, made by hand.',
      'img/woods-room.jpg', 'CollectionPage')
 page('cushions', 'cushions', 'Hand-painted silk cushions | ' + NAME,
-     'Hand-painted silk cushions with hand-cut fringe: the Rose, the Coral and the Oak. Each one is made to order in our family studio in East Sussex.',
+     'Hand-painted silk cushions with hand-cut fringe: the Rose, the Coral and the Oak. Each one is made to order in our family studio in Sussex.',
      'img/rose-cushion.jpg', 'CollectionPage')
 page('lighting', 'lighting', 'Hand-painted lampshades | ' + NAME,
      'Hand-painted lampshades that are pictures by day and glow when lit: roses, leaves, coral and oak, each made to order in England.',
@@ -81,7 +81,7 @@ page('january', 'book-of-days/january', 'January in England: folklore, wassail a
      'January in the English year: the Apple Tree Man of Somerset, Glastonbury Tor and the Avalon Marshes, a recipe for Lambswool, the wassail cup, and The Darkling Thrush.',
      'img/january-share.jpg', 'Article')
 page('our-england', 'our-england', 'Our England | About ' + NAME,
-     'A family studio in East Sussex, England: Melanie, her daughter Ellie and her son Charlie, making things to make a home by hand. How it began.',
+     'A family studio in Sussex, England: Melanie, her daughter Ellie and her son Charlie, making things to make a home by hand. How it began.',
      kind='AboutPage')
 page('commissions', 'commissions', 'Commissions | Something made for one room | ' + NAME,
      'Commission a hand-painted cushion, lampshade, wallpaper or table linen made for your house and no other. We send a sketch and a price before anything is made.',
