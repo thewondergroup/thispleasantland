@@ -272,7 +272,7 @@ p{margin:0}
 .has-mega[aria-expanded="true"]::after{transform:translateY(0) rotate(225deg)}
 .mega .wrap{display:grid;gap:clamp(14px,2.4vw,32px);padding-block:clamp(20px,2.6vw,32px) clamp(24px,3vw,38px)}
 .mega a{text-decoration:none}
-#mega-shop .wrap{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(170px,.9fr)}
+#mega-shop .wrap{grid-template-columns:repeat(5,minmax(0,1fr)) minmax(160px,.8fr)}
 .mega .pick{display:block}
 .mega .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .mega .pick span{display:block;margin-top:10px;font:400 1.4rem/1.2 var(--display)}
@@ -293,7 +293,7 @@ p{margin:0}
 #mega-collections .card p{font-size:1.02rem;margin-top:6px}
 @media (max-width:860px){
   .mega{max-height:calc(100vh - 230px)}
-  #mega-shop .wrap{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  #mega-shop .wrap{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
   .mega .pick span{font-size:1.1rem;margin-top:8px}
   .mega .side{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;padding:14px 0 0;border-left:0;border-top:1px solid rgba(27,52,61,.22)}
   .mega .side .cap{flex-basis:100%;margin:0}
@@ -375,6 +375,7 @@ p{margin:0}
   <div class="wrap">
     <a class="pick" href="#cushions"><img src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt=""><span>Cushions</span></a>
     <a class="pick" href="#lighting"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 24%"><span>Lighting</span></a>
+    <a class="pick" href="#fabric"><img src="img/rose-linen-folds.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:60% 50%"><span>Fabric</span></a>
     <a class="pick" href="#table-linen"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 62%"><span>Table linen</span></a>
     <a class="pick" href="#wallpaper"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:38% 40%"><span>Wallpaper</span></a>
     <div class="side">
@@ -414,6 +415,7 @@ p{margin:0}
       <div class="kinds">
         <a href="#cushions"><img src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt=""><span>Cushions</span></a>
         <a href="#lighting"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 24%"><span>Lighting</span></a>
+        <a href="#fabric"><img src="img/rose-linen-folds.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:60% 50%"><span>Fabric</span></a>
         <a href="#table-linen"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="" style="object-position:50% 62%"><span>Table linen</span></a>
         <a href="#wallpaper"><img src="img/garden-room.jpg" width="1672" height="941" loading="lazy" alt="" style="object-position:38% 40%"><span>Wallpaper</span></a>
       </div>
@@ -832,6 +834,11 @@ p{margin:0}
       <h3>The Leaf Lampshade</h3>
       <p class="cost">£245</p>
     </a>
+    <a class="tile" href="#rose-linen">
+      <div class="pic"><img src="img/rose-linen-room.jpg" width="1122" height="1402" loading="lazy" alt="Rambling Rose Linen curtains at a tall sash window looking on to a walled garden, beside a green velvet armchair and a bookcase"></div>
+      <h3>The Rambling Rose Linen</h3>
+      <p class="cost">£95 per metre</p>
+    </a>
     <a class="tile wide" href="#garden-wallpaper">
       <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
       <h3>The English Garden Wallpaper</h3>
@@ -1006,7 +1013,7 @@ p{margin:0}
     <span class="cap">Homeware, made by hand</span>
     <h2>All pieces</h2>
     <p>Everything we make so far, from all three collections.</p>
-    <p class="types"><a class="link" href="#cushions">Cushions</a><a class="link" href="#lighting">Lighting</a><a class="link" href="#table-linen">Table linen</a><a class="link" href="#wallpaper">Wallpaper</a></p>
+    <p class="types"><a class="link" href="#cushions">Cushions</a><a class="link" href="#lighting">Lighting</a><a class="link" href="#fabric">Fabric</a><a class="link" href="#table-linen">Table linen</a><a class="link" href="#wallpaper">Wallpaper</a></p>
   </section>
   <section class="wrap pieces">
   <div class="tiles">
@@ -1029,6 +1036,11 @@ p{margin:0}
       <div class="pic"><img src="img/leaf-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Lampshade painted with large blue-green rose leaves and a caterpillar, trimmed in rose, on a dark teal lamp base beside a gilt mirror"></div>
       <h3>The Leaf Lampshade</h3><span class="of">The English Garden</span>
       <p class="cost">£245</p>
+    </a>
+    <a class="tile" href="#rose-linen">
+      <div class="pic"><img src="img/rose-linen-room.jpg" width="1122" height="1402" loading="lazy" alt="Rambling Rose Linen curtains at a tall sash window looking on to a walled garden, beside a green velvet armchair and a bookcase"></div>
+      <h3>The Rambling Rose Linen</h3><span class="of">The English Garden</span>
+      <p class="cost">£95 per metre</p>
     </a>
     <a class="tile wide" href="#garden-wallpaper">
       <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
@@ -1709,6 +1721,70 @@ p{margin:0}
   </div>
   </section>
 </div>
+<div data-view id="fabric" hidden>
+  <section class="wrap plain">
+    <span class="cap">Shop by type</span>
+    <h2>Fabric</h2>
+    <p>Linen by the metre, for curtains, blinds and cushions of your own.</p>
+  </section>
+  <section class="wrap pieces">
+  <div class="tiles three">
+    <a class="tile" href="#rose-linen">
+      <div class="pic"><img src="img/rose-linen-room.jpg" width="1122" height="1402" loading="lazy" alt="Rambling Rose Linen curtains at a tall sash window looking on to a walled garden, beside a green velvet armchair and a bookcase"></div>
+      <h3>The Rambling Rose Linen</h3><span class="of">The English Garden</span>
+      <p class="cost">£95 per metre</p>
+    </a>
+  </div>
+  </section>
+  <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
+</div>
+
+<div data-view id="rose-linen" hidden>
+  <p class="wrap crumb cap"><a href="#english-garden">The English Garden</a><span aria-hidden="true">/</span><a href="#fabric">Fabric</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/rose-linen.jpg" width="1254" height="1254" alt="Linen pattern of rambling pink roses and buds on blue-green stems, with bees, a butterfly, a moth and a caterpillar, on a cream ground">
+      <div class="extra">
+        <img src="img/rose-linen-room.jpg" width="1122" height="1402" loading="lazy" alt="Rambling Rose Linen curtains at a tall sash window looking on to a walled garden, beside a green velvet armchair and a bookcase">
+        <img src="img/rose-linen-folds.jpg" width="1122" height="1402" loading="lazy" alt="The Rambling Rose Linen hanging in soft folds, close enough to see the weave, with a full rose, two buds, a bee and a butterfly">
+      </div>
+    </div>
+    <div class="info">
+      <h2>The Rambling Rose Linen</h2>
+      <p class="latin">Old roses on the ramble, with visitors</p>
+      <p class="desc">The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own.</p>
+      <dl><dt>Design</dt><dd>A repeating pattern of rambling roses</dd><dt>Cloth</dt><dd>Linen</dd><dt>Width</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="price">£95 per metre</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-rose-linen">Tell me when it is ready</label>
+        <div class="line"><input id="notify-rose-linen" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Garden</h3>
+    <div class="tiles">
+<a class="tile" href="#rose-cushion">
+      <div class="pic"><img class="shot" src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with two pink roses, blue-green leaves, bees and a butterfly, edged with rose fringe"></div>
+      <h3>The Rose Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+<a class="tile" href="#rose-lampshade">
+      <div class="pic"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with pink roses, on a green ceramic lamp base in a panelled room"></div>
+      <h3>The Rose Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+<a class="tile" href="#great-rose-lampshade">
+      <div class="pic"><img src="img/great-rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Lampshade painted with one very large pink rose and blue-green leaves, trimmed in rose, on a dark teal lamp base beside a bed"></div>
+      <h3>The Great Rose Lampshade</h3>
+      <p class="cost">£285</p>
+    </a>
+  </div>
+  </section>
+</div>
+
 <div data-view id="table-linen" hidden>
   <section class="wrap plain">
     <span class="cap">Shop by type</span>
@@ -2456,7 +2532,7 @@ p{margin:0}
       <blockquote class="verse">In England’s green &amp; pleasant Land.</blockquote>
     </div>
     <div><h3>Collections</h3><ul><li><a href="#english-garden">The English Garden</a></li><li><a href="#english-coast">The English Coast</a></li><li><a href="#english-woods">The English Woods</a></li></ul></div>
-    <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#table-linen">Table linen</a></li><li><a href="#wallpaper">Wallpaper</a></li></ul></div>
+    <div><h3>Shop by type</h3><ul><li><a href="#cushions">Cushions</a></li><li><a href="#lighting">Lighting</a></li><li><a href="#fabric">Fabric</a></li><li><a href="#table-linen">Table linen</a></li><li><a href="#wallpaper">Wallpaper</a></li></ul></div>
     <div><h3>Studio</h3><ul><li><a href="#book-of-days">The Book of Days</a></li><li><a href="#our-england">Our England</a></li><li><a href="#commissions">Commissions</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <p class="cap legal"><span>© 2026 This Pleasant Land</span><span>Sussex, England</span></p>
   </div>

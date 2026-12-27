@@ -28,7 +28,7 @@ def page(pid, path, title, desc, image='img/share.jpg', kind='WebPage', **kw):
     P[pid] = dict(path=path, title=title, desc=desc, image=image, kind=kind, **kw)
 
 page('home', '', NAME + ' | Hand-painted homeware, made in England',
-     'Hand-painted silk cushions, lampshades, table linen and wallpaper, made by hand in our family studio in Sussex, England.')
+     'Hand-painted silk cushions, lampshades, fabric, table linen and wallpaper, made by hand in our family studio in Sussex, England.')
 page('english-garden', 'english-garden', 'The English Garden collection | ' + NAME,
      'Roses, leaves and everything that visits them. Hand-painted silk cushions, lampshades and wallpaper from a walled garden in June, made by hand in England.',
      'img/garden-study.jpg', 'CollectionPage')
@@ -44,6 +44,9 @@ page('cushions', 'cushions', 'Hand-painted silk cushions | ' + NAME,
 page('lighting', 'lighting', 'Hand-painted lampshades | ' + NAME,
      'Hand-painted lampshades that are pictures by day and glow when lit: roses, leaves, coral and oak, each made to order in England.',
      'img/great-rose-lampshade.jpg', 'CollectionPage')
+page('fabric', 'fabric', 'Fabric by the metre | ' + NAME,
+     'Linen by the metre from our family studio in Sussex: The Rambling Rose, for curtains, blinds and cushions of your own. Made to order.',
+     'img/rose-linen-folds.jpg', 'CollectionPage')
 page('table-linen', 'table-linen', 'Table linen and napkins | ' + NAME,
      'Napkins for the table in the same designs as our cushions and lampshades: red coral and English oak, with hemstitched borders and scalloped edges.',
      'img/oak-napkin.jpg', 'CollectionPage')
@@ -51,7 +54,7 @@ page('wallpaper', 'wallpaper', 'Wallpaper from our English landscapes | ' + NAME
      'Three painted English landscapes made to cover a wall: The English Garden, The English Coast and The English Woods. Each is made to order.',
      'img/garden-study.jpg', 'CollectionPage')
 page('shop', 'shop', 'All pieces | ' + NAME,
-     'Everything we make so far: hand-painted silk cushions, lampshades, table linen and wallpaper from The English Garden, The English Coast and The English Woods.',
+     'Everything we make so far: hand-painted silk cushions, lampshades, fabric, table linen and wallpaper from The English Garden, The English Coast and The English Woods.',
      'img/rose-cushion.jpg', 'CollectionPage')
 PRODUCTS = {  # id: (words after the name in the title, closing sentence of the description, material)
     'rose-cushion': ('hand-painted silk', 'A hand-painted silk cushion, 45 × 45 cm.', 'Silk'),
@@ -68,9 +71,11 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'coast-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
     'woods-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
     'oak-wallpaper': ('a pattern of oak and acorns', '', None),
+    'rose-linen': ('fabric by the metre', '', 'Linen'),
     'oak-sprig-wallpaper': ('twelve sprigs of oak', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'rose-linen': 'Full-blown roses and tight buds in madder pink on blue-green stems, with bees, a butterfly and a caterpillar. Linen by the metre for curtains and blinds.',
     'oak-sprig-wallpaper': 'Twelve oak leaves in green, blue-grey and gold, each with a pair of acorns, scattered on ivory. A repeating wallpaper pattern, made to order.',
     'oak-wallpaper': 'Branches of English oak in green, gold and blue-grey, with acorns, ladybirds and small brown butterflies. A repeating wallpaper pattern, made to order.',
     'coral-cushion': 'A branch of red coral with a scallop and a spiral shell from the tideline, painted in warm reds on cream. A hand-painted silk cushion, 45 × 45 cm.',
@@ -166,7 +171,7 @@ ORG = {'@type': 'Organization', '@id': SITE + '/#studio', 'name': NAME, 'url': S
        'address': {'@type': 'PostalAddress', 'addressRegion': 'East Sussex', 'addressCountry': 'GB'},
        'numberOfEmployees': {'@type': 'QuantitativeValue', 'value': 3},
        'founder': [{'@type': 'Person', 'name': n} for n in ('Melanie', 'Ellie', 'Charlie')],
-       'description': 'A family studio of three people in East Sussex, England (Melanie, her daughter Ellie and her son Charlie), making hand-painted silk cushions, lampshades, table linen and wallpaper. '
+       'description': 'A family studio of three people in East Sussex, England (Melanie, her daughter Ellie and her son Charlie), making hand-painted silk cushions, lampshades, fabric, table linen and wallpaper. '
                       'Every design begins with something English: its gardens, its coast and its woods.'}
 ORG_REF = {'@id': SITE + '/#studio'}
 
@@ -362,7 +367,7 @@ def line(pid, label=None, note=None):
     return '- [%s](%s): %s' % (label or P[pid].get('name') or P[pid]['title'].split(' | ')[0], url(pid), note or P[pid]['desc'])
 L = ['# ' + NAME, '',
      '> This Pleasant Land is a family studio of three people in East Sussex, England: Melanie, her daughter Ellie and her son Charlie. We make things to make a home, painted, crafted and built by hand: '
-     'hand-painted silk cushions, lampshades, table linen and wallpaper. Every design begins with something English: its gardens, its coast and its woods.', '',
+     'hand-painted silk cushions, lampshades, fabric, table linen and wallpaper. Every design begins with something English: its gardens, its coast and its woods.', '',
      'Our line is "Of England, made by hand." The first pieces are being made now. Nothing can be ordered on the site yet; visitors can join the list '
      'to be told when the pieces are ready. We also write The Book of Days, a guide to the English year, one month at a time.', '',
      'How it began: Melanie has made things all her life (paintings, drawings, stories, games, costumes) that only her family ever saw. '
@@ -373,7 +378,7 @@ L = ['# ' + NAME, '',
 L += [line(x) for x in ('english-garden', 'english-coast', 'english-woods')]
 L += ['', '## Pieces', '']
 L += [line(x, note='%s. %s Price shown on the site: %s.' % (P[x]['latin'], P[x]['long'], P[x]['price'])) for x in PRODUCTS]
-L += ['', '## By type', ''] + [line(x) for x in ('cushions', 'lighting', 'table-linen', 'wallpaper', 'shop')]
+L += ['', '## By type', ''] + [line(x) for x in ('cushions', 'lighting', 'fabric', 'table-linen', 'wallpaper', 'shop')]
 L += ['', '## The Book of Days', '', line('book-of-days', 'The Book of Days'), line('january', 'January'),
       '', '## The studio', '', line('our-england', 'Our England'), line('commissions', 'Commissions'), line('contact', 'Contact'), '']
 write('llms.txt', '\n'.join(L))
