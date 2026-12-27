@@ -452,7 +452,7 @@ p{margin:0}
 </style>
 <div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="pop-title" hidden>
   <div class="pop-box">
-    <i class="bt" aria-hidden="true"></i><i class="bb" aria-hidden="true"></i><i class="bl" aria-hidden="true"></i><i class="br" aria-hidden="true"></i>
+    <i class="c c1" aria-hidden="true"></i><i class="c c2" aria-hidden="true"></i><i class="c c3" aria-hidden="true"></i><i class="bt" aria-hidden="true"></i><i class="bb" aria-hidden="true"></i><i class="bl" aria-hidden="true"></i><i class="br" aria-hidden="true"></i>
     <button class="pop-x" type="button" data-pop-close aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
     <span class="cap">The first pieces</span>
     <h3 id="pop-title">Be the first to know</h3>
@@ -471,18 +471,23 @@ p{margin:0}
 .pop{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:rgba(18,32,38,.62);opacity:0;transition:opacity .35s}
 .pop.on{opacity:1}
 .pop[hidden]{display:none}
-.pop-box{--b:32px;--g:10px;--in:32px;position:relative;width:min(100%,580px);max-height:calc(100svh - 32px);overflow:auto;background-color:var(--linen);color:var(--ink);padding:calc(var(--b) + var(--g) + 28px) calc(var(--b) + var(--g) + var(--in)) calc(var(--b) + var(--g) + 22px);text-align:center;box-shadow:0 30px 60px -20px rgba(8,16,20,.7);transform:translateY(12px);transition:transform .5s cubic-bezier(.2,.7,.2,1);
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%231b343d'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%231b343d'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%231b343d'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:11px;background-position:left calc(var(--g) + var(--b)/2 - 5.5px) top calc(var(--g) + var(--b)/2 - 5.5px),left calc(var(--g) + var(--b)/2 - 5.5px) bottom calc(var(--g) + var(--b)/2 - 5.5px),right calc(var(--g) + var(--b)/2 - 5.5px) bottom calc(var(--g) + var(--b)/2 - 5.5px)}
+.pop-box{--b:32px;--g:10px;--in:32px;position:relative;width:min(100%,580px);max-height:calc(100svh - 32px);overflow:auto;background-color:var(--linen);color:var(--ink);padding:calc(var(--b) + var(--g) + 28px) calc(var(--b) + var(--g) + var(--in)) calc(var(--b) + var(--g) + 22px);text-align:center;box-shadow:0 30px 60px -20px rgba(8,16,20,.7);transform:translateY(12px);transition:transform .5s cubic-bezier(.2,.7,.2,1)
+}
 .pop.on .pop-box{transform:none}
 .pop-box i{position:absolute;display:block}
-.pop-box .bt,.pop-box .bb{left:calc(var(--b) + var(--g) + 4px);right:calc(var(--b) + var(--g) + 4px);height:var(--b);background:round no-repeat 50% 50%/auto 100%}
-.pop-box .bl,.pop-box .br{top:calc(var(--b) + var(--g) + 4px);bottom:calc(var(--b) + var(--g) + 4px);width:var(--b);background:no-repeat round 50% 50%/100% auto}
+.pop-box .bt,.pop-box .bb{left:calc(var(--b) + var(--g) + 2px);right:calc(var(--b) + var(--g) + 2px);height:var(--b);background:repeat-x 0 0/auto 100%}
+.pop-box .bl,.pop-box .br{top:calc(var(--b) + var(--g) + 2px);bottom:calc(var(--b) + var(--g) + 2px);width:var(--b);background:repeat-y 0 0/100% auto}
 .pop-box .bt{top:var(--g);background-image:url(img/seasons-ink.svg)}
 .pop-box .bb{bottom:var(--g);background-image:url(img/oak-ink.svg);height:calc(var(--b) - 3px)}
 .pop-box .bl{left:var(--g);background-image:url(img/briar-ink-v.svg);width:calc(var(--b) - 6px);margin-left:3px}
 .pop-box .br{right:var(--g);background-image:url(img/sea-ink-v.svg);width:calc(var(--b) - 4px);margin-right:2px}
-.pop-x{position:absolute;top:var(--g);right:var(--g);width:var(--b);height:var(--b);display:grid;place-items:center;padding:0;border:0;background:none;color:var(--ink);cursor:pointer}
-.pop-x svg{width:15px;height:15px;display:block}
+.pop-box .c,.pop-x{position:absolute;width:calc(var(--b) + 4px);height:calc(var(--b) + 4px);box-sizing:border-box;border:1.5px solid var(--ink);background-color:var(--linen);box-shadow:inset 0 0 0 3px var(--linen),inset 0 0 0 4px var(--ink)}
+.pop-box .c{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%231b343d'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:50% 50%;background-size:9px}
+.pop-box .c1{top:calc(var(--g) - 2px);left:calc(var(--g) - 2px)}
+.pop-box .c2{bottom:calc(var(--g) - 2px);left:calc(var(--g) - 2px)}
+.pop-box .c3{bottom:calc(var(--g) - 2px);right:calc(var(--g) - 2px)}
+.pop-x{top:calc(var(--g) - 2px);right:calc(var(--g) - 2px);display:grid;place-items:center;padding:0;color:var(--ink);cursor:pointer;border-radius:0}
+.pop-x svg{width:13px;height:13px;display:block}
 .pop-x:hover,.pop-box .pop-no:hover{color:var(--rose)}
 .pop-box .cap{display:block;color:var(--rose)}
 .pop-box h3{font-size:clamp(2rem,5.4vw,2.9rem);line-height:1.04;margin-top:8px;text-wrap:balance}
@@ -2428,8 +2433,17 @@ p{margin:0}
   })();
   (function(){
     var pop=document.getElementById('pop'),box=pop.querySelector('.pop-box'),form=document.getElementById('pop-join'),mail=document.getElementById('pop-email'),shown=false,last=null;
+    function frame(){
+      [['.bt',14.43,0],['.bb',7.375,0],['.bl',10.13,1],['.br',9.68,1]].forEach(function(f){
+        var el=box.querySelector(f[0]),len=f[2]?el.offsetHeight:el.offsetWidth,thick=f[2]?el.offsetWidth:el.offsetHeight;
+        if(!len||!thick)return;
+        var tile=len/Math.max(1,Math.round(len/(thick*f[1])));
+        el.style.backgroundSize=f[2]?thick+'px '+tile+'px':tile+'px '+thick+'px';
+      });
+    }
+    window.addEventListener('resize',function(){if(!pop.hidden)frame()});
     function open(){
-      if(shown)return;shown=true;last=document.activeElement;pop.hidden=false;pop.offsetWidth;pop.classList.add('on');
+      if(shown)return;shown=true;last=document.activeElement;pop.hidden=false;frame();pop.offsetWidth;pop.classList.add('on');
       keep('tpl-pop',String(Date.now()));mail.focus({preventScroll:true});
     }
     function close(){
