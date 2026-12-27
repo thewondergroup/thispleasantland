@@ -54,7 +54,7 @@ p{margin:0}
 .fringe{height:11px;border-top:2px solid var(--rose);background:radial-gradient(circle at 7px 0,var(--rose) 6px,transparent 6.6px) 0 0/14px 9px repeat-x}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thispleasantland.co/#studio","name":"This Pleasant Land","url":"https://thispleasantland.co/"},{"@type":"WebSite","@id":"https://thispleasantland.co/#site","url":"https://thispleasantland.co/","name":"This Pleasant Land","publisher":{"@id":"https://thispleasantland.co/#studio"}},{"@type":"WebPage","@id":"https://thispleasantland.co/rose-linen/#page","url":"https://thispleasantland.co/rose-linen/","name":"The Rambling Rose Linen, fabric by the metre | This Pleasant Land","description":"Full-blown roses and tight buds in madder pink on blue-green stems, with bees, a butterfly and a caterpillar. Linen by the metre for curtains and blinds.","inLanguage":"en-GB","isPartOf":{"@id":"https://thispleasantland.co/#site"},"primaryImageOfPage":"https://thispleasantland.co/img/rose-linen.jpg","mainEntity":{"@id":"https://thispleasantland.co/rose-linen/#product"}},{"@type":"Product","@id":"https://thispleasantland.co/rose-linen/#product","name":"The Rambling Rose Linen","description":"Old roses on the ramble, with visitors. The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own.","image":["https://thispleasantland.co/img/rose-linen.jpg"],"url":"https://thispleasantland.co/rose-linen/","brand":{"@type":"Brand","name":"This Pleasant Land"},"manufacturer":{"@id":"https://thispleasantland.co/#studio"},"category":"Fabric","countryOfOrigin":{"@type":"Country","name":"United Kingdom"},"additionalProperty":[{"@type":"PropertyValue","name":"Design","value":"A repeating pattern of rambling roses"},{"@type":"PropertyValue","name":"Cloth","value":"Linen"},{"@type":"PropertyValue","name":"Made","value":"To order"}],"material":"Linen"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"This Pleasant Land","item":"https://thispleasantland.co/"},{"@type":"ListItem","position":2,"name":"The English Garden","item":"https://thispleasantland.co/english-garden/"},{"@type":"ListItem","position":3,"name":"The Rambling Rose Linen","item":"https://thispleasantland.co/rose-linen/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thispleasantland.co/#studio","name":"This Pleasant Land","url":"https://thispleasantland.co/"},{"@type":"WebSite","@id":"https://thispleasantland.co/#site","url":"https://thispleasantland.co/","name":"This Pleasant Land","publisher":{"@id":"https://thispleasantland.co/#studio"}},{"@type":"WebPage","@id":"https://thispleasantland.co/rose-linen/#page","url":"https://thispleasantland.co/rose-linen/","name":"The Rambling Rose Linen, fabric by the metre | This Pleasant Land","description":"Full-blown roses and tight buds in madder pink on blue-green stems, with bees, a butterfly and a caterpillar. Linen by the metre for curtains and blinds.","inLanguage":"en-GB","isPartOf":{"@id":"https://thispleasantland.co/#site"},"primaryImageOfPage":"https://thispleasantland.co/img/rose-linen.jpg","mainEntity":{"@id":"https://thispleasantland.co/rose-linen/#product"}},{"@type":"Product","@id":"https://thispleasantland.co/rose-linen/#product","name":"The Rambling Rose Linen","description":"Old roses on the ramble, with visitors. The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own. Also made as a wallpaper .","image":["https://thispleasantland.co/img/rose-linen.jpg"],"url":"https://thispleasantland.co/rose-linen/","brand":{"@type":"Brand","name":"This Pleasant Land"},"manufacturer":{"@id":"https://thispleasantland.co/#studio"},"category":"Fabric","countryOfOrigin":{"@type":"Country","name":"United Kingdom"},"additionalProperty":[{"@type":"PropertyValue","name":"Design","value":"A repeating pattern of rambling roses"},{"@type":"PropertyValue","name":"Cloth","value":"Linen"},{"@type":"PropertyValue","name":"Made","value":"To order"}],"material":"Linen"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"This Pleasant Land","item":"https://thispleasantland.co/"},{"@type":"ListItem","position":2,"name":"The English Garden","item":"https://thispleasantland.co/english-garden/"},{"@type":"ListItem","position":3,"name":"The Rambling Rose Linen","item":"https://thispleasantland.co/rose-linen/"}]}]}</script>
 </head>
 <body>
 
@@ -602,6 +602,8 @@ p{margin:0}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
 .tiles.three{--n:3}
+.pieces .kind{margin:0 0 16px;opacity:.85}
+.pieces .tiles+.kind{margin-top:clamp(36px,5vw,64px)}
 .tile.wide{grid-column:span 2}
 .tile.wide .pic{aspect-ratio:auto;height:calc((100cqw - (var(--n) - 1)*var(--tg))/var(--n)*1.25)}
 .tile{display:block;text-decoration:none}
@@ -723,6 +725,8 @@ p{margin:0}
 
 
 
+
+
 <div data-view id="rose-linen">
   <p class="wrap crumb cap"><a href="../english-garden/">The English Garden</a><span aria-hidden="true">/</span><a href="../fabric/">Fabric</a></p>
   <section class="wrap pdp">
@@ -736,7 +740,7 @@ p{margin:0}
     <div class="info">
       <h1>The Rambling Rose Linen</h1>
       <p class="latin">Old roses on the ramble, with visitors</p>
-      <p class="desc">The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own.</p>
+      <p class="desc">The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own. Also made as <a href="../rose-wallpaper/">a wallpaper</a>.</p>
       <dl><dt>Design</dt><dd>A repeating pattern of rambling roses</dd><dt>Cloth</dt><dd>Linen</dd><dt>Width</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
       <div class="buy"><span class="price">£95 per metre</span><span class="soon">Being made now</span></div>
       <form class="notify" novalidate>

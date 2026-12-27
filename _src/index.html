@@ -583,8 +583,8 @@ p{margin:0}
     <ul class="goods">
       <li><a href="#rose-cushion"><img src="img/rose-cushion.jpg" width="1254" height="1254" alt="Cream cushion painted with pink roses, edged with rose fringe"><span>The Rose Cushion</span></a></li>
       <li><a href="#rose-lampshade"><video class="lamp" src="img/lamp-glow.mp4" poster="img/lamp-glow-poster.jpg" width="720" height="898" autoplay muted loop playsinline aria-label="Film of the rose lampshade as daylight fades and the lamp is lit"></video><span>The Rose Lampshade</span></a></li>
-      <li><a href="#great-rose-lampshade"><img class="lamp" src="img/great-rose-lampshade.jpg" width="1122" height="1402" alt="Lampshade painted with one very large pink rose"><span>The Great Rose Lampshade</span></a></li>
-      <li><a href="#leaf-lampshade"><img class="lamp" src="img/leaf-lampshade.jpg" width="1122" height="1402" alt="Lampshade painted with large blue-green rose leaves"><span>The Leaf Lampshade</span></a></li>
+      <li><a href="#rose-linen"><img src="img/rose-linen-folds.jpg" width="1122" height="1402" loading="lazy" style="object-position:50% 45%" alt="The Rambling Rose Linen hanging in soft folds, close enough to see the weave, with a full rose, two buds, a bee and a butterfly"><span>The Rambling Rose Linen</span></a></li>
+      <li><a href="#rose-wallpaper"><img src="img/rose-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" style="object-position:50% 38%" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window"><span>The Rambling Rose Wallpaper</span></a></li>
     </ul>
     <div class="more"><a class="btn" href="#english-garden">View the full collection</a></div>
   </div>
@@ -719,6 +719,8 @@ p{margin:0}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
 .tiles.three{--n:3}
+.pieces .kind{margin:0 0 16px;opacity:.85}
+.pieces .tiles+.kind{margin-top:clamp(36px,5vw,64px)}
 .tile.wide{grid-column:span 2}
 .tile.wide .pic{aspect-ratio:auto;height:calc((100cqw - (var(--n) - 1)*var(--tg))/var(--n)*1.25)}
 .tile{display:block;text-decoration:none}
@@ -839,6 +841,11 @@ p{margin:0}
       <h3>The Rambling Rose Linen</h3>
       <p class="cost">£95 per metre</p>
     </a>
+    <a class="tile" href="#rose-wallpaper">
+      <div class="pic"><img src="img/rose-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window"></div>
+      <h3>The Rambling Rose Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
+    </a>
     <a class="tile wide" href="#garden-wallpaper">
       <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
       <h3>The English Garden Wallpaper</h3>
@@ -921,14 +928,14 @@ p{margin:0}
       <h3>The Oak Napkin</h3>
       <p class="cost">£38</p>
     </a>
-    <a class="tile" href="#oak-wallpaper">
-      <div class="pic"><img src="img/oak-wallpaper-hall.jpg" width="1122" height="1402" loading="lazy" alt="An entrance hall papered with the Oak Wallpaper above dark green panelling, with a gilt oval mirror, a half-moon table and a curving staircase"></div>
-      <h3>The Oak Wallpaper</h3>
-      <p class="cost">£95 per m²</p>
-    </a>
     <a class="tile" href="#oak-sprig-wallpaper">
       <div class="pic"><img src="img/oak-sprig-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A sunlit attic bedroom papered with the Oak Sprig Wallpaper, with a cream iron bedstead, a pale blue quilt and a lamp on a bedside table"></div>
       <h3>The Oak Sprig Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
+    </a>
+    <a class="tile" href="#oak-wallpaper">
+      <div class="pic"><img src="img/oak-wallpaper-hall.jpg" width="1122" height="1402" loading="lazy" alt="An entrance hall papered with the Oak Wallpaper above dark green panelling, with a gilt oval mirror, a half-moon table and a curving staircase"></div>
+      <h3>The Oak Wallpaper</h3>
       <p class="cost">£95 per m²</p>
     </a>
     <a class="tile wide" href="#woods-wallpaper">
@@ -1041,6 +1048,11 @@ p{margin:0}
       <div class="pic"><img src="img/rose-linen-room.jpg" width="1122" height="1402" loading="lazy" alt="Rambling Rose Linen curtains at a tall sash window looking on to a walled garden, beside a green velvet armchair and a bookcase"></div>
       <h3>The Rambling Rose Linen</h3><span class="of">The English Garden</span>
       <p class="cost">£95 per metre</p>
+    </a>
+    <a class="tile" href="#rose-wallpaper">
+      <div class="pic"><img src="img/rose-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window"></div>
+      <h3>The Rambling Rose Wallpaper</h3><span class="of">The English Garden</span>
+      <p class="cost">£95 per m²</p>
     </a>
     <a class="tile wide" href="#garden-wallpaper">
       <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
@@ -1614,9 +1626,10 @@ p{margin:0}
   <section class="wrap plain">
     <span class="cap">Shop by type</span>
     <h2>Wallpaper</h2>
-    <p>Our three landscapes, made to cover a wall, and two patterns of oak to paper a room.</p>
+    <p>Our three landscapes, made to cover a wall, and patterns of rose and oak to paper a room.</p>
   </section>
   <section class="wrap pieces">
+  <p class="cap kind">Landscapes</p>
   <div class="tiles">
     <a class="tile wide" href="#garden-wallpaper">
       <div class="pic"><img src="img/garden-study.jpg" width="1672" height="941" loading="lazy" alt="A writing room papered with the English Garden landscape, with the Rose Cushion on a cane chair and the Rose Lampshade on a desk by the window"></div>
@@ -1633,6 +1646,14 @@ p{margin:0}
       <h3>The English Woods Wallpaper</h3><span class="of">The English Woods</span>
       <p class="cost">£95 per m²</p>
     </a>
+  </div>
+  <p class="cap kind">Patterns</p>
+  <div class="tiles">
+    <a class="tile" href="#rose-wallpaper">
+      <div class="pic"><img src="img/rose-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window"></div>
+      <h3>The Rambling Rose Wallpaper</h3><span class="of">The English Garden</span>
+      <p class="cost">£95 per m²</p>
+    </a>
     <a class="tile" href="#oak-wallpaper">
       <div class="pic"><img src="img/oak-wallpaper-hall.jpg" width="1122" height="1402" loading="lazy" alt="An entrance hall papered with the Oak Wallpaper above dark green panelling, with a gilt oval mirror, a half-moon table and a curving staircase"></div>
       <h3>The Oak Wallpaper</h3><span class="of">The English Woods</span>
@@ -1647,6 +1668,43 @@ p{margin:0}
   </section>
   <p class="wrap back"><a class="link" href="#collections">Back to the collections</a></p>
 </div>
+<div data-view id="rose-wallpaper" hidden>
+  <p class="wrap crumb cap"><a href="#english-garden">The English Garden</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/rose-wallpaper-room.jpg" width="1122" height="1402" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window">
+      <img class="main" src="img/rose-linen.jpg" width="1254" height="1254" loading="lazy" alt="Wallpaper pattern of rambling pink roses and buds on blue-green stems, with bees, a butterfly, a moth and a caterpillar, on a cream ground">
+    </div>
+    <div class="info">
+      <h2>The Rambling Rose Wallpaper</h2>
+      <p class="latin">Old roses on the ramble, with visitors</p>
+      <p class="desc">The roses of the cushion, let loose to ramble up the wall. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. Also made as <a href="#rose-linen">a linen</a>.</p>
+      <dl><dt>Design</dt><dd>A repeating pattern of rambling roses</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="price">£95 per m²</span><a class="btn" href="#enquiry" data-kind="wallpaper" data-ask="The Rambling Rose Wallpaper. ">Ask about this piece</a></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Garden</h3>
+    <div class="tiles">
+<a class="tile" href="#rose-cushion">
+      <div class="pic"><img class="shot" src="img/rose-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with two pink roses, blue-green leaves, bees and a butterfly, edged with rose fringe"></div>
+      <h3>The Rose Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+<a class="tile" href="#rose-lampshade">
+      <div class="pic"><img src="img/rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with pink roses, on a green ceramic lamp base in a panelled room"></div>
+      <h3>The Rose Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+<a class="tile" href="#great-rose-lampshade">
+      <div class="pic"><img src="img/great-rose-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Lampshade painted with one very large pink rose and blue-green leaves, trimmed in rose, on a dark teal lamp base beside a bed"></div>
+      <h3>The Great Rose Lampshade</h3>
+      <p class="cost">£285</p>
+    </a>
+  </div>
+  </section>
+</div>
+
 <div data-view id="garden-wallpaper" hidden>
   <p class="wrap crumb cap"><a href="#english-garden">The English Garden</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
   <section class="wrap pdp">
@@ -1752,7 +1810,7 @@ p{margin:0}
     <div class="info">
       <h2>The Rambling Rose Linen</h2>
       <p class="latin">Old roses on the ramble, with visitors</p>
-      <p class="desc">The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own.</p>
+      <p class="desc">The roses of the cushion, let loose to ramble. Full-blown blooms and tight buds in madder pink on blue-green stems, with bees, a butterfly, a moth and one small caterpillar among the leaves. A linen for curtains, blinds and cushions of your own. Also made as <a href="#rose-wallpaper">a wallpaper</a>.</p>
       <dl><dt>Design</dt><dd>A repeating pattern of rambling roses</dd><dt>Cloth</dt><dd>Linen</dd><dt>Width</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
       <div class="buy"><span class="price">£95 per metre</span><span class="soon">Being made now</span></div>
       <form class="notify" novalidate>

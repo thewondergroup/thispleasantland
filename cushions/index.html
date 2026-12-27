@@ -602,6 +602,8 @@ p{margin:0}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
 .tiles.three{--n:3}
+.pieces .kind{margin:0 0 16px;opacity:.85}
+.pieces .tiles+.kind{margin-top:clamp(36px,5vw,64px)}
 .tile.wide{grid-column:span 2}
 .tile.wide .pic{aspect-ratio:auto;height:calc((100cqw - (var(--n) - 1)*var(--tg))/var(--n)*1.25)}
 .tile{display:block;text-decoration:none}
@@ -715,6 +717,8 @@ p{margin:0}
   </section>
   <p class="wrap back"><a class="link" href="../#collections">Back to the collections</a></p>
 </div>
+
+
 
 
 
