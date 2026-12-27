@@ -567,7 +567,7 @@ p{margin:0}
     <div class="text">
       <p class="tale">An old oak wood in October. Acorns drop into the leaves, the bracken turns to gold and a deer stands watching from the ride. This collection brings the wood indoors, each piece made by hand.</p>
     </div>
-    <img class="film" src="img/oak-fire.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a faded red sofa beside a stone fireplace with the fire lit">
+    <video class="film" src="img/oak-fire.mp4" poster="img/oak-fire-poster.jpg" width="1200" height="800" autoplay muted loop playsinline aria-label="Film of the Oak Cushion on a faded red sofa as the fire burns in a stone fireplace"></video>
     <ul class="goods">
       <li><a href="#oak-cushion"><img src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Cream cushion painted with oak leaves and acorns, edged with moss and cream fringe"><span>The Oak Cushion</span></a></li>
       <li><a href="#oak-lampshade"><img class="lamp" src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns"><span>The Oak Lampshade</span></a></li>
@@ -663,6 +663,7 @@ p{margin:0}
 .gallery{display:grid;gap:clamp(14px,2vw,24px)}
 .gallery .main{width:100%;height:auto}
 .gallery video.main{aspect-ratio:720/898;object-fit:cover}
+.gallery video.main.land{aspect-ratio:3/2}
 .gallery .extra{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,24px)}
 .gallery.pair{grid-template-columns:1fr 1fr}
 .gallery.pair>*{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
@@ -1207,10 +1208,10 @@ p{margin:0}
   <section class="wrap pdp">
     <div class="gallery">
       <img class="main shot" src="img/oak-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of oak in green, blue-green and gold, with acorns, a ladybird and a butterfly, edged with moss and cream fringe">
-      <img class="main" src="img/oak-fire.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a faded red sofa beside a stone fireplace with the fire lit">
+      <video class="main land" src="img/oak-fire.mp4" poster="img/oak-fire-poster.jpg" width="1200" height="800" muted loop playsinline preload="none" aria-label="Film of the Oak Cushion on a faded red sofa as the fire burns in a stone fireplace"></video>
       <div class="extra">
         <img src="img/oak-bed.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion against white linen pillows on a four-poster bed" style="object-position:22% 50%">
-        <img src="img/oak-window.jpg" width="1536" height="1024" loading="lazy" alt="The Oak Cushion on a striped window seat looking out to an orchard" style="object-position:24% 50%">
+        <video src="img/oak-window.mp4" poster="img/oak-window-poster.jpg" width="1200" height="800" muted loop playsinline preload="none" style="object-position:24% 50%" aria-label="Film of the Oak Cushion on a striped window seat looking out to an orchard"></video>
       </div>
     </div>
     <div class="info">
@@ -1247,7 +1248,7 @@ p{margin:0}
   <p class="wrap crumb cap"><a href="#english-woods">The English Woods</a><span aria-hidden="true">/</span><a href="#lighting">Lighting</a></p>
   <section class="wrap pdp">
     <div class="gallery">
-      <img class="main" src="img/oak-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with oak leaves and acorns, on a dark green ceramic lamp base in a panelled room">
+      <video class="main" src="img/oak-lamp.mp4" poster="img/oak-lamp-poster.jpg" width="720" height="898" muted loop playsinline preload="none" aria-label="Film of the oak lampshade, moving in close on the painted leaves and acorns, then lit"></video>
     </div>
     <div class="info">
       <h2>The Oak Lampshade</h2>
