@@ -328,6 +328,7 @@ p{margin:0}
 .drawer-top img{width:clamp(150px,44vw,190px);height:auto}
 .drawer-top .bag{justify-self:end;font:400 13px/1 var(--body);letter-spacing:.1em}
 .drawer-top .bag:hover{color:var(--rose)}
+.top .bag,.drawer-top .bag{display:none}
 @media (max-width:360px){.menu-btn{font-size:12px;letter-spacing:.12em;gap:8px}}
 .drawer-nav{padding-bottom:8px}
 .drawer-nav .row{border-top:1px solid rgba(27,52,61,.22);padding-block:15px 16px}
@@ -455,7 +456,7 @@ p{margin:0}
   <div class="text">
     <h1>Of England, <em>made by hand</em>.</h1>
     <p class="lede">Things to make a home, painted, crafted and built by hand in our family studio in the heart of the English countryside.</p>
-    <div class="go"><a class="btn" href="#collections">Explore the collections</a></div>
+    <div class="go"><a class="btn" href="#collections">Explore the collections</a><a class="link to-join" href="#join">Join the list</a></div>
   </div>
   <figure>
     <video src="img/top-film.mp4" poster="img/top-film-poster.jpg" width="900" height="1124" autoplay muted loop playsinline aria-label="Film of the studio's work: the rose cushion on a green velvet armchair, a brush painting rose petals on silk, fringe being stitched, the rose lampshade as dusk falls and it is lit, a rose being sketched in pencil, and the Great Rose lampshade switched on in a library"></video>
@@ -604,11 +605,30 @@ p{margin:0}
   </div>
 </section>
 
+<section class="alm-join join" id="join">
+  <div class="wrap">
+    <span class="cap">The first pieces</span>
+    <h3>Be the first to know</h3>
+    <p class="say">We are making our first pieces now. Leave your email and we will write to you when they are ready, and send you the Book of Days each month until then.</p>
+    <form id="home-join" novalidate>
+      <label class="vh" for="home-email">Your email</label>
+      <input id="home-email" name="email" type="email" autocomplete="email" placeholder="Your email">
+      <button class="btn" type="submit">Join the list</button>
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </form>
+    <p id="home-note" class="form-note" role="status"></p>
+  </div>
+</section>
 <style>
 .ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 48px;padding-block:clamp(48px,7vw,88px)}
 .ask h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1.05}
 .ask p{margin-top:10px;max-width:30em}
 @media (max-width:560px){.ask .btn{display:block;width:100%;text-align:center}}
+.alm-join.join{background:var(--leaf)}
+.alm-join.join .cap{color:var(--linen);opacity:.9}
+.alm-join.join .form-note{color:var(--rose-soft)}
+.join h3{text-wrap:balance}
+@media (max-width:860px){.hero .go .link.to-join{display:inline-block}}
 </style>
 <section class="wrap ask">
   <div>
@@ -680,6 +700,16 @@ p{margin:0}
 .info .buy{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:30px}
 .info .price{font:400 2rem/1 var(--display);font-variant-numeric:tabular-nums}
 .info .soon{font-style:italic}
+.notify{margin-top:24px;max-width:30em}
+.notify label{display:block;margin-bottom:10px}
+.notify .line{display:flex;gap:10px}
+.notify input[type=email]{flex:1;min-width:0;font:400 17px/1.4 var(--body);color:var(--ink);background:transparent;border:1px solid rgba(27,52,61,.55);border-radius:0;padding:13px 16px}
+.notify input[type=email]::placeholder{color:rgba(27,52,61,.7)}
+.notify input[type=email]:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.notify .btn{white-space:nowrap}
+.notify .form-note{margin:10px 0 0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media (max-width:560px){.notify .line{flex-direction:column}}
 .close{display:grid;grid-template-columns:3fr 9fr;gap:24px clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid rgba(27,52,61,.3)}
 .close h3{font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.05}
 .close ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.4vw,36px)}
@@ -994,7 +1024,13 @@ p{margin:0}
       <p class="latin">Rosa × centifolia, with visitors</p>
       <p class="desc">Two old cabbage roses in full, careless bloom, painted petal by petal in madder pink against blue-green leaves. Look for the bees, the butterfly and one small caterpillar on the stem.</p>
       <dl><dt>Size</dt><dd>45 × 45 cm</dd><dt>Front</dt><dd>Hand-painted silk</dd><dt>Trim</dt><dd>Rose and cream cut fringe</dd><dt>Made</dt><dd>To order, sent within three weeks</dd></dl>
-      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-rose-cushion">Add to basket</button></div>
+      <div class="buy"><span class="price">£185</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-rose-cushion">Tell me when it is ready</label>
+        <div class="line"><input id="notify-rose-cushion" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap">
@@ -1041,7 +1077,13 @@ p{margin:0}
       <p class="latin">Old roses, lit from within</p>
       <p class="desc">The Rose design carried round a scalloped shade. By day it is a picture. At dusk, lit from within, the petals glow.</p>
       <dl><dt>Shade</dt><dd>Hand-painted</dd><dt>Edge</dt><dd>Scalloped, with a rose trim</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£245</span><button class="btn add-to-bag" type="button" id="add-rose-lampshade">Add to basket</button></div>
+      <div class="buy"><span class="price">£245</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-rose-lampshade">Tell me when it is ready</label>
+        <div class="line"><input id="notify-rose-lampshade" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1078,7 +1120,13 @@ p{margin:0}
       <p class="latin">One rose, painted large</p>
       <p class="desc">A single rose painted large enough to fill the shade, with leaves in deep blue-green and a rose trim at top and bottom.</p>
       <dl><dt>Shade</dt><dd>Hand-painted</dd><dt>Edge</dt><dd>Straight, with a rose trim</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£285</span><button class="btn add-to-bag" type="button" id="add-great-rose-lampshade">Add to basket</button></div>
+      <div class="buy"><span class="price">£285</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-great-rose-lampshade">Tell me when it is ready</label>
+        <div class="line"><input id="notify-great-rose-lampshade" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1114,7 +1162,13 @@ p{margin:0}
       <p class="latin">Rose leaves, with one caterpillar</p>
       <p class="desc">The leaves the roses left behind, painted large in deep blue-green, with one small caterpillar making his way along the stem.</p>
       <dl><dt>Shade</dt><dd>Hand-painted</dd><dt>Edge</dt><dd>Straight, with a rose trim</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£245</span><button class="btn add-to-bag" type="button" id="add-leaf-lampshade">Add to basket</button></div>
+      <div class="buy"><span class="price">£245</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-leaf-lampshade">Tell me when it is ready</label>
+        <div class="line"><input id="notify-leaf-lampshade" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1154,7 +1208,13 @@ p{margin:0}
       <p class="latin">Red coral, with two shells</p>
       <p class="desc">A branch of red coral of the kind Georgian collectors kept under glass, with a scallop and a spiral shell from the tideline. Painted in warm reds on cream.</p>
       <dl><dt>Size</dt><dd>45 × 45 cm</dd><dt>Front</dt><dd>Hand-painted silk</dd><dt>Trim</dt><dd>Coral and cream cut fringe</dd><dt>Made</dt><dd>To order, sent within three weeks</dd></dl>
-      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-coral-cushion">Add to basket</button></div>
+      <div class="buy"><span class="price">£185</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-coral-cushion">Tell me when it is ready</label>
+        <div class="line"><input id="notify-coral-cushion" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1185,7 +1245,13 @@ p{margin:0}
       <p class="latin">Red coral and shells, lit from within</p>
       <p class="desc">Red coral and shells carried round a scalloped shade, with a fine coral line at the rim.</p>
       <dl><dt>Shade</dt><dd>Hand-painted</dd><dt>Edge</dt><dd>Scalloped, with a coral line</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£245</span><button class="btn add-to-bag" type="button" id="add-coral-lampshade">Add to basket</button></div>
+      <div class="buy"><span class="price">£245</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-coral-lampshade">Tell me when it is ready</label>
+        <div class="line"><input id="notify-coral-lampshade" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1221,7 +1287,13 @@ p{margin:0}
       <p class="latin">Quercus robur, with visitors</p>
       <p class="desc">A branch of English oak at the turn of the year, its leaves going from green to gold and its acorns ripening in pairs. Look for the ladybird on a leaf and the small brown butterfly in the corner.</p>
       <dl><dt>Size</dt><dd>45 × 45 cm</dd><dt>Front</dt><dd>Hand-painted silk</dd><dt>Trim</dt><dd>Moss and cream cut fringe</dd><dt>Made</dt><dd>To order, sent within three weeks</dd></dl>
-      <div class="buy"><span class="price">£185</span><button class="btn add-to-bag" type="button" id="add-oak-cushion">Add to basket</button></div>
+      <div class="buy"><span class="price">£185</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-oak-cushion">Tell me when it is ready</label>
+        <div class="line"><input id="notify-oak-cushion" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1257,7 +1329,13 @@ p{margin:0}
       <p class="latin">Oak leaves and acorns, lit from within</p>
       <p class="desc">A branch of oak carried round a scalloped shade, with acorns, a ladybird and a butterfly, and a fine moss-green line at the rim.</p>
       <dl><dt>Shade</dt><dd>Hand-painted</dd><dt>Edge</dt><dd>Scalloped, with a moss-green line</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£245</span><button class="btn add-to-bag" type="button" id="add-oak-lampshade">Add to basket</button></div>
+      <div class="buy"><span class="price">£245</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-oak-lampshade">Tell me when it is ready</label>
+        <div class="line"><input id="notify-oak-lampshade" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1293,7 +1371,13 @@ p{margin:0}
       <p class="latin">One oak leaf, with two acorns</p>
       <p class="desc">A single oak leaf and a pair of acorns, brought to the table. Ivory cloth with a hemstitched border and a scalloped edge finished in moss green.</p>
       <dl><dt>Design</dt><dd>An oak leaf and two acorns</dd><dt>Edge</dt><dd>Hemstitched, with a moss-green scallop</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£38</span><button class="btn add-to-bag" type="button" id="add-oak-napkin">Add to basket</button></div>
+      <div class="buy"><span class="price">£38</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-oak-napkin">Tell me when it is ready</label>
+        <div class="line"><input id="notify-oak-napkin" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1491,7 +1575,13 @@ p{margin:0}
       <p class="latin">Red coral, with two shells</p>
       <p class="desc">The coral and shells of the cushion, brought to the table. Ivory cloth with a hemstitched border and a scalloped edge finished in coral.</p>
       <dl><dt>Design</dt><dd>Red coral, a spiral shell and a scallop</dd><dt>Edge</dt><dd>Hemstitched, with a coral scallop</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
-      <div class="buy"><span class="price">£38</span><button class="btn add-to-bag" type="button" id="add-coral-napkin">Add to basket</button></div>
+      <div class="buy"><span class="price">£38</span><span class="soon">Being made now</span></div>
+      <form class="notify" novalidate>
+        <label class="cap" for="notify-coral-napkin">Tell me when it is ready</label>
+        <div class="line"><input id="notify-coral-napkin" name="email" type="email" autocomplete="email" placeholder="Your email"><button class="btn" type="submit">Tell me</button></div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" role="status"></p>
+      </form>
     </div>
   </section>
   <section class="wrap also">
@@ -1722,6 +1812,7 @@ p{margin:0}
         <label class="vh" for="alm-email">Your email</label>
         <input id="alm-email" name="email" type="email" autocomplete="email" placeholder="Your email">
         <button class="btn" type="submit">Sign up</button>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       </form>
       <p id="days-note" class="form-note" role="status"></p>
     </div>
@@ -2046,6 +2137,7 @@ p{margin:0}
         </div>
       </fieldset>
       <label><span class="cap">Tell us about the room</span><span class="hint" id="enq-hint">The colours, the sizes, and anything you would like painted in.</span><textarea id="enq-idea" name="idea" aria-describedby="enq-hint"></textarea></label>
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send enquiry</button>
       <p id="enquiry-note" role="status"></p>
     </form>
@@ -2065,6 +2157,7 @@ p{margin:0}
       <label><span class="cap">Your name</span><input id="con-name" name="name" type="text" autocomplete="name"></label>
       <label><span class="cap">Email</span><input id="con-email" name="email" type="email" autocomplete="email"></label>
       <label><span class="cap">Your message</span><textarea id="con-message" name="message"></textarea></label>
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send message</button>
       <p class="form-note" id="contact-note" role="status"></p>
     </form>
@@ -2159,20 +2252,41 @@ p{margin:0}
       now.setAttribute('transform','rotate('+a.toFixed(1)+' 400 400)');now.removeAttribute('hidden');document.getElementById('wheel-key-now').hidden=false;
     }catch(e){}
   })();
-  document.getElementById('days-join').addEventListener('submit',function(e){
-    e.preventDefault();
-    var f=document.getElementById('alm-email'),ok=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.value.trim());
-    document.getElementById('days-note').textContent=ok?'Thank you. January is open now.':'Please enter your email address.';
-    if(!ok)f.focus();
+  var SHEET='https://script.google.com/macros/s/AKfycbwPjVn6x8A2Q7SNptJpUQlDl8NJH8PLc0SJyV_1gN-XzD3hGerpsJr6hdflDhXpL41U/exec';
+  var MAIL=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  function val(id){return document.getElementById(id).value.trim()}
+  function submit(form,note,bad,data,thanks){
+    if(bad){note.textContent=bad[1];bad[0].focus();return}
+    var hp=form.querySelector('.hp'),btn=form.querySelector('button[type=submit]');
+    var go=(!SHEET||(hp&&hp.value))?Promise.resolve():fetch(SHEET,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});
+    btn.disabled=true;note.textContent='';
+    go.then(function(){note.textContent=thanks;form.reset()},function(){note.textContent='Sorry, that did not go through. Please try again.'})
+      .then(function(){btn.disabled=false});
+  }
+  function needMail(el){return MAIL.test(el.value.trim())?null:[el,'Please enter your email address.']}
+  [['days-join','alm-email','days-note','The Book of Days','Thank you. January is open now.'],
+   ['home-join','home-email','home-note','Homepage','Thank you. We will write to you when they are ready.']].forEach(function(f){
+    var form=document.getElementById(f[0]),mail=document.getElementById(f[1]);
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      submit(form,document.getElementById(f[2]),needMail(mail),{form:'list',email:mail.value.trim(),source:f[3],piece:''},f[4]);
+    });
+  });
+  [].forEach.call(document.querySelectorAll('form.notify'),function(form){
+    var mail=form.querySelector('input[type=email]'),piece=form.closest('.info').querySelector('h2').textContent;
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      submit(form,form.querySelector('.form-note'),needMail(mail),{form:'list',email:mail.value.trim(),source:'Product page',piece:piece},'Thank you. We will write to you when it is ready.');
+    });
   });
   (function(){
     var form=document.getElementById('enquiry'),note=document.getElementById('enquiry-note'),idea=document.getElementById('enq-idea');
     form.addEventListener('submit',function(e){
       e.preventDefault();
       var n=document.getElementById('enq-name'),m=document.getElementById('enq-email');
-      var bad=!n.value.trim()?[n,'Please tell us your name.']:!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.value.trim())?[m,'Please enter your email address.']:!idea.value.trim()?[idea,'Please tell us a little about what you would like made.']:null;
-      note.textContent=bad?bad[1]:'Thank you. We will write to you soon.';
-      if(bad)bad[0].focus();
+      var bad=!n.value.trim()?[n,'Please tell us your name.']:needMail(m)||(!idea.value.trim()?[idea,'Please tell us a little about what you would like made.']:null);
+      var kinds=[].map.call(form.querySelectorAll('.chips input:checked'),function(c){return c.value}).join(', ');
+      submit(form,note,bad,{form:'enquiry',name:val('enq-name'),email:val('enq-email'),kinds:kinds,message:val('enq-idea')},'Thank you. We will write to you soon.');
     });
     [].forEach.call(document.querySelectorAll('a[data-ask]'),function(a){
       a.addEventListener('click',function(){
@@ -2182,12 +2296,15 @@ p{margin:0}
       });
     });
   })();
-  [['contact-form','contact-note']].forEach(function(f){
-    document.getElementById(f[0]).addEventListener('submit',function(e){
+  (function(){
+    var form=document.getElementById('contact-form');
+    form.addEventListener('submit',function(e){
       e.preventDefault();
-      document.getElementById(f[1]).textContent='Thank you.';
+      var n=document.getElementById('con-name'),m=document.getElementById('con-email'),t=document.getElementById('con-message');
+      var bad=!n.value.trim()?[n,'Please tell us your name.']:needMail(m)||(!t.value.trim()?[t,'Please write your message.']:null);
+      submit(form,document.getElementById('contact-note'),bad,{form:'contact',name:val('con-name'),email:val('con-email'),message:val('con-message')},'Thank you. We will write back soon.');
     });
-  });
+  })();
 })();
 </script>
 <script>
