@@ -45,7 +45,7 @@ page('lighting', 'lighting', 'Hand-painted lampshades | ' + NAME,
      'Hand-painted lampshades that are pictures by day and glow when lit: roses, leaves, coral and oak, each made to order in England.',
      'img/great-rose-lampshade.jpg', 'CollectionPage')
 page('fabric', 'fabric', 'Fabric by the metre | ' + NAME,
-     'Linen by the metre from our family studio in Sussex: The Rambling Rose and The Coral Sprig, for curtains, blinds and cushions of your own.',
+     'Linen by the metre from our family studio in Sussex: The Rambling Rose, The Coral Sprig and The Hart’s-tongue, for curtains, blinds and cushions of your own.',
      'img/rose-linen-folds.jpg', 'CollectionPage')
 page('table-linen', 'table-linen', 'Table linen and napkins | ' + NAME,
      'Napkins for the table in the same designs as our cushions and lampshades: rose, coral, oak and hart’s-tongue fern, with hemstitched borders and scalloped edges.',
@@ -78,12 +78,14 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'oak-wallpaper': ('a pattern of oak and acorns', '', None),
     'rose-linen': ('fabric by the metre', '', 'Linen'),
     'coral-sprig-linen': ('fabric by the metre', '', 'Linen'),
+    'harts-tongue-linen': ('fabric by the metre', '', 'Linen'),
     'rose-wallpaper': ('made to order', '', None),
     'coral-wallpaper': ('made to order', '', None),
     'coral-sprig-wallpaper': ('made to order', '', None),
     'oak-sprig-wallpaper': ('twelve sprigs of oak', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'harts-tongue-linen': 'Sprigs of hart’s-tongue fern in lichen green, set out in staggered rows on natural linen. Linen by the metre for curtains, blinds and cushions.',
     'harts-tongue-cushion': 'The hart’s-tongue fern of shady English woods and old walls, in lichen green on natural linen. A linen cushion, 45 × 45 cm, made to order.',
     'harts-tongue-lampshade': 'Hart’s-tongue ferns standing all the way round a linen shade, with a scalloped edge bound in lichen green. Made to order.',
     'harts-tongue-wallpaper': 'Sprigs of hart’s-tongue fern in lichen green, set out in staggered rows. A calm, single-colour wallpaper pattern, made to order.',
