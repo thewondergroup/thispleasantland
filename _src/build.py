@@ -48,7 +48,7 @@ page('fabric', 'fabric', 'Fabric by the metre | ' + NAME,
      'Linen by the metre from our family studio in Sussex: The Rambling Rose and The Coral Sprig, for curtains, blinds and cushions of your own.',
      'img/rose-linen-folds.jpg', 'CollectionPage')
 page('table-linen', 'table-linen', 'Table linen and napkins | ' + NAME,
-     'Napkins for the table in the same designs as our cushions and lampshades: old roses, red coral, English oak and hart’s-tongue fern, with hemstitched borders and scalloped edges.',
+     'Napkins for the table in the same designs as our cushions and lampshades: rose, coral, oak and hart’s-tongue fern, with hemstitched borders and scalloped edges.',
      'img/oak-napkin.jpg', 'CollectionPage')
 page('wallpaper', 'wallpaper', 'Wallpaper from our English landscapes | ' + NAME,
      'Three painted English landscapes made to cover a wall: The English Garden, The English Coast and The English Woods. Each is made to order.',
