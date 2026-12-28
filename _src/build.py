@@ -79,12 +79,14 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'rose-linen': ('fabric by the metre', '', 'Linen'),
     'coral-sprig-linen': ('fabric by the metre', '', 'Linen'),
     'harts-tongue-linen': ('fabric by the metre', '', 'Linen'),
+    'rose-trail-wallpaper': ('made to order', '', None),
     'rose-wallpaper': ('made to order', '', None),
     'coral-wallpaper': ('made to order', '', None),
     'coral-sprig-wallpaper': ('made to order', '', None),
     'oak-sprig-wallpaper': ('twelve sprigs of oak', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'rose-trail-wallpaper': 'Small pink roses and buds on thin green stems that wander up the wall, with bees and butterflies, on cream. A repeating wallpaper pattern, made to order.',
     'harts-tongue-linen': 'Sprigs of hart’s-tongue fern in lichen green, set out in staggered rows on natural linen. Linen by the metre for curtains, blinds and cushions.',
     'harts-tongue-cushion': 'The hart’s-tongue fern of shady English woods and old walls, in lichen green on natural linen. A linen cushion, 45 × 45 cm, made to order.',
     'harts-tongue-lampshade': 'Hart’s-tongue ferns standing all the way round a linen shade, with a scalloped edge bound in lichen green. Made to order.',
