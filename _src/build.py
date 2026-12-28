@@ -75,9 +75,11 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'rose-linen': ('fabric by the metre', '', 'Linen'),
     'rose-wallpaper': ('made to order', '', None),
     'coral-wallpaper': ('made to order', '', None),
+    'coral-sprig-wallpaper': ('made to order', '', None),
     'oak-sprig-wallpaper': ('twelve sprigs of oak', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'coral-sprig-wallpaper': 'Small sprigs of red coral, some fanned and some forked, set out in staggered rows on cream. A repeating wallpaper pattern, made to order.',
     'coral-wallpaper': 'Branches of red coral on their rocks, with scallops and spiral shells scattered between them, on cream. A repeating wallpaper pattern, made to order.',
     'rose-wallpaper': 'Full-blown roses and tight buds in madder pink on blue-green stems, with bees, a butterfly and a caterpillar. A repeating wallpaper pattern, made to order.',
     'rose-linen': 'Full-blown roses and tight buds in madder pink on blue-green stems, with bees, a butterfly and a caterpillar. Linen by the metre for curtains and blinds.',

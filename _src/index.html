@@ -719,6 +719,7 @@ p{margin:0}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
 .tiles.three{--n:3}
+.tiles.five{--n:5}
 .pieces .kind{margin:0 0 16px;opacity:.85}
 .pieces .tiles+.kind{margin-top:clamp(36px,5vw,64px)}
 .tile.wide{grid-column:span 2}
@@ -795,10 +796,10 @@ p{margin:0}
 .making h3{font-size:1.6rem;margin:6px 0}
 .making li p{font-size:15.5px;opacity:.92}
 .making .sample{margin-top:28px}
-@media (max-width:980px){.also .tile:nth-child(3){display:none}.tiles{--n:2}.tiles.three{--n:3}.making ol{grid-template-columns:1fr 1fr}}
+@media (max-width:980px){.also .tile:nth-child(3){display:none}.tiles{--n:2}.tiles.three{--n:3}.tiles.five{--n:3}.making ol{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){.band>.wrap,.pdp,.close{grid-template-columns:1fr}.band .mood{justify-self:start;max-width:none;aspect-ratio:5/4}.info{position:static}.close ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.pillars{grid-template-columns:1fr}}
-@media (max-width:640px){.tiles.three{--n:2}}
+@media (max-width:640px){.tiles.three,.tiles.five{--n:2}}
 @media (max-width:560px){.gallery.pair{grid-template-columns:1fr}.info .btn{flex:1 1 100%;text-align:center}.making ol{grid-template-columns:1fr}.tile h3{font-size:1.2rem}}
 </style>
 <div data-view id="english-garden" hidden>
@@ -891,6 +892,11 @@ p{margin:0}
       <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
       <h3>The Coral Napkin</h3>
       <p class="cost">£38</p>
+    </a>
+    <a class="tile" href="#coral-sprig-wallpaper">
+      <div class="pic"><img src="img/coral-sprig-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Sprig Wallpaper above pale blue panelling, with an oval gilt mirror over a marble-topped washstand"></div>
+      <h3>The Coral Sprig Wallpaper</h3>
+      <p class="cost">£95 per m²</p>
     </a>
     <a class="tile" href="#coral-wallpaper">
       <div class="pic"><img src="img/coral-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Wallpaper above pale blue panelling, with a roll-top bath on clawed feet and a window looking out to white cliffs"></div>
@@ -1088,6 +1094,11 @@ p{margin:0}
       <div class="pic"><img src="img/coral-napkin.jpg" width="1122" height="1402" loading="lazy" alt="Ivory napkin with red coral, a spiral shell and a scallop shell, a hemstitched border and a coral scalloped edge, folded on a cream plate"></div>
       <h3>The Coral Napkin</h3><span class="of">The English Coast</span>
       <p class="cost">£38</p>
+    </a>
+    <a class="tile" href="#coral-sprig-wallpaper">
+      <div class="pic"><img src="img/coral-sprig-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Sprig Wallpaper above pale blue panelling, with an oval gilt mirror over a marble-topped washstand"></div>
+      <h3>The Coral Sprig Wallpaper</h3><span class="of">The English Coast</span>
+      <p class="cost">£95 per m²</p>
     </a>
     <a class="tile" href="#coral-wallpaper">
       <div class="pic"><img src="img/coral-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Wallpaper above pale blue panelling, with a roll-top bath on clawed feet and a window looking out to white cliffs"></div>
@@ -1668,7 +1679,7 @@ p{margin:0}
     </a>
   </div>
   <p class="cap kind">Patterns</p>
-  <div class="tiles">
+  <div class="tiles five">
     <a class="tile" href="#rose-wallpaper">
       <div class="pic"><img src="img/rose-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window"></div>
       <h3>The Rambling Rose Wallpaper</h3><span class="of">The English Garden</span>
@@ -1677,6 +1688,11 @@ p{margin:0}
     <a class="tile" href="#coral-wallpaper">
       <div class="pic"><img src="img/coral-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Wallpaper above pale blue panelling, with a roll-top bath on clawed feet and a window looking out to white cliffs"></div>
       <h3>The Coral Wallpaper</h3><span class="of">The English Coast</span>
+      <p class="cost">£95 per m²</p>
+    </a>
+    <a class="tile" href="#coral-sprig-wallpaper">
+      <div class="pic"><img src="img/coral-sprig-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Sprig Wallpaper above pale blue panelling, with an oval gilt mirror over a marble-topped washstand"></div>
+      <h3>The Coral Sprig Wallpaper</h3><span class="of">The English Coast</span>
       <p class="cost">£95 per m²</p>
     </a>
     <a class="tile" href="#oak-wallpaper">
@@ -1780,6 +1796,38 @@ p{margin:0}
       <p class="desc">The coral of the cushion, gathered into a pattern. Branches of red coral on their rocks, large and small, with scallops and spiral shells from the tideline scattered between them, on cream. A paper for a bathroom, or any room near the sea.</p>
       <dl><dt>Design</dt><dd>A repeating pattern of red coral and shells</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
       <div class="buy"><span class="price">£95 per m²</span><a class="btn" href="#enquiry" data-kind="wallpaper" data-ask="The Coral Wallpaper. ">Ask about this piece</a></div>
+    </div>
+  </section>
+  <section class="wrap also">
+    <h3>More from The English Coast</h3>
+    <div class="tiles">
+    <a class="tile" href="#coral-cushion">
+      <div class="pic"><img class="shot" src="img/coral-cushion.jpg" width="1254" height="1254" loading="lazy" alt="Square cream cushion painted with a branch of red coral, a spiral shell and a scallop shell, edged with coral and cream fringe"></div>
+      <h3>The Coral Cushion</h3>
+      <p class="cost">£185</p>
+    </a>
+    <a class="tile" href="#coral-lampshade">
+      <div class="pic"><img src="img/coral-lampshade.jpg" width="1122" height="1402" loading="lazy" alt="Scalloped lampshade painted with red coral and shells on a pale blue ceramic lamp base"></div>
+      <h3>The Coral Lampshade</h3>
+      <p class="cost">£245</p>
+    </a>
+  </div>
+  </section>
+</div>
+
+<div data-view id="coral-sprig-wallpaper" hidden>
+  <p class="wrap crumb cap"><a href="#english-coast">The English Coast</a><span aria-hidden="true">/</span><a href="#wallpaper">Wallpaper</a></p>
+  <section class="wrap pdp">
+    <div class="gallery">
+      <img class="main" src="img/coral-sprig-wallpaper.jpg" width="1254" height="1254" alt="Wallpaper pattern of small red coral sprigs in staggered rows on a cream ground">
+      <img class="main" src="img/coral-sprig-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A seaside bathroom papered with the Coral Sprig Wallpaper above pale blue panelling, with an oval gilt mirror over a marble-topped washstand">
+    </div>
+    <div class="info">
+      <h2>The Coral Sprig Wallpaper</h2>
+      <p class="latin">Small sprigs of red coral, set in rows</p>
+      <p class="desc">Small sprigs of red coral, some fanned and some forked, set out in staggered rows on cream. Lighter and quieter than the Coral Wallpaper, for a bathroom, a bedroom or a small room by the sea.</p>
+      <dl><dt>Design</dt><dd>A repeating pattern of coral sprigs</dd><dt>Size</dt><dd>To be confirmed</dd><dt>Made</dt><dd>To order</dd></dl>
+      <div class="buy"><span class="price">£95 per m²</span><a class="btn" href="#enquiry" data-kind="wallpaper" data-ask="The Coral Sprig Wallpaper. ">Ask about this piece</a></div>
     </div>
   </section>
   <section class="wrap also">
