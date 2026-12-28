@@ -2999,7 +2999,7 @@ p{margin:0}
       var atForm=[].some.call(document.querySelectorAll('#join,#book-of-days-sign-up,#days-top,#piece-join'),function(el){var r=el.getBoundingClientRect();return el.offsetParent!==null&&r.bottom>0&&r.top<window.innerHeight});
       return !typing&&!menu&&!atForm&&id!=='commissions'&&id!=='contact';
     }
-    function tryOpen(){if(shown||keep('tpl-list'))return;if(free())open();else setTimeout(tryOpen,4000)}
+    function tryOpen(){if(shown||(!force&&keep('tpl-list')))return;if(free())open();else setTimeout(tryOpen,4000)}
     var born=Date.now(),timer=setTimeout(tryOpen,force?700:12000);
     var rest;
     window.addEventListener('scroll',function far(){
