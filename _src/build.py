@@ -187,6 +187,7 @@ def asset_prefix(frm, absolute=False):
 
 # ---------------------------------------------------------------- structured data
 ORG = {'@type': 'Organization', '@id': SITE + '/#studio', 'name': NAME, 'url': SITE + '/',
+       'sameAs': ['https://www.instagram.com/thispleasantland/'],
        'logo': SITE + '/img/logo-vine-ink.webp', 'image': SITE + '/img/share.jpg', 'slogan': 'Of England, made by hand.',
        'address': {'@type': 'PostalAddress', 'addressRegion': 'East Sussex', 'addressCountry': 'GB'},
        'numberOfEmployees': {'@type': 'QuantitativeValue', 'value': 3},
@@ -400,6 +401,7 @@ L += ['', '## Pieces', '']
 L += [line(x, note='%s. %s Price shown on the site: %s.' % (P[x]['latin'], P[x]['long'], P[x]['price'])) for x in PRODUCTS]
 L += ['', '## By type', ''] + [line(x) for x in ('cushions', 'lighting', 'fabric', 'table-linen', 'wallpaper', 'shop')]
 L += ['', '## The Book of Days', '', line('book-of-days', 'The Book of Days'), line('january', 'January'),
-      '', '## The studio', '', line('our-england', 'Our England'), line('commissions', 'Commissions'), line('contact', 'Contact'), '']
+      '', '## The studio', '', line('our-england', 'Our England'), line('commissions', 'Commissions'), line('contact', 'Contact'),
+      '- Instagram: https://www.instagram.com/thispleasantland/ (@thispleasantland)', '']
 write('llms.txt', '\n'.join(L))
 print('built %d pages into %s' % (len(P), OUT))
