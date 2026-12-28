@@ -1284,13 +1284,20 @@ p{margin:0}
       return !typing&&!menu&&!atForm&&id!=='commissions'&&id!=='contact';
     }
     function tryOpen(){if(shown||(!force&&keep('tpl-list')))return;if(free())open();else setTimeout(tryOpen,4000)}
-    var born=Date.now(),timer=setTimeout(tryOpen,force?700:12000);
+    var born=Date.now(),timer=setTimeout(tryOpen,force?700:8000);
     var rest;
     window.addEventListener('scroll',function far(){
       var d=document.documentElement,room=d.scrollHeight-window.innerHeight;
       clearTimeout(rest);
       if(room>window.innerHeight&&window.scrollY>room*.5)rest=setTimeout(function(){window.removeEventListener('scroll',far);clearTimeout(timer);tryOpen()},Math.max(900,(force?0:6000)-(Date.now()-born)));
     },{passive:true});
+    // on a computer, also offer it as the mouse heads off the top of the window to leave
+    if(window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+      document.addEventListener('mouseout',function leave(e){
+        if(e.relatedTarget||e.clientY>0||Date.now()-born<3000)return;
+        document.removeEventListener('mouseout',leave);clearTimeout(timer);tryOpen();
+      });
+    }
   })();
 })();
 </script>
