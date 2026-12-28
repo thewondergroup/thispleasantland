@@ -54,7 +54,7 @@ p{margin:0}
 .fringe{height:11px;border-top:2px solid var(--rose);background:radial-gradient(circle at 7px 0,var(--rose) 6px,transparent 6.6px) 0 0/14px 9px repeat-x}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thispleasantland.co/#studio","name":"This Pleasant Land","url":"https://thispleasantland.co/"},{"@type":"WebSite","@id":"https://thispleasantland.co/#site","url":"https://thispleasantland.co/","name":"This Pleasant Land","publisher":{"@id":"https://thispleasantland.co/#studio"}},{"@type":"CollectionPage","@id":"https://thispleasantland.co/wallpaper/#page","url":"https://thispleasantland.co/wallpaper/","name":"Wallpaper from our English landscapes | This Pleasant Land","description":"Three painted English landscapes made to cover a wall: The English Garden, The English Coast and The English Woods. Each is made to order.","inLanguage":"en-GB","isPartOf":{"@id":"https://thispleasantland.co/#site"},"primaryImageOfPage":"https://thispleasantland.co/img/garden-study.jpg","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"The English Garden Wallpaper","url":"https://thispleasantland.co/garden-wallpaper/"},{"@type":"ListItem","position":2,"name":"The English Coast Wallpaper","url":"https://thispleasantland.co/coast-wallpaper/"},{"@type":"ListItem","position":3,"name":"The English Woods Wallpaper","url":"https://thispleasantland.co/woods-wallpaper/"},{"@type":"ListItem","position":4,"name":"The Rambling Rose Wallpaper","url":"https://thispleasantland.co/rose-wallpaper/"},{"@type":"ListItem","position":5,"name":"The Coral Wallpaper","url":"https://thispleasantland.co/coral-wallpaper/"},{"@type":"ListItem","position":6,"name":"The Coral Sprig Wallpaper","url":"https://thispleasantland.co/coral-sprig-wallpaper/"},{"@type":"ListItem","position":7,"name":"The Oak Wallpaper","url":"https://thispleasantland.co/oak-wallpaper/"},{"@type":"ListItem","position":8,"name":"The Oak Sprig Wallpaper","url":"https://thispleasantland.co/oak-sprig-wallpaper/"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"This Pleasant Land","item":"https://thispleasantland.co/"},{"@type":"ListItem","position":2,"name":"Wallpaper","item":"https://thispleasantland.co/wallpaper/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thispleasantland.co/#studio","name":"This Pleasant Land","url":"https://thispleasantland.co/"},{"@type":"WebSite","@id":"https://thispleasantland.co/#site","url":"https://thispleasantland.co/","name":"This Pleasant Land","publisher":{"@id":"https://thispleasantland.co/#studio"}},{"@type":"CollectionPage","@id":"https://thispleasantland.co/wallpaper/#page","url":"https://thispleasantland.co/wallpaper/","name":"Wallpaper from our English landscapes | This Pleasant Land","description":"Three painted English landscapes made to cover a wall: The English Garden, The English Coast and The English Woods. Each is made to order.","inLanguage":"en-GB","isPartOf":{"@id":"https://thispleasantland.co/#site"},"primaryImageOfPage":"https://thispleasantland.co/img/garden-study.jpg","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"The English Garden Wallpaper","url":"https://thispleasantland.co/garden-wallpaper/"},{"@type":"ListItem","position":2,"name":"The English Coast Wallpaper","url":"https://thispleasantland.co/coast-wallpaper/"},{"@type":"ListItem","position":3,"name":"The English Woods Wallpaper","url":"https://thispleasantland.co/woods-wallpaper/"},{"@type":"ListItem","position":4,"name":"The Rambling Rose Wallpaper","url":"https://thispleasantland.co/rose-wallpaper/"},{"@type":"ListItem","position":5,"name":"The Coral Wallpaper","url":"https://thispleasantland.co/coral-wallpaper/"},{"@type":"ListItem","position":6,"name":"The Coral Sprig Wallpaper","url":"https://thispleasantland.co/coral-sprig-wallpaper/"},{"@type":"ListItem","position":7,"name":"The Oak Wallpaper","url":"https://thispleasantland.co/oak-wallpaper/"},{"@type":"ListItem","position":8,"name":"The Oak Sprig Wallpaper","url":"https://thispleasantland.co/oak-sprig-wallpaper/"},{"@type":"ListItem","position":9,"name":"The Hart’s-tongue Wallpaper","url":"https://thispleasantland.co/harts-tongue-wallpaper/"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"This Pleasant Land","item":"https://thispleasantland.co/"},{"@type":"ListItem","position":2,"name":"Wallpaper","item":"https://thispleasantland.co/wallpaper/"}]}]}</script>
 </head>
 <body>
 
@@ -601,6 +601,7 @@ p{margin:0}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
 .tiles.three{--n:3}
+.nb{white-space:nowrap}
 .tiles.five{--n:5}
 .pieces .kind{margin:0 0 16px;opacity:.85}
 .pieces .tiles+.kind{margin-top:clamp(36px,5vw,64px)}
@@ -720,11 +721,19 @@ p{margin:0}
 
 
 
+
+
+
+
+
+
+
+
 <div data-view id="wallpaper">
   <section class="wrap plain">
     <span class="cap">Shop by type</span>
     <h1>Wallpaper</h1>
-    <p>Our three landscapes, made to cover a wall, and patterns of rose, coral and oak to paper a room.</p>
+    <p>Our three landscapes, made to cover a wall, and patterns of rose, coral, oak and fern to paper a room.</p>
   </section>
   <section class="wrap pieces">
   <p class="cap kind">Landscapes</p>
@@ -746,7 +755,7 @@ p{margin:0}
     </a>
   </div>
   <p class="cap kind">Patterns</p>
-  <div class="tiles five">
+  <div class="tiles three">
     <a class="tile" href="../rose-wallpaper/">
       <div class="pic"><img src="../img/rose-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A study papered with the Rambling Rose Wallpaper above sage green panelling, with a writing desk, a brass lamp and a rush-seated chair by the window"></div>
       <h3>The Rambling Rose Wallpaper</h3><span class="of">The English Garden</span>
@@ -770,6 +779,11 @@ p{margin:0}
     <a class="tile" href="../oak-sprig-wallpaper/">
       <div class="pic"><img src="../img/oak-sprig-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A sunlit attic bedroom papered with the Oak Sprig Wallpaper, with a cream iron bedstead, a pale blue quilt and a lamp on a bedside table"></div>
       <h3>The Oak Sprig Wallpaper</h3><span class="of">The English Woods</span>
+      <p class="cost">£95 per m²</p>
+    </a>
+    <a class="tile" href="../harts-tongue-wallpaper/">
+      <div class="pic"><img src="../img/harts-tongue-wallpaper-room.jpg" width="1122" height="1402" loading="lazy" alt="A hall papered with the Hart’s-tongue Wallpaper above sage green panelling, with a stoneware jug of flowers and a brass candlestick"></div>
+      <h3>The <span class="nb">Hart&rsquo;s-tongue</span> Wallpaper</h3><span class="of">The English Woods</span>
       <p class="cost">£95 per m²</p>
     </a>
   </div>
@@ -1116,7 +1130,7 @@ p{margin:0}
     var id=location.hash.slice(1),el=id?document.getElementById(id):null,view=(el&&el.closest('[data-view]'))||home;
     document.body.classList.toggle('sea',/coral|coast-wallpaper/.test(view.id||''));
     document.body.classList.toggle('rose',/rose|leaf|garden-wallpaper/.test(view.id||''));
-    document.body.classList.toggle('wood',/oak|woods-wallpaper/.test(view.id||''));
+    document.body.classList.toggle('wood',/oak|harts-tongue|woods-wallpaper/.test(view.id||''));
     views.forEach(function(v){
       var on=v===view;v.hidden=!on;
       v.querySelectorAll('video').forEach(function(x){

@@ -601,6 +601,7 @@ p{margin:0}
 .pieces{padding-block:clamp(40px,6vw,80px)}
 .tiles{--n:4;--tg:clamp(14px,2vw,28px);container-type:inline-size;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(28px,3.5vw,44px) var(--tg)}
 .tiles.three{--n:3}
+.nb{white-space:nowrap}
 .tiles.five{--n:5}
 .pieces .kind{margin:0 0 16px;opacity:.85}
 .pieces .tiles+.kind{margin-top:clamp(36px,5vw,64px)}
@@ -753,6 +754,14 @@ p{margin:0}
   </div>
   </section>
 </div>
+
+
+
+
+
+
+
+
 
 
 
@@ -1101,7 +1110,7 @@ p{margin:0}
     var id=location.hash.slice(1),el=id?document.getElementById(id):null,view=(el&&el.closest('[data-view]'))||home;
     document.body.classList.toggle('sea',/coral|coast-wallpaper/.test(view.id||''));
     document.body.classList.toggle('rose',/rose|leaf|garden-wallpaper/.test(view.id||''));
-    document.body.classList.toggle('wood',/oak|woods-wallpaper/.test(view.id||''));
+    document.body.classList.toggle('wood',/oak|harts-tongue|woods-wallpaper/.test(view.id||''));
     views.forEach(function(v){
       var on=v===view;v.hidden=!on;
       v.querySelectorAll('video').forEach(function(x){

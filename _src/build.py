@@ -48,7 +48,7 @@ page('fabric', 'fabric', 'Fabric by the metre | ' + NAME,
      'Linen by the metre from our family studio in Sussex: The Rambling Rose and The Coral Sprig, for curtains, blinds and cushions of your own.',
      'img/rose-linen-folds.jpg', 'CollectionPage')
 page('table-linen', 'table-linen', 'Table linen and napkins | ' + NAME,
-     'Napkins for the table in the same designs as our cushions and lampshades: old roses, red coral and English oak, with hemstitched borders and scalloped edges.',
+     'Napkins for the table in the same designs as our cushions and lampshades: old roses, red coral, English oak and hart’s-tongue fern, with hemstitched borders and scalloped edges.',
      'img/oak-napkin.jpg', 'CollectionPage')
 page('wallpaper', 'wallpaper', 'Wallpaper from our English landscapes | ' + NAME,
      'Three painted English landscapes made to cover a wall: The English Garden, The English Coast and The English Woods. Each is made to order.',
@@ -66,6 +66,10 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'oak-cushion': ('hand-painted silk', 'A hand-painted silk cushion, 45 × 45 cm.', 'Silk'),
     'oak-lampshade': ('hand-painted', 'A hand-painted lampshade.', None),
     'oak-napkin': ('oak leaf and acorns', '', None),
+    'harts-tongue-cushion': ('a fern on linen', '', 'Linen'),
+    'harts-tongue-lampshade': ('a scalloped shade', '', 'Linen'),
+    'harts-tongue-napkin': ('a sprig of fern', '', None),
+    'harts-tongue-wallpaper': ('made to order', '', None),
     'rose-napkin': ('a rose, a bud and a bee', '', None),
     'coral-napkin': ('red coral and shells', '', None),
     'garden-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
@@ -80,6 +84,9 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'oak-sprig-wallpaper': ('twelve sprigs of oak', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'harts-tongue-cushion': 'The hart’s-tongue fern of shady English woods and old walls, in lichen green on natural linen. A linen cushion, 45 × 45 cm, made to order.',
+    'harts-tongue-lampshade': 'Hart’s-tongue ferns standing all the way round a linen shade, with a scalloped edge bound in lichen green. Made to order.',
+    'harts-tongue-wallpaper': 'Sprigs of hart’s-tongue fern in lichen green, set out in staggered rows. A calm, single-colour wallpaper pattern, made to order.',
     'coral-sprig-linen': 'Small sprigs of red coral, some fanned and some forked, scattered over natural linen. Linen by the metre for curtains, blinds and cushions.',
     'coral-sprig-wallpaper': 'Small sprigs of red coral, some fanned and some forked, set out in staggered rows on cream. A repeating wallpaper pattern, made to order.',
     'coral-wallpaper': 'Branches of red coral on their rocks, with scallops and spiral shells scattered between them, on cream. A repeating wallpaper pattern, made to order.',
