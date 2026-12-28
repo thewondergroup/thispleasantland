@@ -45,7 +45,7 @@ page('lighting', 'lighting', 'Hand-painted lampshades | ' + NAME,
      'Hand-painted lampshades that are pictures by day and glow when lit: roses, leaves, coral and oak, each made to order in England.',
      'img/great-rose-lampshade.jpg', 'CollectionPage')
 page('fabric', 'fabric', 'Fabric by the metre | ' + NAME,
-     'Linen by the metre from our family studio in Sussex: The Rambling Rose, for curtains, blinds and cushions of your own. Made to order.',
+     'Linen by the metre from our family studio in Sussex: The Rambling Rose and The Coral Sprig, for curtains, blinds and cushions of your own.',
      'img/rose-linen-folds.jpg', 'CollectionPage')
 page('table-linen', 'table-linen', 'Table linen and napkins | ' + NAME,
      'Napkins for the table in the same designs as our cushions and lampshades: old roses, red coral and English oak, with hemstitched borders and scalloped edges.',
@@ -73,12 +73,14 @@ PRODUCTS = {  # id: (words after the name in the title, closing sentence of the 
     'woods-wallpaper': ('made to order', 'Painted landscape wallpaper, made to order.', None, 1),
     'oak-wallpaper': ('a pattern of oak and acorns', '', None),
     'rose-linen': ('fabric by the metre', '', 'Linen'),
+    'coral-sprig-linen': ('fabric by the metre', '', 'Linen'),
     'rose-wallpaper': ('made to order', '', None),
     'coral-wallpaper': ('made to order', '', None),
     'coral-sprig-wallpaper': ('made to order', '', None),
     'oak-sprig-wallpaper': ('twelve sprigs of oak', '', None),
 }
 DESC = {  # where the page's own first sentence is too long to use as it stands
+    'coral-sprig-linen': 'Small sprigs of red coral, some fanned and some forked, scattered over natural linen. Linen by the metre for curtains, blinds and cushions.',
     'coral-sprig-wallpaper': 'Small sprigs of red coral, some fanned and some forked, set out in staggered rows on cream. A repeating wallpaper pattern, made to order.',
     'coral-wallpaper': 'Branches of red coral on their rocks, with scallops and spiral shells scattered between them, on cream. A repeating wallpaper pattern, made to order.',
     'rose-wallpaper': 'Full-blown roses and tight buds in madder pink on blue-green stems, with bees, a butterfly and a caterpillar. A repeating wallpaper pattern, made to order.',
